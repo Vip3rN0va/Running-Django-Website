@@ -1,0 +1,74 @@
+{
+  "theme": {
+    "mode": "dark",
+    "primary_color": "#E50914",
+    "accent_color": "#FF2A35",
+    "background_base": "#0A0A0B",
+    "surface_ash": "#121215",
+    "surface_charcoal": "#1A1A1E",
+    "text_primary": "#F4F4F6",
+    "text_secondary": "#8E8E9A",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "red_glow": "rgba(229, 9, 20, 0.35)"
+  },
+  "typography": {
+    "font_family_heading": "Clash Display, Cabinet Grotesk, Syne, sans-serif",
+    "font_family_body": "Plus Jakarta Sans, Inter, sans-serif",
+    "font_family_mono": "JetBrains Mono, monospace",
+    "hierarchy": {
+      "hero_headline": "text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tighter leading-[0.95] uppercase",
+      "editorial_statement": "text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight",
+      "section_title": "text-3xl sm:text-5xl font-extrabold tracking-tight uppercase",
+      "subsection_title": "text-xl sm:text-2xl font-semibold tracking-normal",
+      "body_text": "text-base sm:text-lg text-neutral-400 leading-relaxed",
+      "overline_label": "text-xs sm:text-sm font-mono uppercase tracking-[0.25em] text-red-500 font-bold"
+    }
+  },
+  "layout_and_grid": {
+    "container_padding": "px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto",
+    "section_spacing": "py-24 sm:py-36",
+    "bento_masonry_grid": "grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8",
+    "capabilities_layout": "grid grid-cols-1 lg:grid-cols-4 gap-4 md:gap-6",
+    "process_timeline_layout": "relative border-l border-white/10 pl-6 md:pl-10 space-y-12"
+  },
+  "visual_enhancers": {
+    "grain_overlay": "pointer-events-none fixed inset-0 z-40 opacity-[0.035] mix-blend-overlay bg-[url('data:image/svg+xml;utf8,<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><filter id=\"noiseFilter\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.8\" numOctaves=\"3\" stitchTiles=\"stitch\"/></filter><rect width=\"100%\" height=\"100%\" filter=\"url(%23noiseFilter)\"/></svg>')]",
+    "glassmorphism": "backdrop-blur-xl bg-black/60 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+    "red_accent_glow": "shadow-[0_0_25px_rgba(229,9,20,0.4)] border-red-600/40",
+    "hover_zoom": "transition-transform duration-700 ease-out group-hover:scale-105"
+  },
+  "key_features_blueprint": {
+    "hero_section": "Full-screen cinematic hero with staggered headline reveal 'WE DON'T JUST BUILD EVENTS. WE BUILD EXPERIENCES.', floating red ambient particles/glows, dual CTAs ('Explore Work', 'Initiate Brief'), interactive scroll indicator, sound toggle simulation.",
+    "brand_statement_section": "Editorial Section 'FROM AN IDEA TO A SPACE PEOPLE REMEMBER.' with scroll-animated multi-speed typography, large quotes, and interactive highlight state.",
+    "capabilities_cards": "4 interactive expanding horizontal/vertical cards: Creative Solutions, Visualization & Engineering, Event Management, Branding & Identity with red active line indicator and expanded detail drawer.",
+    "selected_work_masonry": "Masonry/bento portfolio grid with filter pills (All, Immersive, Festival, Corporate, Private), hover zoom image cards, project stats tags, and fullscreen case study modal trigger.",
+    "interactive_3stage_slider": "Draggable/clickable stage switcher 'IDEA → VISUAL → REALITY' showing blueprint wireframe, 3D render concept, and final live event photo with side-by-side comparison slider.",
+    "immersive_world_section": "Full-width section 'WHAT IF YOUR EVENT COULD FEEL LIKE A WORLD?' with floating interactive 3D-inspired glass/red geometric orb elements reacting to cursor movement.",
+    "why_running_django": "Sequential statement reveals triggered on scroll highlighting core differentiators (Cinematic Precision, Uncompromised Energy, Zero Cookie-Cutter Design, Future Tech).",
+    "process_timeline": "6-step interactive timeline (Discover, Concept, Design, Visualize, Plan, Execute) with animated red progress line, step details toggle, and deliverable badges.",
+    "client_logo_wall": "Monochrome corporate partner logo wall (CyberSphere, Redline Global, Veloce Tech, Apex Sound, Prism X, Nova Studios) with hover color illuminate and glowing aura.",
+    "dramatic_contact": "High-impact contact section 'LET'S BUILD SOMETHING PEOPLE WILL REMEMBER.' featuring a interactive budget slider, event type selection, direct email/phone, social links, and toast notification on submit.",
+    "global_utilities": "Custom red cursor follower with hover states, smooth scroll, ambient noise texture layer, floating sticky header with mobile drawer overlay, fullscreen project modal, keyboard navigation support."
+  },
+  "image_urls": {
+    "hero_background": "https://images.unsplash.com/photo-1533144169699-97ec15a75e92?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85",
+    "portfolio_1_cyber_gala": "https://images.unsplash.com/photo-1768692508167-bc60a243b386?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85",
+    "portfolio_2_sonic_dome": "https://images.unsplash.com/photo-1563982673461-1ca8b01e9b44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85",
+    "portfolio_3_neon_exhibition": "https://images.unsplash.com/photo-1627890285103-aabd37bb0d65?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85",
+    "stage_idea_sketch": "https://images.unsplash.com/photo-1563982673461-1ca8b01e9b44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85",
+    "stage_visual_render": "https://images.unsplash.com/photo-1627890285103-aabd37bb0d65?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85",
+    "stage_reality_photo": "https://images.unsplash.com/photo-1533144169699-97ec15a75e92?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwaW50ZXJhY3RpdmUlMjBpbnN0YWxsYXRpb24lMjBpbW1lcnNpdmUlMjBhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc4ODk1MTM5M3ww&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Ensure all interactive items have data-testid attributes (e.g. data-testid='hero-cta-explore', data-testid='contact-submit-button', data-testid='case-study-modal-close').",
+    "Use framer-motion for smooth entrance reveals, magnetic button physics, cursor tracking, and horizontal card expansion.",
+    "Implement Sonner toast notification on contact form submission.",
+    "Ensure the hero headline utilizes tight letter-spacing and massive typography scaling.",
+    "Do NOT make generic centered template sections. Use asymmetrical grids, staggered scroll effects, and deep dark cinematic atmospheric lighting with red glowing accents."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "data_testid_rule": "MUST add data-testid attribute to all interactive buttons, cards, links, tabs, and form elements.",
+    "theme_compliance": "Enforce dark cinematic theme (#0A0A0B base, #121215 ash, #E50914 red accent).",
+    "no_emoji_rule": "NEVER use AI assistant emoji characters for UI icons. Use Lucide icons."
+  }
+}

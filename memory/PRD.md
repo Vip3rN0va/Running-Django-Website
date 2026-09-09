@@ -1,0 +1,37 @@
+# RUNNING DJANGO EVENTS — PRD
+
+## Original Problem Statement
+Premium, highly interactive cinematic single-page website for event design & experience company "Running Django Events" (tagline: "WE CREATE EXPERIENCES THAT MOVE."). Dark identity (ash black, deep charcoal, white, cinematic red accent), massive grotesk typography, 10 sections: cinematic hero, brand statement, capabilities cards, selected work + case studies, idea→visual→reality slider, immersive world section, why statements, process timeline, client wall, contact form, footer. Premium motion: smooth scrolling, parallax, magnetic buttons, custom cursor, grain, loader. Fully responsive with fullscreen mobile menu.
+
+## Architecture
+- Frontend: React 19 + Tailwind + framer-motion 11 + lenis (smooth scroll). Single-page, section components in `/app/frontend/src/components/`, content data in `/app/frontend/src/data/content.js`.
+- Backend: FastAPI `/api/enquiries` (POST create, GET list) → MongoDB `enquiries` collection.
+- Fonts: Clash Display (fontshare), Plus Jakarta Sans + JetBrains Mono (Google).
+- Imagery: curated Unsplash stock (concert/stage/lighting), IDEA stage rendered as custom SVG blueprint.
+
+## User Personas
+- Marketing/brand leads scouting an event design studio (want proof of craft + fast contact).
+- Event producers evaluating visualization/engineering capability.
+- Talent/creative partners browsing portfolio.
+
+## Implemented (2026-09-09)
+- Loader with brand reveal + progress; lenis momentum scroll; custom red cursor; grain overlay.
+- Hero: masked line-by-line headline reveal, mouse parallax layers, red glow orbs, magnetic CTAs, scroll indicator.
+- Dual-direction editorial marquee; scroll-parallax brand statement.
+- Capabilities: 4 hover-expanding cards (flex-grow) with red accent line, sliding content; vertical on mobile.
+- Selected Work: editorial bento grid, per-card red "VIEW" cursor follower, fullscreen case study modal (hero, meta, stats, concept/visualization/execution chapters, gallery, CTA), ESC to close.
+- Idea → Visual → Reality: draggable scrub slider + stage buttons, custom SVG blueprint stage.
+- Immersive World: cursor-reactive floating glass chips (Stage/Lighting/Branding/Architecture/Audience/Technology).
+- Why: 3 masked statement reveals. Process: 6-step timeline, scroll-highlighted active step in red + animated progress line.
+- Client wall (monochrome → glow hover), dramatic contact section with working form (saves to DB + sonner toast), footer with giant outline wordmark.
+- Verified: POST/GET /api/enquiries (curl), case study modal open/close, stages slider, contact submit e2e with toast, mobile menu + mobile layout.
+
+## Backlog / Next
+- P1: Admin view for enquiries (or email notification via Resend).
+- P1: Real client logos + real project imagery.
+- P2: Dedicated case-study routes (shareable URLs), blog/journal section.
+- P2: WebGL hero upgrade (shader fog / 3D truss), page transition system if multi-page.
+- P2: i18n, analytics events, OG share images.
+
+## Test Credentials
+- None required (no auth). See /app/memory/test_credentials.md.

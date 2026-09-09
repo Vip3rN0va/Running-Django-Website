@@ -1,0 +1,5 @@
+/* Running Django Events — global overrides live in index.css */
+.App {
+    background: #0a0a0b;
+    min-height: 100vh;
+}
