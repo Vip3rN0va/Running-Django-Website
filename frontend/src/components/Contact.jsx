@@ -3,24 +3,44 @@ import { motion } from "framer-motion";
 import { ArrowUpRight, ChevronDown, Loader2 } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
-import { CONTACT, EVENT_TYPES } from "../data/content";
+import { CONTACT, CTA, EVENT_TYPES } from "../data/content";
 import { Magnetic } from "./Magnetic";
+import { SocialRow } from "./SocialIcons";
+
+const INITIAL = { name: "", company: "", email: "", phone: "", event_type: "", message: "" };
 
 const lineVar = (delay) => ({
   hidden: { y: "110%" },
   show: { y: "0%", transition: { duration: 1, delay, ease: [0.22, 1, 0.36, 1] } },
 });
 
-const INITIAL = { name: "", company: "", email: "", phone: "", event_type: "", message: "" };
+const PHONE_RE = /^[+()\-.\s\d]{7,18}$/;
 
 export const Contact = () => {
   const [form, setForm] = useState(INITIAL);
   const [sending, setSending] = useState(false);
+  const [phoneError, setPhoneError] = useState("");
 
-  const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
+  const set = (k) => (e) => {
+    setForm({ ...form, [k]: e.target.value });
+    if (k === "phone") setPhoneError("");
+  };
+
+  const validatePhone = () => {
+    const v = form.phone.trim();
+    if (!v) return "Phone number is required.";
+    if (!PHONE_RE.test(v)) return "Enter a valid phone number (digits, spaces, + allowed).";
+    return "";
+  };
 
   const submit = async (e) => {
     e.preventDefault();
+    const err = validatePhone();
+    if (err) {
+      setPhoneError(err);
+      toast.error("Phone number missing.", { description: err });
+      return;
+    }
     setSending(true);
     try {
       await axios.post(`${process.env.REACT_APP_BACKEND_URL}/api/enquiries`, form);
@@ -83,21 +103,7 @@ export const Contact = () => {
             <div className="font-mono-x text-xs uppercase tracking-[0.25em] text-white/45">{CONTACT.phone}</div>
             <div className="font-mono-x text-xs uppercase tracking-[0.25em] text-white/45">{CONTACT.base}</div>
 
-            <div className="mt-8 flex gap-3">
-              {CONTACT.socials.map((s) => (
-                <Magnetic key={s}>
-                  <a
-                    data-testid={`social-link-${s.toLowerCase()}`}
-                    data-hover
-                    href="#contact"
-                    onClick={(e) => e.preventDefault()}
-                    className="border border-white/15 px-4 py-2 font-mono-x text-[10px] uppercase tracking-[0.2em] text-white/60 transition-colors duration-300 hover:border-[#E50914] hover:bg-[#E50914] hover:text-white"
-                  >
-                    {s}
-                  </a>
-                </Magnetic>
-              ))}
-            </div>
+            <SocialRow className="pt-4" />
           </motion.div>
         </div>
 
@@ -121,7 +127,21 @@ export const Contact = () => {
             <input data-testid="contact-name-input" required placeholder="Name *" value={form.name} onChange={set("name")} className="field" />
             <input data-testid="contact-company-input" placeholder="Company" value={form.company} onChange={set("company")} className="field" />
             <input data-testid="contact-email-input" required type="email" placeholder="Email *" value={form.email} onChange={set("email")} className="field" />
-            <input data-testid="contact-phone-input" placeholder="Phone" value={form.phone} onChange={set("phone")} className="field" />
+            <div>
+              <input
+                data-testid="contact-phone-input"
+                type="tel"
+                placeholder="Phone Number *"
+                value={form.phone}
+                onChange={set("phone")}
+                className={`field ${phoneError ? "!border-[#E50914]" : ""}`}
+              />
+              {phoneError && (
+                <p data-testid="phone-error" className="mt-2 font-mono-x text-[10px] uppercase tracking-[0.15em] text-[#E50914]">
+                  {phoneError}
+                </p>
+              )}
+            </div>
           </div>
 
           <div className="relative mt-5">
@@ -164,7 +184,7 @@ export const Contact = () => {
                 </>
               ) : (
                 <>
-                  Start a Project
+                  {CTA.consult}
                   <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:rotate-45" />
                 </>
               )}

@@ -33,5 +33,17 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - P2: WebGL hero upgrade (shader fog / 3D truss), page transition system if multi-page.
 - P2: i18n, analytics events, OG share images.
 
+## Update v2 (2026-09-15)
+- New supplied RD monogram logo (/public/logo.png) live in header, mobile menu, loader, footer.
+- CTA system: JOIN THE EXPERIENCE (primary red) in hero + navbar; GET A FREE CONSULTATION on contact form; PLAN YOUR EVENT on case-study/about CTAs. "START A PROJECT" removed.
+- Contact form: phone now "Phone Number *", required, custom inline validation messages (empty + invalid format).
+- Multi-page architecture (react-router + page transitions): /, /about, /projects, /projects/:id, /case-studies, /case-studies/:id, /blogs, /blogs/:slug, /privacy-policy, /terms-and-conditions.
+- Homepage work cards now navigate to dedicated project detail pages (modal removed).
+- New home sections: TRUSTED BY infinite logo slider (pause on hover, reusable ClientLogo), WHAT OUR CLIENTS SAY testimonials, AWARDS & RECOGNITION, INSIGHTS & STORIES (2 blogs + 2 case studies + view-all links), THE PEOPLE BEHIND THE EXPERIENCE team preview.
+- Footer rebuilt: logo, Navigate/Legal/Contact columns, social icon row, giant wordmark, "© 2026 Running Django Events. All Rights Reserved."
+- Social icons: Instagram / LinkedIn / X (inline SVGs; lucide dropped brand icons). URLs are empty placeholders in content.js SOCIALS — render "#" until real profile URLs supplied.
+- PLACEHOLDER content marked in data: team names/portraits, testimonials, awards, blog articles, social URLs, legal copy.
+- Fixed: nested whileInView clip-path reveal flakiness (now useInView-driven).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

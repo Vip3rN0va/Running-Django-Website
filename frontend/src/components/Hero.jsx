@@ -103,23 +103,23 @@ export const Hero = ({ started }) => {
         >
           <Magnetic>
             <button
-              data-testid="hero-cta-explore"
+              data-testid="hero-cta-join"
               data-hover
-              onClick={() => scrollToId("work")}
+              onClick={() => scrollToId("contact")}
               className="group flex items-center gap-3 bg-[#E50914] px-8 py-4 font-mono-x text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 hover:bg-[#ff1f2b]"
             >
-              Explore Our Work
+              Join the Experience
               <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:rotate-45" />
             </button>
           </Magnetic>
           <Magnetic>
             <button
-              data-testid="hero-cta-start"
+              data-testid="hero-cta-explore"
               data-hover
-              onClick={() => scrollToId("contact")}
+              onClick={() => scrollToId("work")}
               className="border border-white/25 px-8 py-4 font-mono-x text-xs uppercase tracking-[0.2em] text-white/90 backdrop-blur-sm transition-colors duration-300 hover:border-white hover:bg-white hover:text-black"
             >
-              Start a Project
+              Explore Our Work
             </button>
           </Magnetic>
         </motion.div>

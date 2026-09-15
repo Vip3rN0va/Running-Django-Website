@@ -17,3 +17,12 @@ export const lockScroll = (locked) => {
     document.body.style.overflow = "";
   }
 };
+
+// Navigate to a homepage section from any route.
+export const goHomeSection = (navigate, pathname, id) => {
+  if (pathname === "/") {
+    scrollToId(id);
+  } else {
+    navigate("/", { state: { scrollTo: id } });
+  }
+};

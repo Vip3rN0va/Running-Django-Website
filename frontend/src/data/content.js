@@ -8,11 +8,21 @@ export const IMAGES = {
   reality: img("photo-1501281668745-f7f57925c3b4"),
 };
 
+export const CTA = {
+  primary: "JOIN THE EXPERIENCE",
+  explore: "EXPLORE OUR WORK",
+  consult: "GET A FREE CONSULTATION",
+  plan: "PLAN YOUR EVENT",
+};
+
 export const NAV_LINKS = [
-  { label: "Work", id: "work" },
-  { label: "Capabilities", id: "capabilities" },
-  { label: "Process", id: "process" },
-  { label: "Contact", id: "contact" },
+  { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "Projects", to: "/projects" },
+  { label: "Services", section: "capabilities" },
+  { label: "Blogs", to: "/blogs" },
+  { label: "Case Studies", to: "/case-studies" },
+  { label: "Contact", section: "contact" },
 ];
 
 export const MARQUEE_ITEMS = [
@@ -175,6 +185,26 @@ export const PROJECTS = [
   },
 ];
 
+export const CASE_STUDIES = PROJECTS.map((p) => ({
+  id: p.id,
+  name: p.name,
+  client: p.client,
+  type: p.type,
+  year: p.year,
+  location: p.location,
+  image: p.image,
+  tagline: p.tagline,
+  challenge:
+    "The brief arrived with high stakes and a fixed date: a demanding audience, an ambitious concept and zero room for a second take. Full challenge notes available on request.",
+  concept: p.concept,
+  approach: p.visual,
+  execution: p.execution,
+  result:
+    "Delivered on schedule and on budget, with the full experience running exactly as pre-visualized. Detailed outcomes and references available on request.",
+  stats: p.stats,
+  gallery: p.gallery,
+}));
+
 export const STAGES = [
   {
     key: "idea",
@@ -220,15 +250,113 @@ export const PROCESS = [
   { num: "06", title: "EXECUTE", desc: "Build, rehearse, show-call, strike. A crew that treats opening night like a launch sequence — because it is one.", tags: ["Build", "Show-Call", "Strike"] },
 ];
 
+// PLACEHOLDER wordmarks — replace `image` with the real client logo file when supplied.
 export const CLIENTS = [
-  { name: "NOVA CORP", style: "font-display font-semibold tracking-[0.3em]" },
-  { name: "helix", style: "italic", serif: true },
-  { name: "VELOCE", style: "font-mono-x font-bold tracking-widest" },
-  { name: "APEX SOUND", style: "font-display font-medium tracking-[0.2em]" },
-  { name: "PRISM·X", style: "font-mono-x tracking-[0.35em]" },
-  { name: "ORBITAL", style: "font-display font-semibold tracking-[0.45em]" },
-  { name: "KINETIC", style: "font-display font-bold tracking-tight" },
-  { name: "lumina*", style: "italic", serif: true },
+  { name: "NOVA CORP", image: null, style: "font-display font-semibold tracking-[0.3em]" },
+  { name: "helix", image: null, style: "italic", serif: true },
+  { name: "VELOCE", image: null, style: "font-mono-x font-bold tracking-widest" },
+  { name: "APEX SOUND", image: null, style: "font-display font-medium tracking-[0.2em]" },
+  { name: "PRISM·X", image: null, style: "font-mono-x tracking-[0.35em]" },
+  { name: "ORBITAL", image: null, style: "font-display font-semibold tracking-[0.45em]" },
+  { name: "KINETIC", image: null, style: "font-display font-bold tracking-tight" },
+  { name: "lumina*", image: null, style: "italic", serif: true },
+];
+
+// PLACEHOLDER team — replace name/role/image with supplied founder & co-founder assets.
+export const TEAM = [
+  {
+    key: "founder",
+    name: "FOUNDER NAME",
+    role: "Founder",
+    bio: "Founder bio placeholder — replace with the supplied biography.",
+    image: null,
+  },
+  {
+    key: "cofounder",
+    name: "CO-FOUNDER NAME",
+    role: "Co-Founder",
+    bio: "Co-founder bio placeholder — replace with the supplied biography.",
+    image: null,
+  },
+];
+
+// PLACEHOLDER testimonials — replace with real client quotes when supplied.
+export const TESTIMONIALS = [
+  {
+    quote: "Testimonial placeholder — replace with a real client quote once supplied.",
+    name: "CLIENT NAME",
+    org: "Designation, Company",
+  },
+  {
+    quote: "Testimonial placeholder — replace with a real client quote once supplied.",
+    name: "CLIENT NAME",
+    org: "Designation, Company",
+  },
+  {
+    quote: "Testimonial placeholder — replace with a real client quote once supplied.",
+    name: "CLIENT NAME",
+    org: "Designation, Company",
+  },
+];
+
+// PLACEHOLDER awards — replace with real awards, badges and certifications when supplied.
+export const AWARDS = [
+  { title: "AWARD TITLE", org: "Awarding Body", year: "2026", image: null },
+  { title: "RECOGNITION TITLE", org: "Awarding Body", year: "2025", image: null },
+  { title: "CERTIFICATION", org: "Certifying Body", year: "2025", image: null },
+  { title: "ACHIEVEMENT TITLE", org: "Awarding Body", year: "2024", image: null },
+];
+
+// PLACEHOLDER editorials — replace with published articles when supplied.
+export const BLOGS = [
+  {
+    slug: "directed-not-decorated",
+    category: "Experience Design",
+    title: "Why Great Events Are Directed, Not Decorated",
+    excerpt:
+      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
+    date: "Jul 2026",
+    readTime: "5 min read",
+    cover: img("photo-1514525253161-7a46d19cd819"),
+  },
+  {
+    slug: "render-to-rigging",
+    category: "Visualization",
+    title: "From Render to Rigging: Why 3D Pre-Viz Saves Events",
+    excerpt:
+      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
+    date: "Jun 2026",
+    readTime: "7 min read",
+    cover: img("photo-1618005182384-a83a8bd57fbe"),
+  },
+  {
+    slug: "forty-second-changeover",
+    category: "Production",
+    title: "The Anatomy of a 40-Second Stage Changeover",
+    excerpt:
+      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
+    date: "May 2026",
+    readTime: "6 min read",
+    cover: img("photo-1501281668745-f7f57925c3b4"),
+  },
+  {
+    slug: "brand-worlds",
+    category: "Branding",
+    title: "Building Brand Worlds People Can Actually Walk Into",
+    excerpt:
+      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
+    date: "Apr 2026",
+    readTime: "4 min read",
+    cover: img("photo-1561070791-2526d30994b5"),
+  },
+];
+
+// PLACEHOLDER social URLs — replace with the real Running Django Events profile URLs.
+// A social icon only renders when its platform is listed here.
+export const SOCIALS = [
+  { name: "Instagram", url: "" },
+  { name: "LinkedIn", url: "" },
+  { name: "X", url: "" },
 ];
 
 export const EVENT_TYPES = [
@@ -245,5 +373,4 @@ export const CONTACT = {
   email: "hello@runningdjango.events",
   phone: "+1 (555) 012-3456",
   base: "Mumbai · Dubai · London",
-  socials: ["Instagram", "Behance", "LinkedIn", "X"],
 };

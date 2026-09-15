@@ -1,8 +1,6 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 
-const WORDS = ["RUNNING", "DJANGO"];
-
 export const Loader = ({ onDone }) => {
   const [count, setCount] = useState(0);
 
@@ -28,25 +26,15 @@ export const Loader = ({ onDone }) => {
       transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1] }}
     >
       <div className="overflow-hidden">
-        <div className="flex gap-4 sm:gap-6">
-          {WORDS.map((w, wi) => (
-            <span key={w} className="flex overflow-hidden">
-              {w.split("").map((c, i) => (
-                <motion.span
-                  key={i}
-                  initial={{ y: "110%" }}
-                  animate={{ y: "0%" }}
-                  transition={{ duration: 0.7, delay: 0.15 + (wi * 7 + i) * 0.045, ease: [0.22, 1, 0.36, 1] }}
-                  className={`font-display text-4xl sm:text-6xl font-semibold tracking-tight ${
-                    wi === 1 ? "text-[#E50914]" : "text-[#F4F4F6]"
-                  }`}
-                >
-                  {c}
-                </motion.span>
-              ))}
-            </span>
-          ))}
-        </div>
+        <motion.img
+          src="/logo.png"
+          alt="Running Django Events"
+          initial={{ y: "110%", scale: 0.9 }}
+          animate={{ y: "0%", scale: 1 }}
+          transition={{ duration: 0.9, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+          className="h-28 w-auto sm:h-36"
+          data-testid="loader-logo"
+        />
       </div>
       <motion.div
         initial={{ opacity: 0 }}
@@ -70,7 +58,7 @@ export const Loader = ({ onDone }) => {
         transition={{ delay: 0.8 }}
         className="mt-4 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/30"
       >
-        We create experiences that move
+        Running Django Events — We create experiences that move
       </motion.p>
     </motion.div>
   );
