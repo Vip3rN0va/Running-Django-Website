@@ -122,7 +122,7 @@ export const PROJECTS = [
     stats: [["Attendance", "60K"], ["Artists", "34"], ["Rig Weight", "9.4T"]],
     gallery: [
       img("photo-1492684223066-81342ee5ff30"),
-      img("photo-1514525253161-7a46d19cd819"),
+      img("photo-1514525253161-7a4b6ad7a6c3"),
       img("photo-1533174072545-7a4b6ad7a6c3"),
     ],
   },
@@ -250,16 +250,19 @@ export const PROCESS = [
   { num: "06", title: "EXECUTE", desc: "Build, rehearse, show-call, strike. A crew that treats opening night like a launch sequence — because it is one.", tags: ["Build", "Show-Call", "Strike"] },
 ];
 
-// PLACEHOLDER wordmarks — replace `image` with the real client logo file when supplied.
+// Client logos: 5 supplied PNGs (white-on-transparent, used exactly as provided).
+// Slots 06-10 are editable placeholders — drop the remaining PNGs into /public/clients/ and set `image`.
 export const CLIENTS = [
-  { name: "NOVA CORP", image: null, style: "font-display font-semibold tracking-[0.3em]" },
-  { name: "helix", image: null, style: "italic", serif: true },
-  { name: "VELOCE", image: null, style: "font-mono-x font-bold tracking-widest" },
-  { name: "APEX SOUND", image: null, style: "font-display font-medium tracking-[0.2em]" },
-  { name: "PRISM·X", image: null, style: "font-mono-x tracking-[0.35em]" },
-  { name: "ORBITAL", image: null, style: "font-display font-semibold tracking-[0.45em]" },
-  { name: "KINETIC", image: null, style: "font-display font-bold tracking-tight" },
-  { name: "lumina*", image: null, style: "italic", serif: true },
+  { name: "AI Boomi", image: "/clients/ai-boomi.png" },
+  { name: "Confluent", image: "/clients/confluent.png" },
+  { name: "Goodwin Signs", image: "/clients/goldman.png" },
+  { name: "Kissflow", image: "/clients/kissflow.png" },
+  { name: "MacAdmins", image: "/clients/macadmins.png" },
+  { name: "Client 06", image: null, placeholder: true },
+  { name: "Client 07", image: null, placeholder: true },
+  { name: "Client 08", image: null, placeholder: true },
+  { name: "Client 09", image: null, placeholder: true },
+  { name: "Client 10", image: null, placeholder: true },
 ];
 
 // PLACEHOLDER team — replace name/role/image with supplied founder & co-founder assets.
@@ -280,31 +283,30 @@ export const TEAM = [
   },
 ];
 
-// PLACEHOLDER testimonials — replace with real client quotes when supplied.
+// PLACEHOLDER testimonials — replace quote/name/designation/company and set `logo`
+// to one of the client logo paths (e.g. "/clients/kissflow.png") when supplied.
 export const TESTIMONIALS = [
   {
+    logo: null,
     quote: "Testimonial placeholder — replace with a real client quote once supplied.",
     name: "CLIENT NAME",
-    org: "Designation, Company",
+    designation: "Designation",
+    company: "Company",
   },
   {
+    logo: null,
     quote: "Testimonial placeholder — replace with a real client quote once supplied.",
     name: "CLIENT NAME",
-    org: "Designation, Company",
+    designation: "Designation",
+    company: "Company",
   },
   {
+    logo: null,
     quote: "Testimonial placeholder — replace with a real client quote once supplied.",
     name: "CLIENT NAME",
-    org: "Designation, Company",
+    designation: "Designation",
+    company: "Company",
   },
-];
-
-// PLACEHOLDER awards — replace with real awards, badges and certifications when supplied.
-export const AWARDS = [
-  { title: "AWARD TITLE", org: "Awarding Body", year: "2026", image: null },
-  { title: "RECOGNITION TITLE", org: "Awarding Body", year: "2025", image: null },
-  { title: "CERTIFICATION", org: "Certifying Body", year: "2025", image: null },
-  { title: "ACHIEVEMENT TITLE", org: "Awarding Body", year: "2024", image: null },
 ];
 
 // PLACEHOLDER editorials — replace with published articles when supplied.
@@ -351,12 +353,13 @@ export const BLOGS = [
   },
 ];
 
-// PLACEHOLDER social URLs — replace with the real Running Django Events profile URLs.
-// A social icon only renders when its platform is listed here.
+// Social profiles — only platforms with a valid URL are rendered.
+// FACEBOOK: paste the real URL into the `url` field below to enable the icon.
 export const SOCIALS = [
-  { name: "Instagram", url: "" },
-  { name: "LinkedIn", url: "" },
-  { name: "X", url: "" },
+  { name: "Instagram", url: "https://www.instagram.com/runningdjangoevents" },
+  { name: "LinkedIn", url: "https://in.linkedin.com/company/running-django-events" },
+  { name: "YouTube", url: "https://youtube.com/@runningdjango5645" },
+  { name: "Facebook", url: "" },
 ];
 
 export const EVENT_TYPES = [
@@ -370,7 +373,17 @@ export const EVENT_TYPES = [
 ];
 
 export const CONTACT = {
-  email: "hello@runningdjango.events",
-  phone: "+1 (555) 012-3456",
-  base: "Mumbai · Dubai · London",
+  email: "info@runningdjango.in",
+  phone: "+91 9543566777",
+  base: "Chennai",
+};
+
+export const COMPANY = {
+  legalName: "RUNNING DJANGO EVENTS",
+  brandName: "Running Django Events",
+  address:
+    "ASV Chandilya Towers, Evolve Business Spaces, Nehru Nagar, Chennai, Thoraipakkam, Tamil Nadu 600097",
+  email: "info@runningdjango.in",
+  phone: "+91 9543566777",
+  website: "www.runningdjango.in",
 };

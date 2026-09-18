@@ -1,6 +1,5 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
-import { Awards } from "../components/Awards";
 import { Capabilities } from "../components/Capabilities";
 import { Clientele } from "../components/Clientele";
 import { Contact } from "../components/Contact";
@@ -40,7 +39,6 @@ export default function Home({ started }) {
       <Process />
       <Clientele />
       <Testimonials />
-      <Awards />
       <Insights />
       <TeamPreview />
       <Contact />

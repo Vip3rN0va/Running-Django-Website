@@ -4,7 +4,7 @@ export const ClientLogo = ({ client, index }) => (
   <div
     data-testid={`client-logo-${index}`}
     data-hover
-    className="group flex h-24 w-56 shrink-0 items-center justify-center border border-white/[0.06] bg-[#0D0D0F] px-8 transition-colors duration-500 hover:border-[#E50914]/40 hover:bg-[#121215] sm:h-28 sm:w-64"
+    className="group flex h-16 shrink-0 items-center justify-center sm:h-20"
   >
     {client.image ? (
       <img
@@ -12,13 +12,10 @@ export const ClientLogo = ({ client, index }) => (
         alt={client.name}
         loading="lazy"
         decoding="async"
-        className="max-h-10 w-auto object-contain opacity-40 grayscale transition-all duration-500 group-hover:opacity-100 group-hover:grayscale-0"
+        className="h-8 w-auto max-w-[130px] object-contain opacity-55 transition-opacity duration-500 group-hover:opacity-100 sm:h-10 sm:max-w-[170px]"
       />
     ) : (
-      <span
-        className={`whitespace-nowrap text-lg text-white/25 transition-all duration-500 group-hover:text-white group-hover:[text-shadow:0_0_28px_rgba(229,9,20,0.6)] sm:text-xl ${client.style}`}
-        style={client.serif ? { fontFamily: "Georgia, serif" } : undefined}
-      >
+      <span className="border border-dashed border-white/15 px-4 py-2 font-mono-x text-[9px] uppercase tracking-[0.3em] text-white/25 transition-colors duration-500 group-hover:border-[#E50914]/40 group-hover:text-white/50">
         {client.name}
       </span>
     )}
@@ -36,17 +33,13 @@ export const Clientele = () => (
     </div>
 
     <div className="marquee-hover-pause relative overflow-hidden" data-testid="clientele-slider">
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-[#0D0D0F] to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-[#0D0D0F] to-transparent" />
-      <div className="animate-marquee flex w-max gap-3 pr-3">
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-[#0D0D0F] to-transparent sm:w-28" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-[#0D0D0F] to-transparent sm:w-28" />
+      <div className="animate-marquee flex w-max items-center gap-14 pr-14 sm:gap-20 sm:pr-20">
         {[...CLIENTS, ...CLIENTS].map((c, i) => (
           <ClientLogo key={`${c.name}-${i}`} client={c} index={i} />
         ))}
       </div>
     </div>
-
-    <p className="mt-8 text-center font-mono-x text-[9px] uppercase tracking-[0.3em] text-white/25">
-      Client logos are placeholders — replaced with supplied brand assets
-    </p>
   </section>
 );

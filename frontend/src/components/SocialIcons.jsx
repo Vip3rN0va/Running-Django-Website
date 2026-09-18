@@ -33,34 +33,49 @@ const LinkedinIcon = ({ size }) => (
   </StrokeIcon>
 );
 
-const XIcon = ({ size = 15 }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z" />
-  </svg>
+const YoutubeIcon = ({ size }) => (
+  <StrokeIcon size={size}>
+    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.92 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z" />
+    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+  </StrokeIcon>
 );
 
-const ICONS = { Instagram: InstagramIcon, LinkedIn: LinkedinIcon, X: XIcon };
-
-export const SocialRow = ({ className = "", iconClassName = "" }) => (
-  <div className={`flex gap-3 ${className}`} data-testid="social-links">
-    {SOCIALS.map((s) => {
-      const Icon = ICONS[s.name];
-      if (!Icon) return null;
-      return (
-        <Magnetic key={s.name}>
-          <a
-            data-testid={`social-link-${s.name.toLowerCase()}`}
-            data-hover
-            href={s.url || "#"}
-            target={s.url ? "_blank" : undefined}
-            rel={s.url ? "noopener noreferrer" : undefined}
-            aria-label={s.name}
-            className={`flex h-11 w-11 items-center justify-center border border-white/15 text-white/60 transition-all duration-300 hover:border-[#E50914] hover:bg-[#E50914] hover:text-white ${iconClassName}`}
-          >
-            <Icon size={15} />
-          </a>
-        </Magnetic>
-      );
-    })}
-  </div>
+const FacebookIcon = ({ size }) => (
+  <StrokeIcon size={size}>
+    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+  </StrokeIcon>
 );
+
+const ICONS = {
+  Instagram: InstagramIcon,
+  LinkedIn: LinkedinIcon,
+  YouTube: YoutubeIcon,
+  Facebook: FacebookIcon,
+};
+
+export const SocialRow = ({ className = "", iconClassName = "" }) => {
+  const links = SOCIALS.filter((s) => s.url && ICONS[s.name]);
+  return (
+    <div className={`flex gap-3 ${className}`} data-testid="social-links">
+      {links.map((s) => {
+        const Icon = ICONS[s.name];
+        return (
+          <Magnetic key={s.name}>
+            <a
+              data-testid={`social-link-${s.name.toLowerCase()}`}
+              data-hover
+              href={s.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={s.name}
+              title={s.name}
+              className={`flex h-11 w-11 items-center justify-center border border-white/15 text-white/60 transition-all duration-300 hover:border-[#E50914] hover:bg-[#E50914] hover:text-white ${iconClassName}`}
+            >
+              <Icon size={15} />
+            </a>
+          </Magnetic>
+        );
+      })}
+    </div>
+  );
+};

@@ -45,5 +45,15 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - PLACEHOLDER content marked in data: team names/portraits, testimonials, awards, blog articles, social URLs, legal copy.
 - Fixed: nested whileInView clip-path reveal flakiness (now useInView-driven).
 
+## Update v3 (2026-09-18)
+- Clientele slider now uses 5 supplied client PNG logos (AI Boomi, Confluent, Goodwin Signs, Kissflow, MacAdmins — white-on-transparent, cardless, pause-on-hover) + 5 editable placeholder slots (clients 06-10; drop PNGs into /public/clients/ and set `image` in content.js).
+- Testimonials cards have a client-logo slot per card (TESTIMONIALS[].logo in content.js); quotes/names remain marked placeholders.
+- Socials: Instagram/LinkedIn/YouTube with real URLs; Facebook entry exists but hidden until URL pasted (content.js SOCIALS); X removed; Behance fully absent.
+- Awards & Recognition section completely removed from homepage.
+- Hero/header overlap fixed: hero section now min-h-[100svh] with header-height spacer; verified desktop + mobile.
+- Contact info updated everywhere (contact section, footer, mobile menu, legal pages): +91 9543566777, info@runningdjango.in, Chennai.
+- Privacy Policy: full company-specific 12-section policy with ASV Chandilya Towers address block. Terms & Conditions: full 14-section terms with contact block.
+- Pending user ask from earlier (paused): Resend email integration for enquiry notifications.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

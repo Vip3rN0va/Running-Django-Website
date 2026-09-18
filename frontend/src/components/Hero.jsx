@@ -41,9 +41,10 @@ export const Hero = ({ started }) => {
       id="top"
       ref={ref}
       onMouseMove={onMouseMove}
-      className="relative flex h-[100svh] min-h-[620px] flex-col justify-end overflow-hidden"
+      className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden"
       data-testid="hero-section"
     >
+      <div className="h-20 shrink-0 sm:h-24" aria-hidden="true" />
       <motion.div className="absolute inset-[-5%]" style={{ x: bgX, y: bgY }}>
         <img
           src={IMAGES.hero}
