@@ -55,5 +55,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Privacy Policy: full company-specific 12-section policy with ASV Chandilya Towers address block. Terms & Conditions: full 14-section terms with contact block.
 - Pending user ask from earlier (paused): Resend email integration for enquiry notifications.
 
+## Update v4 (2026-09-18)
+- All 10 client logos live in the TRUSTED BY slider: AI Boomi, Confluent, Goodwin Signs, Kissflow, MacAdmins, Mangaldeep, o9 Solutions, Pernod Ricard, The World Bank, Zuari Cement (files in /public/clients/).
+- Resend (Emergent-managed) email alerts enabled: every enquiry POST /api/enquiries now sends a branded notification to OWNER_EMAIL (info@runningdjango.in) with full enquiry details; reply-to set to info@runningdjango.in. Enquiry still saves to MongoDB even if email fails. Verified end-to-end with a live test send (202 Accepted, email id returned).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

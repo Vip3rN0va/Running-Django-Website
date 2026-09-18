@@ -250,19 +250,18 @@ export const PROCESS = [
   { num: "06", title: "EXECUTE", desc: "Build, rehearse, show-call, strike. A crew that treats opening night like a launch sequence — because it is one.", tags: ["Build", "Show-Call", "Strike"] },
 ];
 
-// Client logos: 5 supplied PNGs (white-on-transparent, used exactly as provided).
-// Slots 06-10 are editable placeholders — drop the remaining PNGs into /public/clients/ and set `image`.
+// Client logos: 10 supplied PNGs (white-on-transparent, used exactly as provided).
 export const CLIENTS = [
   { name: "AI Boomi", image: "/clients/ai-boomi.png" },
   { name: "Confluent", image: "/clients/confluent.png" },
   { name: "Goodwin Signs", image: "/clients/goldman.png" },
   { name: "Kissflow", image: "/clients/kissflow.png" },
   { name: "MacAdmins", image: "/clients/macadmins.png" },
-  { name: "Client 06", image: null, placeholder: true },
-  { name: "Client 07", image: null, placeholder: true },
-  { name: "Client 08", image: null, placeholder: true },
-  { name: "Client 09", image: null, placeholder: true },
-  { name: "Client 10", image: null, placeholder: true },
+  { name: "Mangaldeep", image: "/clients/mangaldeep.png" },
+  { name: "o9 Solutions", image: "/clients/o9.png" },
+  { name: "Pernod Ricard", image: "/clients/pernod-ricard.png" },
+  { name: "The World Bank", image: "/clients/world-bank.png" },
+  { name: "Zuari Cement", image: "/clients/zuari.png" },
 ];
 
 // PLACEHOLDER team — replace name/role/image with supplied founder & co-founder assets.
