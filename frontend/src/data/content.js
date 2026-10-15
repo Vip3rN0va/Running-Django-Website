@@ -264,21 +264,21 @@ export const CLIENTS = [
   { name: "Zuari Cement", image: "/clients/zuari.png" },
 ];
 
-// PLACEHOLDER team — replace name/role/image with supplied founder & co-founder assets.
+// Founders — supplied portraits.
 export const TEAM = [
   {
     key: "founder",
-    name: "FOUNDER NAME",
+    name: "SWAROOP KRISHNA",
     role: "Founder",
-    bio: "Founder bio placeholder — replace with the supplied biography.",
-    image: null,
+    bio: "Founder of Running Django Events — leading creative direction and experience design from Chennai.",
+    image: "/team/swaroop-krishna.webp",
   },
   {
     key: "cofounder",
-    name: "CO-FOUNDER NAME",
+    name: "KIRAN SARIN",
     role: "Co-Founder",
-    bio: "Co-founder bio placeholder — replace with the supplied biography.",
-    image: null,
+    bio: "Co-Founder of Running Django Events — driving production, planning and flawless execution.",
+    image: "/team/kiran-sarin.webp",
   },
 ];
 

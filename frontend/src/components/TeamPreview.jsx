@@ -95,9 +95,6 @@ export const TeamPreview = () => {
       </div>
 
       <TeamGrid />
-      <p className="mt-8 font-mono-x text-[9px] uppercase tracking-[0.3em] text-white/25">
-        Names & portraits are placeholders — replaced with supplied team assets
-      </p>
     </section>
   );
 };

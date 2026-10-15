@@ -59,5 +59,8 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - All 10 client logos live in the TRUSTED BY slider: AI Boomi, Confluent, Goodwin Signs, Kissflow, MacAdmins, Mangaldeep, o9 Solutions, Pernod Ricard, The World Bank, Zuari Cement (files in /public/clients/).
 - Resend (Emergent-managed) email alerts enabled: every enquiry POST /api/enquiries now sends a branded notification to OWNER_EMAIL (info@runningdjango.in) with full enquiry details; reply-to set to info@runningdjango.in. Enquiry still saves to MongoDB even if email fails. Verified end-to-end with a live test send (202 Accepted, email id returned).
 
+## Update v5 (2026-10-15)
+- Real founder portraits live: Swaroop Krishna (Founder) and Kiran Sarin (Co-Founder) in the homepage team section and /about Leadership (files in /public/team/); placeholder notes removed.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

@@ -77,9 +77,6 @@ export default function About() {
           </h2>
         </div>
         <TeamGrid large />
-        <p className="mt-8 font-mono-x text-[9px] uppercase tracking-[0.3em] text-white/25">
-          Names, designations & portraits are placeholders — replaced with supplied team assets
-        </p>
       </section>
 
       <section className="border-t border-white/[0.06] px-5 py-20 sm:px-10 lg:px-16" data-testid="about-creed">
