@@ -50,26 +50,6 @@ export const StudyLayout = ({
       </div>
 
       <div className="px-5 py-16 sm:px-10 lg:px-16">
-        <div className="grid gap-10 border-b border-white/[0.08] pb-14 md:grid-cols-4">
-          {meta.map(([k, v]) => (
-            <div key={k}>
-              <div className="font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">{k}</div>
-              <div className="mt-2 font-display text-lg text-white">{v}</div>
-            </div>
-          ))}
-        </div>
-
-        {stats.length > 0 && (
-          <div className="grid gap-8 py-16 md:grid-cols-3">
-            {stats.map(([k, v]) => (
-              <div key={k} className="border border-white/[0.08] bg-[#121215] p-6">
-                <div className="font-display text-4xl font-semibold text-white">{v}</div>
-                <div className="mt-1 font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/40">{k}</div>
-              </div>
-            ))}
-          </div>
-        )}
-
         {sections.map((s, i) => (
           <motion.div
             key={s.num}
@@ -98,27 +78,6 @@ export const StudyLayout = ({
             )}
           </motion.div>
         ))}
-
-        {gallery.length > 0 && (
-          <div className="border-t border-white/[0.08] py-16">
-            <div className="mb-8 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-              Gallery / Behind the Scenes
-            </div>
-            <div className="grid gap-4 sm:grid-cols-3">
-              {gallery.map((g, i) => (
-                <div key={i} className="group/g overflow-hidden">
-                  <img
-                    src={g}
-                    alt={`${name} gallery ${i + 1}`}
-                    loading="lazy"
-                    decoding="async"
-                    className="aspect-[4/3] w-full object-cover transition-transform duration-[1.2s] group-hover/g:scale-110"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
 
         <Magnetic className="w-full">
           <button
