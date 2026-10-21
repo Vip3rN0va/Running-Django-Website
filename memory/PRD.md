@@ -62,5 +62,15 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v5 (2026-10-15)
 - Real founder portraits live: Swaroop Krishna (Founder) and Kiran Sarin (Co-Founder) in the homepage team section and /about Leadership (files in /public/team/); placeholder notes removed.
 
+## Update v6 (2026-10-21)
+- Facebook icon live (https://www.facebook.com/runningdjango) in footer + contact social rows.
+- Enquiry notifications now go to contact@runningdjango.in (OWNER_EMAIL); secrets stay server-side only.
+- Project Brief form: phone field fully removed; project description now optional; form submits with just name/email/event type (verified).
+- Branch locations everywhere: Chennai, Bangalore, Goa (India) + Dubai, UAE — contact section grid, footer list, mobile menu.
+- Blogs & Case Studies removed from top nav; now in footer's legal/secondary column. Pages/routes untouched.
+- Primary CTA everywhere: "LET'S CREATE A NEW EVENT" (hero + navbar), style unchanged.
+- Clientele slider moved to sit immediately below WHAT WE BUILD (order verified: capabilities → clientele → work).
+- Responsive re-checked: no horizontal overflow, mobile hero/menu/slider/footer all clean.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

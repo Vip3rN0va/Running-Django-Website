@@ -7,6 +7,8 @@ import { Logo } from "./Logo";
 import { SocialRow } from "./SocialIcons";
 
 const LEGAL = [
+  { label: "Blogs", to: "/blogs" },
+  { label: "Case Studies", to: "/case-studies" },
   { label: "Privacy Policy", to: "/privacy-policy" },
   { label: "Terms & Conditions", to: "/terms-and-conditions" },
 ];
@@ -85,7 +87,14 @@ export const Footer = () => {
               {CONTACT.email}
             </a>
             <div>{CONTACT.phone}</div>
-            <div>{CONTACT.base}</div>
+            <div className="space-y-1.5 pt-1">
+              {CONTACT.locations.map((loc) => (
+                <div key={loc} className="flex items-center gap-2 text-white/45">
+                  <span className="h-1 w-1 rounded-full bg-[#E50914]" />
+                  {loc}
+                </div>
+              ))}
+            </div>
           </div>
         </motion.div>
       </div>

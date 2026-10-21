@@ -142,7 +142,7 @@ export const Navbar = () => {
               className="mt-10 flex flex-col gap-2 font-mono-x text-xs uppercase tracking-[0.2em] text-white/40"
             >
               <span>{CONTACT.email}</span>
-              <span>{CONTACT.base}</span>
+              <span>{CONTACT.locations.join(" · ")}</span>
             </motion.div>
           </motion.div>
         )}

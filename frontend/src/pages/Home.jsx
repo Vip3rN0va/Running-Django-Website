@@ -32,12 +32,12 @@ export default function Home({ started }) {
       <Marquee />
       <Statement />
       <Capabilities />
+      <Clientele />
       <Work />
       <Stages />
       <World />
       <Why />
       <Process />
-      <Clientele />
       <Testimonials />
       <Insights />
       <TeamPreview />

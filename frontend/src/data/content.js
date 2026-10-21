@@ -9,7 +9,7 @@ export const IMAGES = {
 };
 
 export const CTA = {
-  primary: "JOIN THE EXPERIENCE",
+  primary: "LET'S CREATE A NEW EVENT",
   explore: "EXPLORE OUR WORK",
   consult: "GET A FREE CONSULTATION",
   plan: "PLAN YOUR EVENT",
@@ -20,8 +20,6 @@ export const NAV_LINKS = [
   { label: "About", to: "/about" },
   { label: "Projects", to: "/projects" },
   { label: "Services", section: "capabilities" },
-  { label: "Blogs", to: "/blogs" },
-  { label: "Case Studies", to: "/case-studies" },
   { label: "Contact", section: "contact" },
 ];
 
@@ -122,7 +120,7 @@ export const PROJECTS = [
     stats: [["Attendance", "60K"], ["Artists", "34"], ["Rig Weight", "9.4T"]],
     gallery: [
       img("photo-1492684223066-81342ee5ff30"),
-      img("photo-1514525253161-7a4b6ad7a6c3"),
+      img("photo-1514525253161-7a46d19cd819"),
       img("photo-1533174072545-7a4b6ad7a6c3"),
     ],
   },
@@ -353,12 +351,11 @@ export const BLOGS = [
 ];
 
 // Social profiles — only platforms with a valid URL are rendered.
-// FACEBOOK: paste the real URL into the `url` field below to enable the icon.
 export const SOCIALS = [
   { name: "Instagram", url: "https://www.instagram.com/runningdjangoevents" },
   { name: "LinkedIn", url: "https://in.linkedin.com/company/running-django-events" },
   { name: "YouTube", url: "https://youtube.com/@runningdjango5645" },
-  { name: "Facebook", url: "" },
+  { name: "Facebook", url: "https://www.facebook.com/runningdjango" },
 ];
 
 export const EVENT_TYPES = [
@@ -374,7 +371,7 @@ export const EVENT_TYPES = [
 export const CONTACT = {
   email: "info@runningdjango.in",
   phone: "+91 9543566777",
-  base: "Chennai",
+  locations: ["Chennai, India", "Bangalore, India", "Goa, India", "Dubai, UAE"],
 };
 
 export const COMPANY = {
