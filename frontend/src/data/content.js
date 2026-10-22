@@ -369,7 +369,7 @@ export const EVENT_TYPES = [
 ];
 
 export const CONTACT = {
-  email: "info@runningdjango.in",
+  email: "contact@runningdjango.in",
   phone: "+91 9543566777",
   locations: ["Chennai, India", "Bangalore, India", "Goa, India", "Dubai, UAE"],
 };

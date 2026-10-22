@@ -2,11 +2,11 @@ import { MARQUEE_ITEMS } from "../data/content";
 
 const Row = ({ items, className, animClass, outline }) => (
   <div className={`flex overflow-hidden border-white/[0.06] ${className}`}>
-    <div className={`flex shrink-0 items-center gap-10 whitespace-nowrap py-5 pr-10 ${animClass}`}>
+    <div className={`flex shrink-0 items-center gap-16 whitespace-nowrap py-5 pr-16 sm:gap-24 sm:pr-24 ${animClass}`}>
       {[...items, ...items].map((t, i) => (
-        <span key={i} className="flex items-center gap-10">
+        <span key={i} className="flex items-center gap-16 sm:gap-24">
           <span
-            className={`font-display text-3xl font-semibold uppercase tracking-tight sm:text-5xl ${
+            className={`font-display text-3xl font-semibold uppercase tracking-wide sm:text-5xl ${
               outline ? "text-outline" : "text-[#F4F4F6]"
             }`}
           >
