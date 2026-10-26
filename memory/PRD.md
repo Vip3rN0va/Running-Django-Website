@@ -72,5 +72,10 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Clientele slider moved to sit immediately below WHAT WE BUILD (order verified: capabilities → clientele → work).
 - Responsive re-checked: no horizontal overflow, mobile hero/menu/slider/footer all clean.
 
+## Update v7 (2026-10-26)
+- New "OUR GLOBAL FOOTPRINT" section immediately after hero: real d3-geo Natural Earth world map (topojson bundled at /public/data/world-countries.json, Antarctica filtered), 22 city pins at verified lat/lng from single source src/data/geo.js, collision-relaxed overlapping pins, hover tooltips, pulsing country rings + country chip row, floating glass panel with eased count-up (e.g. 28+ UAE), country fill highlight, subduing of other markers, Esc/outside-click close, keyboard focusable pins/chips, sr-only summary, reduced-motion support. Countries: US 12+, Mexico 1+, Italy 2+, Croatia 1+, UAE 28+, Sri Lanka 16+, Thailand 20+, Vietnam 2+, Singapore 2+, Australia 1+.
+- Data ambiguity flagged: "Qatar City" supplied under UAE is placed at its true coordinates (Doha, Qatar 25.2854, 51.5310) while remaining in the UAE group per the spreadsheet.
+- Singapore has no polygon in 110m topojson, so its country-fill highlight doesn't apply (pin works).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

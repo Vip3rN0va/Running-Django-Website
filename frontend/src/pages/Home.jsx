@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import { Capabilities } from "../components/Capabilities";
 import { Clientele } from "../components/Clientele";
 import { Contact } from "../components/Contact";
+import { GlobalFootprint } from "../components/GlobalFootprint";
 import { Hero } from "../components/Hero";
 import { Insights } from "../components/Insights";
 import { Marquee } from "../components/Marquee";
@@ -29,6 +30,7 @@ export default function Home({ started }) {
   return (
     <>
       <Hero started={started} />
+      <GlobalFootprint />
       <Marquee />
       <Statement />
       <Capabilities />
