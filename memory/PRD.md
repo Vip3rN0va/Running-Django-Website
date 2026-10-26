@@ -77,5 +77,8 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Data ambiguity flagged: "Qatar City" supplied under UAE is placed at its true coordinates (Doha, Qatar 25.2854, 51.5310) while remaining in the UAE group per the spreadsheet.
 - Singapore has no polygon in 110m topojson, so its country-fill highlight doesn't apply (pin works).
 
+## Update v8 (2026-10-26)
+- Global map: country anchor markers are now red circles with white pin glyphs (pulse retained); each event country is filled with its own muted accent color (US blue, Mexico amber, Italy green, Croatia violet, UAE brand red, Sri Lanka teal, Thailand pink, Vietnam yellow, Singapore cyan, Australia coral) with matching colored borders, chip dots, tooltip labels and panel accents; selecting a country deepens its fill.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

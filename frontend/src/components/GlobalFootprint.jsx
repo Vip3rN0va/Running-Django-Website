@@ -1,6 +1,6 @@
 import { geoNaturalEarth1, geoPath } from "d3-geo";
 import { useInView } from "framer-motion";
-import { X } from "lucide-react";
+import { MapPin, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { feature } from "topojson-client";
 import { GEO_COUNTRIES, GEO_TOTAL_EVENTS } from "../data/geo";
@@ -37,7 +37,7 @@ const CountryPanel = ({ country, reduced, onClose }) => {
       role="dialog"
       aria-label={`${country.name}: ${country.total}+ events across ${country.cities.length} cities`}
     >
-      <div className="absolute left-0 top-0 h-[2px] w-full bg-[#E50914]" />
+      <div className="absolute left-0 top-0 h-[2px] w-full" style={{ background: country.color }} />
       <div className="flex items-center justify-between">
         <span className="font-mono-x text-[9px] uppercase tracking-[0.3em] text-white/40">Country</span>
         <button
@@ -62,13 +62,13 @@ const CountryPanel = ({ country, reduced, onClose }) => {
         >
           {count}
         </span>
-        <span className="font-display text-2xl font-semibold text-[#E50914]">+</span>
+        <span className="font-display text-2xl font-semibold" style={{ color: country.color }}>+</span>
         <span className="ml-2 font-mono-x text-[9px] uppercase tracking-[0.3em] text-white/40">Events</span>
       </div>
       <ul className="mt-4 max-h-36 space-y-1.5 overflow-y-auto border-t border-white/[0.08] pt-3">
         {country.cities.map((ct) => (
           <li key={ct.name} className="flex items-center gap-2.5 text-xs text-white/65">
-            <span className="h-1 w-1 shrink-0 rounded-full bg-[#E50914]" />
+            <span className="h-1 w-1 shrink-0 rounded-full" style={{ background: country.color }} />
             {ct.name}
           </li>
         ))}
@@ -197,6 +197,13 @@ export const GlobalFootprint = () => {
   }, [anchorPin, size]);
 
   const activeTopo = active?.topoName;
+  const colorByTopo = useMemo(() => {
+    const m = {};
+    GEO_COUNTRIES.forEach((c) => {
+      m[c.topoName] = c.color;
+    });
+    return m;
+  }, []);
 
   return (
     <section
@@ -240,16 +247,26 @@ export const GlobalFootprint = () => {
 
         {geoms && pathGen && (
           <svg width={size.w} height={size.h} className="block" aria-hidden="true">
-            {geoms.map((g) => (
-              <path
-                key={g.properties.name}
-                d={pathGen(g)}
-                fill={g.properties.name === activeTopo ? "rgba(229,9,20,0.14)" : "#17171B"}
-                stroke="rgba(255,255,255,0.08)"
-                strokeWidth={0.5}
-                style={{ transition: "fill 0.5s ease" }}
-              />
-            ))}
+            {geoms.map((g) => {
+              const cColor = colorByTopo[g.properties.name];
+              const isActive = g.properties.name === activeTopo;
+              return (
+                <path
+                  key={g.properties.name}
+                  d={pathGen(g)}
+                  fill={
+                    isActive
+                      ? `${cColor}66`
+                      : cColor
+                        ? `${cColor}2E`
+                        : "#17171B"
+                  }
+                  stroke={cColor ? `${cColor}80` : "rgba(255,255,255,0.08)"}
+                  strokeWidth={cColor ? 0.8 : 0.5}
+                  style={{ transition: "fill 0.5s ease, stroke 0.5s ease" }}
+                />
+              );
+            })}
           </svg>
         )}
 
@@ -316,10 +333,11 @@ export const GlobalFootprint = () => {
                 }}
               >
                 <span
-                  className={`relative block h-4 w-4 rounded-full border-2 bg-[#E50914]/15 backdrop-blur-sm transition-colors duration-300 ${
-                    active?.name === p.country ? "border-[#E50914]" : "border-[#E50914]/60"
+                  className={`relative flex h-6 w-6 items-center justify-center rounded-full bg-[#E50914] shadow-[0_0_14px_rgba(229,9,20,0.6)] transition-transform duration-300 hover:scale-110 ${
+                    active?.name === p.country ? "scale-110" : ""
                   }`}
                 >
+                  <MapPin size={11} className="text-white" strokeWidth={2.5} />
                   {!reduced && (
                     <span className="pin-pulse absolute inset-0 rounded-full border border-[#E50914]" />
                   )}
@@ -336,7 +354,12 @@ export const GlobalFootprint = () => {
             data-testid="city-tooltip"
           >
             <span className="font-display text-xs font-semibold uppercase tracking-wide text-white">{tip.name}</span>
-            <span className="ml-2 font-mono-x text-[9px] uppercase tracking-[0.2em] text-[#E50914]">{tip.country}</span>
+            <span
+              className="ml-2 font-mono-x text-[9px] uppercase tracking-[0.2em]"
+              style={{ color: GEO_COUNTRIES.find((c) => c.name === tip.country)?.color || "#E50914" }}
+            >
+              {tip.country}
+            </span>
           </div>
         )}
 
@@ -373,7 +396,8 @@ export const GlobalFootprint = () => {
                 : "border-white/12 text-white/55 hover:border-white/40 hover:text-white"
             }`}
           >
-            {c.name} <span className="text-[#E50914]">{c.total}+</span>
+            <span className="mr-1 inline-block h-1.5 w-1.5 rounded-full align-middle" style={{ background: c.color }} />
+            {c.name} <span style={{ color: c.color }}>{c.total}+</span>
           </button>
         ))}
       </div>

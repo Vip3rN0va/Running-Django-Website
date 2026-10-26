@@ -5,6 +5,7 @@
 export const GEO_COUNTRIES = [
   {
     name: "United States",
+    color: "#5B8DEF",
     topoName: "United States of America",
     total: 12,
     cities: [
@@ -18,18 +19,21 @@ export const GEO_COUNTRIES = [
   },
   {
     name: "Mexico",
+    color: "#E09145",
     topoName: "Mexico",
     total: 1,
     cities: [{ name: "Mexico City", lat: 19.4326, lng: -99.1332 }],
   },
   {
     name: "Italy",
+    color: "#6FBF8A",
     topoName: "Italy",
     total: 2,
     cities: [{ name: "Milan", lat: 45.4642, lng: 9.19 }],
   },
   {
     name: "Croatia",
+    color: "#B48ADB",
     topoName: "Croatia",
     total: 1,
     cities: [
@@ -40,6 +44,7 @@ export const GEO_COUNTRIES = [
   },
   {
     name: "United Arab Emirates",
+    color: "#E50914",
     topoName: "United Arab Emirates",
     total: 28,
     cities: [
@@ -50,6 +55,7 @@ export const GEO_COUNTRIES = [
   },
   {
     name: "Sri Lanka",
+    color: "#45C4B0",
     topoName: "Sri Lanka",
     total: 16,
     cities: [
@@ -60,6 +66,7 @@ export const GEO_COUNTRIES = [
   },
   {
     name: "Thailand",
+    color: "#E0659A",
     topoName: "Thailand",
     total: 20,
     cities: [
@@ -70,18 +77,21 @@ export const GEO_COUNTRIES = [
   },
   {
     name: "Vietnam",
+    color: "#D9C14E",
     topoName: "Vietnam",
     total: 2,
     cities: [{ name: "Ho Chi Minh City", lat: 10.8231, lng: 106.6297 }],
   },
   {
     name: "Singapore",
+    color: "#5BC8E8",
     topoName: "Singapore",
     total: 2,
     cities: [{ name: "Singapore", lat: 1.3521, lng: 103.8198 }],
   },
   {
     name: "Australia",
+    color: "#E07A5F",
     topoName: "Australia",
     total: 1,
     cities: [{ name: "Sydney", lat: -33.8688, lng: 151.2093 }],
