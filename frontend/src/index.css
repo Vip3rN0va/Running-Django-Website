@@ -128,8 +128,19 @@ body {
     animation: marquee 34s linear infinite;
 }
 
-.marquee-hover-pause:hover .animate-marquee {
+.marquee-hover-pause:hover .animate-marquee,
+.marquee-hover-pause:hover .animate-testimonials {
     animation-play-state: paused;
+}
+
+.animate-testimonials {
+    animation: marquee 48s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-testimonials {
+        animation: none;
+    }
 }
 
 .animate-marquee-slow {

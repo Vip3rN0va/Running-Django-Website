@@ -80,5 +80,8 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v8 (2026-10-26)
 - Global map: country anchor markers are now red circles with white pin glyphs (pulse retained); each event country is filled with its own muted accent color (US blue, Mexico amber, Italy green, Croatia violet, UAE brand red, Sri Lanka teal, Thailand pink, Vietnam yellow, Singapore cyan, Australia coral) with matching colored borders, chip dots, tooltip labels and panel accents; selecting a country deepens its fill.
 
+## Update v9 (2026-10-26)
+- Real testimonials live: Pooja (Confluent), Aravind (Mudhal VC), Vishesh — Partner (Speciale Invest) with supplied logos (Mudhal VC + Speciale Invest added to /public/clients/). Section is now a slow infinite horizontal loop (48s) with pause-on-hover, hover lift + red accent line, edge fades, reduced-motion static fallback.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

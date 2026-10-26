@@ -280,29 +280,31 @@ export const TEAM = [
   },
 ];
 
-// PLACEHOLDER testimonials — replace quote/name/designation/company and set `logo`
-// to one of the client logo paths (e.g. "/clients/kissflow.png") when supplied.
+// Client testimonials with supplied logos.
 export const TESTIMONIALS = [
   {
-    logo: null,
-    quote: "Testimonial placeholder — replace with a real client quote once supplied.",
-    name: "CLIENT NAME",
-    designation: "Designation",
-    company: "Company",
+    logo: "/clients/confluent.png",
+    quote:
+      "Working with Running Django makes every offsite feel effortless. We truly couldn't ask for a better partner to keep things running so smoothly.",
+    name: "POOJA",
+    designation: "",
+    company: "Confluent",
   },
   {
-    logo: null,
-    quote: "Testimonial placeholder — replace with a real client quote once supplied.",
-    name: "CLIENT NAME",
-    designation: "Designation",
-    company: "Company",
+    logo: "/clients/mudhal-vc.png",
+    quote:
+      "Whenever we're planning an event—personal or professional—Swarup and Kiran are our absolute go-to team. They handle every single detail with incredible efficiency.",
+    name: "ARAVIND",
+    designation: "",
+    company: "Mudhal VC",
   },
   {
-    logo: null,
-    quote: "Testimonial placeholder — replace with a real client quote once supplied.",
-    name: "CLIENT NAME",
-    designation: "Designation",
-    company: "Company",
+    logo: "/clients/speciale-invest.png",
+    quote:
+      "Running Django has been our trusted event partner from day one, and honestly, we've never looked back.",
+    name: "VISHESH",
+    designation: "Partner",
+    company: "Speciale Invest",
   },
 ];
 
