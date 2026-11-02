@@ -5,14 +5,11 @@ import { Clientele } from "../components/Clientele";
 import { Contact } from "../components/Contact";
 import { GlobalFootprint } from "../components/GlobalFootprint";
 import { Hero } from "../components/Hero";
-import { Insights } from "../components/Insights";
 import { Marquee } from "../components/Marquee";
 import { Process } from "../components/Process";
-import { Stages } from "../components/Stages";
 import { Statement } from "../components/Statement";
 import { TeamPreview } from "../components/TeamPreview";
 import { Testimonials } from "../components/Testimonials";
-import { Why } from "../components/Why";
 import { Work } from "../components/Work";
 import { World } from "../components/World";
 import { scrollToId } from "../lib/scroll";
@@ -30,18 +27,15 @@ export default function Home({ started }) {
   return (
     <>
       <Hero started={started} />
-      <GlobalFootprint />
       <Marquee />
+      <World />
       <Statement />
       <Capabilities />
       <Clientele />
+      <GlobalFootprint />
       <Work />
-      <Stages />
-      <World />
-      <Why />
       <Process />
       <Testimonials />
-      <Insights />
       <TeamPreview />
       <Contact />
     </>

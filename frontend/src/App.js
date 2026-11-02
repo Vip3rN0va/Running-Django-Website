@@ -9,10 +9,6 @@ import { Footer } from "./components/Footer";
 import { Loader } from "./components/Loader";
 import { Navbar } from "./components/Navbar";
 import About from "./pages/About";
-import BlogDetail from "./pages/BlogDetail";
-import Blogs from "./pages/Blogs";
-import CaseStudies from "./pages/CaseStudies";
-import CaseStudyDetail from "./pages/CaseStudyDetail";
 import Home from "./pages/Home";
 import Privacy from "./pages/Privacy";
 import ProjectDetail from "./pages/ProjectDetail";
@@ -71,10 +67,6 @@ function Site() {
           <Route path="/about" element={<Page><About /></Page>} />
           <Route path="/projects" element={<Page><Projects /></Page>} />
           <Route path="/projects/:id" element={<Page><ProjectDetail /></Page>} />
-          <Route path="/case-studies" element={<Page><CaseStudies /></Page>} />
-          <Route path="/case-studies/:id" element={<Page><CaseStudyDetail /></Page>} />
-          <Route path="/blogs" element={<Page><Blogs /></Page>} />
-          <Route path="/blogs/:slug" element={<Page><BlogDetail /></Page>} />
           <Route path="/privacy-policy" element={<Page><Privacy /></Page>} />
           <Route path="/terms-and-conditions" element={<Page><Terms /></Page>} />
           <Route path="*" element={<Page><Home started={!loading} /></Page>} />

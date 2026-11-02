@@ -83,5 +83,12 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v9 (2026-10-26)
 - Real testimonials live: Pooja (Confluent), Aravind (Mudhal VC), Vishesh — Partner (Speciale Invest) with supplied logos (Mudhal VC + Speciale Invest added to /public/clients/). Section is now a slow infinite horizontal loop (48s) with pause-on-hover, hover lift + red accent line, edge fades, reduced-motion static fallback.
 
+## Update v10 (2026-11-02)
+- Global Footprint: India added (lime #A8E063, anchor Bombay/Mumbai + Chennai + Goa, 1000+ events with same count-up/panel/pin interactions). Totals line now 1085+ across 11 countries.
+- Homepage reordered: Hero → Marquee → World (event-experience loop) → Statement → What We Build + Clientele → Global Footprint → Work → Process → Testimonials → Team → Contact.
+- Removed: Why Running Django section, Idea→Visual→Reality section, Insights & Stories (homepage section, /blogs + /case-studies routes, footer links, data exports); pages/components deleted; no leftover references.
+- Footer: giant outline wordmark removed, padding tightened.
+- Navbar: RD logo + "Running Django Events" wordmark text (display font, red Django).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

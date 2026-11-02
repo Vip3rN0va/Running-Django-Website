@@ -90,11 +90,15 @@ export const GEO_COUNTRIES = [
     cities: [{ name: "Singapore", lat: 1.3521, lng: 103.8198 }],
   },
   {
-    name: "Australia",
-    color: "#E07A5F",
-    topoName: "Australia",
-    total: 1,
-    cities: [{ name: "Sydney", lat: -33.8688, lng: 151.2093 }],
+    name: "India",
+    color: "#A8E063",
+    topoName: "India",
+    total: 1000,
+    cities: [
+      { name: "Bombay / Mumbai", lat: 19.076, lng: 72.8777 },
+      { name: "Chennai", lat: 13.0827, lng: 80.2707 },
+      { name: "Goa", lat: 15.4909, lng: 73.8278 },
+    ],
   },
 ];
 

@@ -183,26 +183,6 @@ export const PROJECTS = [
   },
 ];
 
-export const CASE_STUDIES = PROJECTS.map((p) => ({
-  id: p.id,
-  name: p.name,
-  client: p.client,
-  type: p.type,
-  year: p.year,
-  location: p.location,
-  image: p.image,
-  tagline: p.tagline,
-  challenge:
-    "The brief arrived with high stakes and a fixed date: a demanding audience, an ambitious concept and zero room for a second take. Full challenge notes available on request.",
-  concept: p.concept,
-  approach: p.visual,
-  execution: p.execution,
-  result:
-    "Delivered on schedule and on budget, with the full experience running exactly as pre-visualized. Detailed outcomes and references available on request.",
-  stats: p.stats,
-  gallery: p.gallery,
-}));
-
 export const STAGES = [
   {
     key: "idea",
@@ -305,50 +285,6 @@ export const TESTIMONIALS = [
     name: "VISHESH",
     designation: "Partner",
     company: "Speciale Invest",
-  },
-];
-
-// PLACEHOLDER editorials — replace with published articles when supplied.
-export const BLOGS = [
-  {
-    slug: "directed-not-decorated",
-    category: "Experience Design",
-    title: "Why Great Events Are Directed, Not Decorated",
-    excerpt:
-      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
-    date: "Jul 2026",
-    readTime: "5 min read",
-    cover: img("photo-1514525253161-7a46d19cd819"),
-  },
-  {
-    slug: "render-to-rigging",
-    category: "Visualization",
-    title: "From Render to Rigging: Why 3D Pre-Viz Saves Events",
-    excerpt:
-      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
-    date: "Jun 2026",
-    readTime: "7 min read",
-    cover: img("photo-1618005182384-a83a8bd57fbe"),
-  },
-  {
-    slug: "forty-second-changeover",
-    category: "Production",
-    title: "The Anatomy of a 40-Second Stage Changeover",
-    excerpt:
-      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
-    date: "May 2026",
-    readTime: "6 min read",
-    cover: img("photo-1501281668745-f7f57925c3b4"),
-  },
-  {
-    slug: "brand-worlds",
-    category: "Branding",
-    title: "Building Brand Worlds People Can Actually Walk Into",
-    excerpt:
-      "Placeholder excerpt — a short editorial summary of the article goes here, replaced when the final piece is published.",
-    date: "Apr 2026",
-    readTime: "4 min read",
-    cover: img("photo-1561070791-2526d30994b5"),
   },
 ];
 

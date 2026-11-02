@@ -7,8 +7,6 @@ import { Logo } from "./Logo";
 import { SocialRow } from "./SocialIcons";
 
 const LEGAL = [
-  { label: "Blogs", to: "/blogs" },
-  { label: "Case Studies", to: "/case-studies" },
   { label: "Privacy Policy", to: "/privacy-policy" },
   { label: "Terms & Conditions", to: "/terms-and-conditions" },
 ];
@@ -25,7 +23,7 @@ export const Footer = () => {
 
   return (
     <footer className="relative overflow-hidden border-t border-white/[0.06] bg-[#0D0D0F]" data-testid="footer">
-      <div className="grid gap-12 px-5 py-16 sm:grid-cols-2 sm:px-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:px-16">
+      <div className="grid gap-12 px-5 py-12 sm:grid-cols-2 sm:px-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -97,12 +95,6 @@ export const Footer = () => {
             </div>
           </div>
         </motion.div>
-      </div>
-
-      <div className="pointer-events-none select-none overflow-hidden px-2">
-        <div className="text-outline whitespace-nowrap text-center font-display text-[9.5vw] font-semibold uppercase leading-none opacity-40">
-          RUNNING DJANGO
-        </div>
       </div>
 
       <div className="flex flex-col items-center justify-between gap-3 border-t border-white/[0.06] px-5 py-6 font-mono-x text-[10px] uppercase tracking-[0.2em] text-white/30 sm:flex-row sm:px-10 lg:px-16">

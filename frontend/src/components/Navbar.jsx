@@ -57,6 +57,9 @@ export const Navbar = () => {
             aria-label="Running Django Events — Home"
           >
             <Logo className="h-10 w-auto sm:h-11" testId="nav-logo-img" />
+            <span className="ml-3 font-display text-[11px] font-semibold uppercase tracking-[0.18em] text-white sm:text-sm" data-testid="nav-brand-text">
+              Running <span className="text-[#E50914]">Django</span> Events
+            </span>
           </button>
 
           <nav className="hidden items-center gap-6 xl:flex" data-testid="nav-links">
