@@ -93,5 +93,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v11 (2026-11-03)
 - Clientele slider rebuilt from the supplied client spreadsheet: 63 real client logos (62 embedded + Zuari from earlier upload), each normalized to an equal-size white silhouette (240x88 transparent canvas) in /public/clients/slider/. Slower, smoother 120s loop with GPU-friendly transform. 5 clients had no logo in the sheet (YPO, Mahindra, Schwing Stetter, VKC Pride, Whatfix) — not shown until logos are supplied. Slider names now match the spreadsheet (e.g. Goldman Sachs corrected from the earlier mislabel).
 
+## Update v12 (2026-11-03)
+- Slider now 68 logos at equal display height (h-14/20, tight-cropped H=96 white silhouettes): added web-sourced YPO (official white PNG), Mahindra (Wikimedia), Schwing Stetter (official SVG rasterized), VKC Pride + Whatfix (official), replaced bad Lohiya Group with the proper lohiyagroup.in logo. EO and other wide wordmarks now render at full height.
+- Fixed regression: Australia (Sydney, 1 event) restored on the Global Footprint map — it was accidentally replaced when India was added. Totals: 1085+ events, 11 countries.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

@@ -228,7 +228,7 @@ export const PROCESS = [
   { num: "06", title: "EXECUTE", desc: "Build, rehearse, show-call, strike. A crew that treats opening night like a launch sequence — because it is one.", tags: ["Build", "Show-Call", "Strike"] },
 ];
 
-// Client logos: 63 supplied logos, normalized to equal-size white silhouettes from the client spreadsheet.
+// Client logos: 68 supplied/sourced logos, normalized to equal-height white silhouettes.
 export const CLIENTS = [
   { name: "Ai Boomi", image: "/clients/slider/ai-boomi.png" },
   { name: "Confluent", image: "/clients/slider/confluent.png" },
@@ -239,6 +239,7 @@ export const CLIENTS = [
   { name: "Google", image: "/clients/slider/google.png" },
   { name: "ITC Limited", image: "/clients/slider/itc-limited.png" },
   { name: "Entreprenuer Organization", image: "/clients/slider/entreprenuer-organization.png" },
+  { name: "YPO", image: "/clients/slider/ypo.png" },
   { name: "IIMB - NSR CEL", image: "/clients/slider/iimb-nsr-cel.png" },
   { name: "Deugro", image: "/clients/slider/deugro.png" },
   { name: "IMC", image: "/clients/slider/imc.png" },
@@ -251,14 +252,17 @@ export const CLIENTS = [
   { name: "L&T", image: "/clients/slider/l-t.png" },
   { name: "JSL Jindal Stainless", image: "/clients/slider/jsl-jindal-stainless.png" },
   { name: "CPAAI", image: "/clients/slider/cpaai.png" },
+  { name: "Mahindra", image: "/clients/slider/mahindra.png" },
   { name: "Hero", image: "/clients/slider/hero.png" },
   { name: "Orange Retail Finances", image: "/clients/slider/orange-retail-finances.png" },
   { name: "Audi", image: "/clients/slider/audi.png" },
+  { name: "Schwing Stetter", image: "/clients/slider/schwing-stetter.png" },
   { name: "Samsung", image: "/clients/slider/samsung.png" },
   { name: "Hexaware Technologies", image: "/clients/slider/hexaware-technologies.png" },
   { name: "Neeyamo", image: "/clients/slider/neeyamo.png" },
   { name: "Mercedes Benz", image: "/clients/slider/mercedes-benz.png" },
   { name: "Relaince", image: "/clients/slider/relaince.png" },
+  { name: "VKC Pride", image: "/clients/slider/vkc-pride.png" },
   { name: "Birla Shakti Cements", image: "/clients/slider/birla-shakti-cements.png" },
   { name: "Greaves Cotton", image: "/clients/slider/greaves-cotton.png" },
   { name: "Oren Hydrocarbons", image: "/clients/slider/oren-hydrocarbons.png" },
@@ -285,6 +289,7 @@ export const CLIENTS = [
   { name: "Speciale Invest", image: "/clients/slider/speciale-invest.png" },
   { name: "Firstcry.com", image: "/clients/slider/firstcry-com.png" },
   { name: "Trident Growth Partners", image: "/clients/slider/trident-growth-partners.png" },
+  { name: "Whatfix", image: "/clients/slider/whatfix.png" },
   { name: "Mela Ventures", image: "/clients/slider/mela-ventures.png" },
   { name: "Mudhal VC", image: "/clients/slider/mudhal-vc.png" },
   { name: "Airwallex", image: "/clients/slider/airwallex.png" },

@@ -4,7 +4,7 @@ export const ClientLogo = ({ client, index }) => (
   <div
     data-testid={`client-logo-${index}`}
     data-hover
-    className="group flex h-24 shrink-0 items-center justify-center sm:h-28"
+    className="group flex h-28 shrink-0 items-center justify-center sm:h-32"
   >
     {client.image ? (
       <img
@@ -12,7 +12,7 @@ export const ClientLogo = ({ client, index }) => (
         alt={client.name}
         loading="lazy"
         decoding="async"
-        className="h-12 w-auto max-w-[190px] object-contain opacity-60 transition-opacity duration-500 group-hover:opacity-100 sm:h-16 sm:max-w-[260px]"
+        className="h-14 w-auto object-contain opacity-60 transition-opacity duration-500 group-hover:opacity-100 sm:h-20"
       />
     ) : (
       <span className="border border-dashed border-white/15 px-4 py-2 font-mono-x text-[10px] uppercase tracking-[0.3em] text-white/25 transition-colors duration-500 group-hover:border-[#E50914]/40 group-hover:text-white/50">
