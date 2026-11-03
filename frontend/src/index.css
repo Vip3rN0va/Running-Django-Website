@@ -137,8 +137,20 @@ body {
     animation: marquee 48s linear infinite;
 }
 
+.animate-clients {
+    animation: marquee 120s linear infinite;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+}
+
+.marquee-hover-pause:hover .animate-clients {
+    animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
-    .animate-testimonials {
+    .animate-testimonials,
+    .animate-clients {
         animation: none;
     }
 }

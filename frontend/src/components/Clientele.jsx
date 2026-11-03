@@ -35,7 +35,7 @@ export const Clientele = () => (
     <div className="marquee-hover-pause relative overflow-hidden" data-testid="clientele-slider">
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-[#0D0D0F] to-transparent sm:w-28" />
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-[#0D0D0F] to-transparent sm:w-28" />
-      <div className="animate-marquee flex w-max items-center gap-20 pr-20 sm:gap-28 sm:pr-28">
+      <div className="animate-clients flex w-max items-center gap-16 pr-16 sm:gap-24 sm:pr-24">
         {[...CLIENTS, ...CLIENTS].map((c, i) => (
           <ClientLogo key={`${c.name}-${i}`} client={c} index={i} />
         ))}

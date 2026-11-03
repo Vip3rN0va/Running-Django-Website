@@ -90,5 +90,8 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Footer: giant outline wordmark removed, padding tightened.
 - Navbar: RD logo + "Running Django Events" wordmark text (display font, red Django).
 
+## Update v11 (2026-11-03)
+- Clientele slider rebuilt from the supplied client spreadsheet: 63 real client logos (62 embedded + Zuari from earlier upload), each normalized to an equal-size white silhouette (240x88 transparent canvas) in /public/clients/slider/. Slower, smoother 120s loop with GPU-friendly transform. 5 clients had no logo in the sheet (YPO, Mahindra, Schwing Stetter, VKC Pride, Whatfix) — not shown until logos are supplied. Slider names now match the spreadsheet (e.g. Goldman Sachs corrected from the earlier mislabel).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.
