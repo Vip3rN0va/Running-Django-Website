@@ -28,12 +28,12 @@ export default function Home({ started }) {
     <>
       <Hero started={started} />
       <Marquee />
-      <World />
       <Statement />
       <Capabilities />
       <Clientele />
       <GlobalFootprint />
       <Work />
+      <World />
       <Process />
       <Testimonials />
       <TeamPreview />
