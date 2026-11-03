@@ -102,5 +102,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Hero: removed "EST. MMXXIV — Worldwide" side text.
 - Contact + footer locations: Chennai pin links to https://maps.app.goo.gl/XNEcPzVXgdUg1MGEA, Bangalore pin to https://share.google/29G6hTKgJ5hbHiPCg (new tab); Goa/Dubai remain plain text.
 
+## Update v14 (2026-11-03)
+- All logos full bright white; the 7 dim ones (o9, Confluent, Ai Boomi, Goldman Sachs, ITC Mangaldeep, Pernod Ricard, World Bank) re-traced from the bright original uploads with thickened strokes and larger display heights — fixed a slug mismatch (sheet names "Pernod Ricard India"/"World Bank") that kept dim embedded versions in use.
+- Goa branch removed from contact locations (now Chennai + Bangalore with map links, Dubai plain).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

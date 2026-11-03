@@ -13,7 +13,7 @@ export const ClientLogo = ({ client, index }) => (
         loading="lazy"
         decoding="async"
         style={{ height: client.h || 56 }}
-        className="w-auto max-w-[260px] object-contain opacity-100 transition-transform duration-500 group-hover:scale-105"
+        className="w-auto max-w-[340px] object-contain opacity-100 transition-transform duration-500 group-hover:scale-105"
       />
     ) : (
       <span className="border border-dashed border-white/15 px-4 py-2 font-mono-x text-[10px] uppercase tracking-[0.3em] text-white/25 transition-colors duration-500 group-hover:border-[#E50914]/40 group-hover:text-white/50">

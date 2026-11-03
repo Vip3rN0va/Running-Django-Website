@@ -230,12 +230,12 @@ export const PROCESS = [
 
 // Client logos: white silhouettes, area-normalized for equal visual weight (h = display px).
 export const CLIENTS = [
-  { name: "Ai Boomi", image: "/clients/slider/ai-boomi.png", h: 46 },
-  { name: "Confluent", image: "/clients/slider/confluent.png", h: 46 },
-  { name: "Goldman Sachs", image: "/clients/slider/goldman-sachs.png", h: 49 },
-  { name: "ITC Mangaldeep", image: "/clients/slider/itc-mangaldeep.png", h: 27 },
-  { name: "Pernod Ricard India", image: "/clients/slider/pernod-ricard-india.png", h: 49 },
-  { name: "World Bank", image: "/clients/slider/world-bank.png", h: 56 },
+  { name: "Ai Boomi", image: "/clients/slider/ai-boomi.png", h: 56 },
+  { name: "Confluent", image: "/clients/slider/confluent.png", h: 60 },
+  { name: "Goldman Sachs", image: "/clients/slider/goldman-sachs.png", h: 61 },
+  { name: "ITC Mangaldeep", image: "/clients/slider/itc-mangaldeep.png", h: 40 },
+  { name: "Pernod Ricard India", image: "/clients/slider/pernod-ricard-india.png", h: 61 },
+  { name: "World Bank", image: "/clients/slider/world-bank.png", h: 73 },
   { name: "Google", image: "/clients/slider/google.png", h: 46 },
   { name: "ITC Limited", image: "/clients/slider/itc-limited.png", h: 80 },
   { name: "Entreprenuer Organization", image: "/clients/slider/entreprenuer-organization.png", h: 92 },
@@ -247,7 +247,7 @@ export const CLIENTS = [
   { name: "DarwinBox", image: "/clients/slider/darwinbox.png", h: 46 },
   { name: "Kissflow", image: "/clients/slider/kissflow.png", h: 46 },
   { name: "Mac Admins", image: "/clients/slider/mac-admins.png", h: 92 },
-  { name: "o9 Solutions", image: "/clients/slider/o9-solutions.png", h: 52 },
+  { name: "o9 Solutions", image: "/clients/slider/o9-solutions.png", h: 68 },
   { name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 87 },
   { name: "L&T", image: "/clients/slider/l-t.png", h: 79 },
   { name: "JSL Jindal Stainless", image: "/clients/slider/jsl-jindal-stainless.png", h: 46 },
@@ -370,7 +370,6 @@ export const CONTACT = {
   locations: [
     { name: "Chennai, India", url: "https://maps.app.goo.gl/XNEcPzVXgdUg1MGEA" },
     { name: "Bangalore, India", url: "https://share.google/29G6hTKgJ5hbHiPCg" },
-    { name: "Goa, India", url: null },
     { name: "Dubai, UAE", url: null },
   ],
 };
