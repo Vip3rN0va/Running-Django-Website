@@ -86,12 +86,26 @@ export const Footer = () => {
             </a>
             <div>{CONTACT.phone}</div>
             <div className="space-y-1.5 pt-1">
-              {CONTACT.locations.map((loc) => (
-                <div key={loc} className="flex items-center gap-2 text-white/45">
-                  <span className="h-1 w-1 rounded-full bg-[#E50914]" />
-                  {loc}
-                </div>
-              ))}
+              {CONTACT.locations.map((loc) =>
+                loc.url ? (
+                  <a
+                    key={loc.name}
+                    data-hover
+                    href={loc.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-white/45 transition-colors hover:text-white"
+                  >
+                    <span className="h-1 w-1 rounded-full bg-[#E50914]" />
+                    {loc.name}
+                  </a>
+                ) : (
+                  <div key={loc.name} className="flex items-center gap-2 text-white/45">
+                    <span className="h-1 w-1 rounded-full bg-[#E50914]" />
+                    {loc.name}
+                  </div>
+                )
+              )}
             </div>
           </div>
         </motion.div>

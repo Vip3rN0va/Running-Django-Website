@@ -84,15 +84,34 @@ export const Contact = () => {
             <div className="font-mono-x text-xs uppercase tracking-[0.25em] text-white/45">{CONTACT.phone}</div>
 
             <div className="grid max-w-md grid-cols-2 gap-3 pt-2" data-testid="contact-locations">
-              {CONTACT.locations.map((loc) => (
-                <div
-                  key={loc}
-                  className="flex items-center gap-2.5 border border-white/[0.08] bg-white/[0.02] px-4 py-3 transition-colors duration-300 hover:border-[#E50914]/50"
-                >
-                  <MapPin size={12} className="shrink-0 text-[#E50914]" />
-                  <span className="font-mono-x text-[10px] uppercase tracking-[0.2em] text-white/60">{loc}</span>
-                </div>
-              ))}
+              {CONTACT.locations.map((loc) => {
+                const inner = (
+                  <>
+                    <MapPin size={12} className="shrink-0 text-[#E50914]" />
+                    <span className="font-mono-x text-[10px] uppercase tracking-[0.2em] text-white/60">{loc.name}</span>
+                  </>
+                );
+                return loc.url ? (
+                  <a
+                    key={loc.name}
+                    data-testid={`location-link-${loc.name.split(",")[0].toLowerCase()}`}
+                    data-hover
+                    href={loc.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2.5 border border-white/[0.08] bg-white/[0.02] px-4 py-3 transition-colors duration-300 hover:border-[#E50914]/70 hover:bg-[#E50914]/[0.06]"
+                  >
+                    {inner}
+                  </a>
+                ) : (
+                  <div
+                    key={loc.name}
+                    className="flex items-center gap-2.5 border border-white/[0.08] bg-white/[0.02] px-4 py-3"
+                  >
+                    {inner}
+                  </div>
+                );
+              })}
             </div>
 
             <SocialRow className="pt-4" />

@@ -97,5 +97,10 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Slider now 68 logos at equal display height (h-14/20, tight-cropped H=96 white silhouettes): added web-sourced YPO (official white PNG), Mahindra (Wikimedia), Schwing Stetter (official SVG rasterized), VKC Pride + Whatfix (official), replaced bad Lohiya Group with the proper lohiyagroup.in logo. EO and other wide wordmarks now render at full height.
 - Fixed regression: Australia (Sydney, 1 event) restored on the Global Footprint map — it was accidentally replaced when India was added. Totals: 1085+ events, 11 countries.
 
+## Update v13 (2026-11-03)
+- Slider logos rebalanced with area-based normalization (equal visual weight, professional spacing); EO and MacAdmins boosted for readability; Lohiya Group correctly replaced (fixed white-fill badge blob via luminance mask).
+- Hero: removed "EST. MMXXIV — Worldwide" side text.
+- Contact + footer locations: Chennai pin links to https://maps.app.goo.gl/XNEcPzVXgdUg1MGEA, Bangalore pin to https://share.google/29G6hTKgJ5hbHiPCg (new tab); Goa/Dubai remain plain text.
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.

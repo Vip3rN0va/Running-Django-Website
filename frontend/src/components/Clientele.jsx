@@ -12,7 +12,8 @@ export const ClientLogo = ({ client, index }) => (
         alt={client.name}
         loading="lazy"
         decoding="async"
-        className="h-14 w-auto object-contain opacity-60 transition-opacity duration-500 group-hover:opacity-100 sm:h-20"
+        style={{ height: client.h || 56 }}
+        className="w-auto max-w-[260px] object-contain opacity-60 transition-opacity duration-500 group-hover:opacity-100"
       />
     ) : (
       <span className="border border-dashed border-white/15 px-4 py-2 font-mono-x text-[10px] uppercase tracking-[0.3em] text-white/25 transition-colors duration-500 group-hover:border-[#E50914]/40 group-hover:text-white/50">
@@ -35,7 +36,7 @@ export const Clientele = () => (
     <div className="marquee-hover-pause relative overflow-hidden" data-testid="clientele-slider">
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-[#0D0D0F] to-transparent sm:w-28" />
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-[#0D0D0F] to-transparent sm:w-28" />
-      <div className="animate-clients flex w-max items-center gap-16 pr-16 sm:gap-24 sm:pr-24">
+      <div className="animate-clients flex w-max items-center gap-14 pr-14 sm:gap-20 sm:pr-20">
         {[...CLIENTS, ...CLIENTS].map((c, i) => (
           <ClientLogo key={`${c.name}-${i}`} client={c} index={i} />
         ))}

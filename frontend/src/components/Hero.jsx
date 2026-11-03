@@ -140,17 +140,6 @@ export const Hero = ({ started }) => {
           <span className="animate-scroll-line block h-full w-px bg-[#E50914]" />
         </span>
       </motion.button>
-
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={started ? { opacity: 1 } : {}}
-        transition={{ delay: 1.6 }}
-        className="absolute right-6 top-1/2 z-10 hidden -translate-y-1/2 rotate-90 lg:block"
-      >
-        <span className="font-mono-x text-[9px] uppercase tracking-[0.5em] text-white/30">
-          EST. MMXXIV — Worldwide
-        </span>
-      </motion.div>
     </section>
   );
 };
