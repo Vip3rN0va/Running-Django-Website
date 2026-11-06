@@ -11,7 +11,6 @@ import { Navbar } from "./components/Navbar";
 import About from "./pages/About";
 import Home from "./pages/Home";
 import Privacy from "./pages/Privacy";
-import ProjectDetail from "./pages/ProjectDetail";
 import Projects from "./pages/Projects";
 import Terms from "./pages/Terms";
 
@@ -66,7 +65,6 @@ function Site() {
           <Route path="/" element={<Page><Home started={!loading} /></Page>} />
           <Route path="/about" element={<Page><About /></Page>} />
           <Route path="/projects" element={<Page><Projects /></Page>} />
-          <Route path="/projects/:id" element={<Page><ProjectDetail /></Page>} />
           <Route path="/privacy-policy" element={<Page><Privacy /></Page>} />
           <Route path="/terms-and-conditions" element={<Page><Terms /></Page>} />
           <Route path="*" element={<Page><Home started={!loading} /></Page>} />

@@ -106,5 +106,10 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - All logos full bright white; the 7 dim ones (o9, Confluent, Ai Boomi, Goldman Sachs, ITC Mangaldeep, Pernod Ricard, World Bank) re-traced from the bright original uploads with thickened strokes and larger display heights — fixed a slug mismatch (sheet names "Pernod Ricard India"/"World Bank") that kept dim embedded versions in use.
 - Goa branch removed from contact locations (now Chennai + Bangalore with map links, Dubai plain).
 
+## Update v15 (2026-11-06)
+- All 68 slider logos brightened to solid white (alpha-amplified silhouettes), alphabetical order, per-logo display heights; EO replaced with official white logo from eonetwork.org; Zuari kept from supplied high-quality upload (public sources too low-res / blocked); Mangaldeep sized down; inverted-card logos (Bankbazaar, EOX, M2P, Trident) specially handled so no white boxes.
+- Project detail feature removed: home work cards and /projects rows are now presentation-only (hover zoom + title animation kept); /projects/:id route, ProjectDetail page and StudyLayout deleted; old detail URLs fall back to home safely.
+- Dubai location pin now links to a clean Google search URL for Masdar City Free Zone (original link's masked segment was just a tracking parameter).
+
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.
