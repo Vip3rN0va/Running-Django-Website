@@ -113,3 +113,17 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Test Credentials
 - None required (no auth). See /app/memory/test_credentials.md.
+
+## Update v7 (2026-11-06)
+- Portfolio replaced with 6 REAL projects from user-supplied images.docx (extracted via unzip of OOXML media):
+  1. ALTIUS — Kissflow (Annual Awards Night)
+  2. MANGALDEEP — ITC Mangaldeep (Brand Experience)
+  3. #10K WOMEN — IIMB NSR CEL (Leadership Summit)
+  4. AIBOOMI ANNUAL — AIBoomi (Community Summit)
+  5. APAC R&D OFFSITE — Confluent (Corporate Offsite)
+  6. SPLASH OF COLORS — L&T IDPL (Family Day Celebration)
+- All placeholder projects (NEODOME, VELOCITY, PULSE, AURORA, ONYX, SONIC) removed from PROJECTS in content.js; unused detail fields (year/location/stats/gallery/concept/visual/execution) deleted.
+- Photos stored in /app/frontend/public/projects/*.jpg (resized ≤1600w, q82 progressive).
+- Year details removed from all UI: Work card top-right and Projects page row now show client (red) instead of year; header label "6 Projects — Designed & Shipped". Note: years visible inside the photos themselves (printed on stage screens) are part of the supplied imagery.
+- Projects page bottom-left credit changed to "Designed & Shipped by RDE"; hero desc updated to reflect real photography.
+- Verified via screenshots: /projects list + home Work grid render all 6 real photos with names/types/clients.

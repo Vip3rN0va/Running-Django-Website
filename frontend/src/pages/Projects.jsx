@@ -31,7 +31,7 @@ const ProjectRow = ({ p, i }) => {
         <div className="absolute left-0 top-0 h-[3px] w-0 bg-[#E50914] transition-all duration-700 group-hover:w-full" />
         <div className="flex items-center justify-between font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/40">
           <span>{p.type}</span>
-          <span className="text-[#E50914]">{p.year}</span>
+          <span className="text-[#E50914]">{p.client}</span>
         </div>
         <div>
           <h2 className="font-display text-4xl font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-1 sm:text-5xl">
@@ -41,7 +41,7 @@ const ProjectRow = ({ p, i }) => {
         </div>
         <div className="flex items-center justify-between border-t border-white/[0.08] pt-5">
           <span className="font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/50">
-            {p.client} — {p.location}
+            Designed & Shipped by RDE
           </span>
           <span className="font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/30">
             {String(i + 1).padStart(2, "0")} / {String(PROJECTS.length).padStart(2, "0")}
@@ -59,7 +59,7 @@ export default function Projects() {
         testId="projects-hero"
         overline="Completed Projects"
         lines={[{ text: "THE" }, { text: "PROJECTS", cls: "text-[#E50914]" }]}
-        desc="A selection of worlds we designed, visualized, engineered and shipped. Imagery shown is representative — final project photography slots in as supplied."
+        desc="A selection of worlds we designed, visualized, engineered and shipped — real stages, real clients, real nights."
       />
       <section className="flex flex-col gap-6 px-5 py-16 sm:px-10 sm:py-20 lg:px-16" data-testid="projects-list">
         {PROJECTS.map((p, i) => (

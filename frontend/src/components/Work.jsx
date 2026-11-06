@@ -31,7 +31,7 @@ const ProjectCard = ({ p, i }) => (
 
     <div className="absolute inset-x-0 top-0 flex items-center justify-between p-5 font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/60 sm:p-6">
       <span>{p.type}</span>
-      <span>{p.year}</span>
+      <span className="text-[#E50914]">{p.client}</span>
     </div>
 
     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
@@ -58,7 +58,7 @@ export const Work = () => (
         </h2>
       </div>
       <div className="font-mono-x text-[10px] uppercase tracking-[0.3em] text-white/40">
-        {PROJECTS.length} Projects — 2024 / 2026
+        {PROJECTS.length} Projects — Designed & Shipped
       </div>
     </div>
 
