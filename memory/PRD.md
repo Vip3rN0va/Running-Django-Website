@@ -127,3 +127,12 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Year details removed from all UI: Work card top-right and Projects page row now show client (red) instead of year; header label "6 Projects — Designed & Shipped". Note: years visible inside the photos themselves (printed on stage screens) are part of the supplied imagery.
 - Projects page bottom-left credit changed to "Designed & Shipped by RDE"; hero desc updated to reflect real photography.
 - Verified via screenshots: /projects list + home Work grid render all 6 real photos with names/types/clients.
+
+## Update v8 (2026-11-10)
+- Clientele slider adjustments (user-supplied EO + Standard Chartered logos):
+  - Scaled DOWN: Bitrix24 (48→34), Best Seller (34→26), Genesys (48→36), ITC Mangaldeep (27→20), JSL Jindal (48→36), Kissflow (47→34), Airwallex (42→32).
+  - Scaled UP: Greaves Cotton (58→74).
+  - EO (Entreprenuer Organization) logo replaced with user-supplied EO mark → converted to white silhouette (edge_crop=40 to strip card border), h 52.
+  - Mac Admins removed (was the logo directly after M2P); file deleted from /public/clients/slider/.
+  - Standard Chartered added alphabetically after Speciale Invest, before Ted X — user-supplied logo converted to white silhouette, h 44. Slider now 68 logos.
+- Verified via live DOM order + strip screenshots.
