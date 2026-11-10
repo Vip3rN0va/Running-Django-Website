@@ -143,3 +143,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
   - Scaled UP: Speciale Invest (55→70), Standard Chartered (44→56).
   - Zuari Cements logo replaced with user-supplied Zuari Cement (HeidelbergCement Group) mark → white silhouette, h 64 (88→64 since new mark includes text lockup).
 - Verified via rendered DOM heights + strip screenshots.
+
+## Update v10 (2026-11-10)
+- Clientele slider round 3: Zuari Cements scaled UP (64→82), Mudhal VC scaled DOWN (48→34). Verified via rendered DOM heights.

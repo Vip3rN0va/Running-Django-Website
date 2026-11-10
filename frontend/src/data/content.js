@@ -209,7 +209,7 @@ export const CLIENTS = [
   { name: "Mela Ventures", image: "/clients/slider/mela-ventures.png", h: 54 },
   { name: "Mercedes Benz", image: "/clients/slider/mercedes-benz.png", h: 48 },
   { name: "Motherhood", image: "/clients/slider/motherhood.png", h: 48 },
-  { name: "Mudhal VC", image: "/clients/slider/mudhal-vc.png", h: 48 },
+  { name: "Mudhal VC", image: "/clients/slider/mudhal-vc.png", h: 34 },
   { name: "Neeyamo", image: "/clients/slider/neeyamo.png", h: 48 },
   { name: "o9 Solutions", image: "/clients/slider/o9-solutions.png", h: 52 },
   { name: "Orange Retail Finances", image: "/clients/slider/orange-retail-finances.png", h: 48 },
@@ -230,7 +230,7 @@ export const CLIENTS = [
   { name: "Whatfix", image: "/clients/slider/whatfix.png", h: 48 },
   { name: "World Bank", image: "/clients/slider/world-bank.png", h: 56 },
   { name: "YPO", image: "/clients/slider/ypo.png", h: 49 },
-  { name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 64 },
+  { name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 82 },
   { name: "Zuci Systems", image: "/clients/slider/zuci-systems.png", h: 50 },
 ];
 
