@@ -164,8 +164,8 @@ export const PROCESS = [
 
 // Client logos: bright white silhouettes, area-normalized, alphabetical order (h = display px).
 export const CLIENTS = [
-  { name: "Ai Boomi", image: "/clients/slider/ai-boomi.png", h: 48 },
-  { name: "Airwallex", image: "/clients/slider/airwallex.png", h: 32 },
+  { name: "Ai Boomi", image: "/clients/slider/ai-boomi.png", h: 36 },
+  { name: "Airwallex", image: "/clients/slider/airwallex.png", h: 24 },
   { name: "Anicut Capital", image: "/clients/slider/anicut-capital.png", h: 60 },
   { name: "Apollo Hospitals", image: "/clients/slider/apollo-hospitals.png", h: 82 },
   { name: "Aspire Systems", image: "/clients/slider/aspire-systems.png", h: 53 },
@@ -218,19 +218,19 @@ export const CLIENTS = [
   { name: "Relaince", image: "/clients/slider/relaince.png", h: 66 },
   { name: "Saas Insider", image: "/clients/slider/saas-insider.png", h: 48 },
   { name: "Samsung", image: "/clients/slider/samsung.png", h: 48 },
-  { name: "Scaler", image: "/clients/slider/scaler.png", h: 48 },
+  { name: "Scaler", image: "/clients/slider/scaler.png", h: 36 },
   { name: "Scapia", image: "/clients/slider/scapia.png", h: 48 },
   { name: "Schwing Stetter", image: "/clients/slider/schwing-stetter.png", h: 48 },
   { name: "SingleStore", image: "/clients/slider/singlestore.png", h: 48 },
-  { name: "Speciale Invest", image: "/clients/slider/speciale-invest.png", h: 55 },
-  { name: "Standard Chartered", image: "/clients/slider/standard-chartered.png", h: 44 },
+  { name: "Speciale Invest", image: "/clients/slider/speciale-invest.png", h: 70 },
+  { name: "Standard Chartered", image: "/clients/slider/standard-chartered.png", h: 56 },
   { name: "Ted X", image: "/clients/slider/ted-x.png", h: 48 },
   { name: "Trident Growth Partners", image: "/clients/slider/trident-growth-partners.png", h: 50 },
   { name: "VKC Pride", image: "/clients/slider/vkc-pride.png", h: 55 },
   { name: "Whatfix", image: "/clients/slider/whatfix.png", h: 48 },
   { name: "World Bank", image: "/clients/slider/world-bank.png", h: 56 },
   { name: "YPO", image: "/clients/slider/ypo.png", h: 49 },
-  { name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 88 },
+  { name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 64 },
   { name: "Zuci Systems", image: "/clients/slider/zuci-systems.png", h: 50 },
 ];
 

@@ -136,3 +136,10 @@ Premium, highly interactive cinematic single-page website for event design & exp
   - Mac Admins removed (was the logo directly after M2P); file deleted from /public/clients/slider/.
   - Standard Chartered added alphabetically after Speciale Invest, before Ted X — user-supplied logo converted to white silhouette, h 44. Slider now 68 logos.
 - Verified via live DOM order + strip screenshots.
+
+## Update v9 (2026-11-10)
+- Clientele slider round 2:
+  - Scaled DOWN: Ai Boomi (48→36), Airwallex (32→24), Scaler (48→36).
+  - Scaled UP: Speciale Invest (55→70), Standard Chartered (44→56).
+  - Zuari Cements logo replaced with user-supplied Zuari Cement (HeidelbergCement Group) mark → white silhouette, h 64 (88→64 since new mark includes text lockup).
+- Verified via rendered DOM heights + strip screenshots.
