@@ -168,3 +168,7 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v13 (2026-11-12)
 - Global Footprint map REVERTED from white-outline style back to original dark style: dark country shapes (#17171B) with subtle white strokes, red pins. All pins/panels/chips preserved.
+
+## Update v12 (2026-11-12)
+- Global Footprint map: switched to equirectangular (flat rectangular) projection. Pins are now proper MapPin teardrop icons (red, white center dot) with tips anchored exactly at lat/long via translate(-50%, -100%) and zero padding. Hidden first-city city-pin duplicates under anchors. Verified 100% by testing agent.
+- International Feats section moved to home page under "Worlds We Shipped" (Work.jsx).
