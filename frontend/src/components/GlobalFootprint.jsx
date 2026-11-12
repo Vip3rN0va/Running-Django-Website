@@ -256,17 +256,20 @@ export const GlobalFootprint = () => {
         {pins.map((p, i) => {
           const dimmed = active && p.country !== active.name;
           const shown = inView || reduced;
+          if (p.isAnchor) return null; // anchor pin renders separately below
           return (
             <button
               key={`${p.country}-${p.name}`}
               data-testid={`city-pin-${slug(p.name)}`}
               data-hover
               aria-label={`${p.name}, ${p.country}`}
-              className="absolute z-20 rounded-full p-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E50914]"
+              className="absolute z-20 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E50914]"
               style={{
                 left: p.px,
                 top: p.py,
-                transform: "translate(-50%, -50%)",
+                width: 18,
+                height: 18,
+                transform: "translate(-50%, -100%)",
                 opacity: dimmed ? 0.25 : shown ? 1 : 0,
                 transition: reduced ? "none" : `opacity 0.4s ease ${0.5 + i * 0.055}s`,
               }}
@@ -279,10 +282,10 @@ export const GlobalFootprint = () => {
                 setTip((t) => (t === p ? null : p));
               }}
             >
-              <span className="relative flex items-center justify-center transition-transform duration-300 hover:scale-125">
+              <span className="relative block h-[18px] w-[18px] transition-transform duration-300 hover:scale-125">
                 <MapPin
                   size={18}
-                  className="text-[#E50914] drop-shadow-[0_0_6px_rgba(229,9,20,0.8)]"
+                  className="absolute left-0 top-0 text-[#E50914] drop-shadow-[0_0_6px_rgba(229,9,20,0.8)]"
                   fill="#E50914"
                   strokeWidth={0}
                 />
@@ -303,10 +306,12 @@ export const GlobalFootprint = () => {
                 data-hover
                 data-geo-interactive
                 aria-label={`${p.country}: ${c.total}+ events — open details`}
-                className="absolute z-20 rounded-full p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E50914]"
+                className="absolute z-20 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E50914]"
                 style={{
                   left: p.px,
                   top: p.py,
+                  width: 26,
+                  height: 26,
                   transform: "translate(-50%, -100%)",
                   opacity: inView || reduced ? 1 : 0,
                   transition: reduced ? "none" : "opacity 0.5s ease 1.4s",
@@ -320,13 +325,13 @@ export const GlobalFootprint = () => {
                 }}
               >
                 <span
-                  className={`relative flex flex-col items-center transition-transform duration-300 hover:scale-110 ${
+                  className={`relative block h-[26px] w-[26px] transition-transform duration-300 hover:scale-110 ${
                     active?.name === p.country ? "scale-110" : ""
                   }`}
                 >
                   <MapPin
                     size={26}
-                    className="text-[#E50914] drop-shadow-[0_0_10px_rgba(229,9,20,0.7)]"
+                    className="absolute left-0 top-0 text-[#E50914] drop-shadow-[0_0_10px_rgba(229,9,20,0.7)]"
                     fill="#E50914"
                     strokeWidth={0}
                   />
