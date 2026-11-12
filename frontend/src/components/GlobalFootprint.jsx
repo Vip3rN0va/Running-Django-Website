@@ -154,29 +154,7 @@ export const GlobalFootprint = () => {
         raw.push({ ...city, country: c.name, isAnchor: ci === 0, x, y, px: x, py: y });
       });
     });
-    for (let pass = 0; pass < 5; pass++) {
-      for (let i = 0; i < raw.length; i++) {
-        for (let j = i + 1; j < raw.length; j++) {
-          const a = raw[i];
-          const b = raw[j];
-          let dx = b.px - a.px;
-          let dy = b.py - a.py;
-          let d = Math.hypot(dx, dy);
-          if (d < 18) {
-            if (d < 0.5) {
-              dx = 1;
-              dy = 0;
-              d = 1;
-            }
-            const push = (18 - d) / 2;
-            a.px -= (dx / d) * push;
-            a.py -= (dy / d) * push;
-            b.px += (dx / d) * push;
-            b.py += (dy / d) * push;
-          }
-        }
-      }
-    }
+    // Keep pins at their exact geographic coordinates — no separation offset.
     return raw;
   }, [projection, size]);
 
@@ -275,7 +253,7 @@ export const GlobalFootprint = () => {
           </svg>
         )}
 
-        {pins.filter((p) => p.visible).map((p, i) => {
+        {pins.map((p, i) => {
           const dimmed = active && p.country !== active.name;
           const shown = inView || reduced;
           return (
@@ -301,11 +279,15 @@ export const GlobalFootprint = () => {
                 setTip((t) => (t === p ? null : p));
               }}
             >
-              <span
-                className={`block h-2 w-2 rounded-full bg-[#E50914] shadow-[0_0_10px_rgba(229,9,20,0.7)] transition-transform duration-300 hover:scale-150 sm:h-2.5 sm:w-2.5 ${
-                  dimmed ? "" : ""
-                }`}
-              />
+              <span className="relative flex items-center justify-center transition-transform duration-300 hover:scale-125">
+                <MapPin
+                  size={18}
+                  className="text-[#E50914] drop-shadow-[0_0_6px_rgba(229,9,20,0.8)]"
+                  fill="#E50914"
+                  strokeWidth={0}
+                />
+                <span className="absolute left-1/2 top-[5px] h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-white" />
+              </span>
             </button>
           );
         })}
@@ -324,8 +306,8 @@ export const GlobalFootprint = () => {
                 className="absolute z-20 rounded-full p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#E50914]"
                 style={{
                   left: p.px,
-                  top: p.py - 26,
-                  transform: "translate(-50%, -50%)",
+                  top: p.py,
+                  transform: "translate(-50%, -100%)",
                   opacity: inView || reduced ? 1 : 0,
                   transition: reduced ? "none" : "opacity 0.5s ease 1.4s",
                 }}
@@ -338,13 +320,19 @@ export const GlobalFootprint = () => {
                 }}
               >
                 <span
-                  className={`relative flex h-6 w-6 items-center justify-center rounded-full bg-[#E50914] shadow-[0_0_14px_rgba(229,9,20,0.6)] transition-transform duration-300 hover:scale-110 ${
+                  className={`relative flex flex-col items-center transition-transform duration-300 hover:scale-110 ${
                     active?.name === p.country ? "scale-110" : ""
                   }`}
                 >
-                  <MapPin size={11} className="text-white" strokeWidth={2.5} />
+                  <MapPin
+                    size={26}
+                    className="text-[#E50914] drop-shadow-[0_0_10px_rgba(229,9,20,0.7)]"
+                    fill="#E50914"
+                    strokeWidth={0}
+                  />
+                  <span className="absolute left-1/2 top-[7px] h-2 w-2 -translate-x-1/2 rounded-full bg-white" />
                   {!reduced && (
-                    <span className="pin-pulse absolute inset-0 rounded-full border border-[#E50914]" />
+                    <span className="pin-pulse absolute left-1/2 top-[11px] h-2 w-2 -translate-x-1/2 rounded-full border border-[#E50914]" />
                   )}
                 </span>
               </button>
@@ -354,7 +342,7 @@ export const GlobalFootprint = () => {
         {tip && (
           <div
             className="pointer-events-none absolute z-30 -translate-x-1/2 whitespace-nowrap border border-white/10 bg-[#0A0A0B]/90 px-3 py-1.5 backdrop-blur-md"
-            style={{ left: tip.px, top: tip.py - 34 }}
+            style={{ left: tip.px, top: tip.py - 42 }}
             role="status"
             data-testid="city-tooltip"
           >
