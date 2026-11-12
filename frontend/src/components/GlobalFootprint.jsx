@@ -1,4 +1,4 @@
-import { geoNaturalEarth1, geoPath } from "d3-geo";
+import { geoDistance, geoGraticule, geoOrthographic, geoPath } from "d3-geo";
 import { useInView } from "framer-motion";
 import { MapPin, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
@@ -137,18 +137,35 @@ export const GlobalFootprint = () => {
 
   const projection = useMemo(() => {
     if (!geoms || !size.w || !size.h) return null;
-    return geoNaturalEarth1().fitSize([size.w, size.h], { type: "FeatureCollection", features: geoms });
+    // Orthographic = realistic curved globe view, centered on our footprint.
+    return geoOrthographic()
+      .rotate([-38, -24])          // spin globe so our cities face front
+      .fitExtent(
+        [
+          [size.w * 0.02, size.h * 0.02],
+          [size.w * 0.98, size.h * 0.98],
+        ],
+        { type: "Sphere" }
+      )
+      .clipAngle(90);
   }, [geoms, size]);
 
   const pathGen = useMemo(() => (projection ? geoPath(projection) : null), [projection]);
+
+  const spherePath = useMemo(() => (pathGen ? pathGen({ type: "Sphere" }) : null), [pathGen]);
+  const graticulePath = useMemo(() => (pathGen ? pathGen(geoGraticule()()) : null), [pathGen]);
 
   const pins = useMemo(() => {
     if (!projection) return [];
     const raw = [];
     GEO_COUNTRIES.forEach((c) => {
       c.cities.forEach((city, ci) => {
-        const [x, y] = projection([city.lng, city.lat]);
-        raw.push({ ...city, country: c.name, isAnchor: ci === 0, x, y, px: x, py: y });
+        const pt = projection([city.lng, city.lat]);
+        if (!pt) return; // behind the globe
+        const [x, y] = pt;
+        // hide pins on the far side of the globe
+        const visible = geoDistance([city.lng, city.lat], projection.invert([size.w / 2, size.h / 2])) <= Math.PI / 2;
+        raw.push({ ...city, country: c.name, isAnchor: ci === 0, x, y, px: x, py: y, visible });
       });
     });
     for (let pass = 0; pass < 5; pass++) {
@@ -175,7 +192,7 @@ export const GlobalFootprint = () => {
       }
     }
     return raw;
-  }, [projection]);
+  }, [projection, size]);
 
   const openCountry = (c) => {
     clearTimeout(closeTimer.current);
@@ -247,19 +264,33 @@ export const GlobalFootprint = () => {
 
         {geoms && pathGen && (
           <svg width={size.w} height={size.h} className="block" aria-hidden="true">
+            <defs>
+              <radialGradient id="globe-ocean" cx="50%" cy="42%" r="72%">
+                <stop offset="0%" stopColor="#17171C" />
+                <stop offset="60%" stopColor="#101014" />
+                <stop offset="100%" stopColor="#08080A" />
+              </radialGradient>
+            </defs>
+            {/* globe body + subtle latitude/longitude graticule for the curved-earth feel */}
+            <path d={spherePath} fill="url(#globe-ocean)" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
+            {graticulePath && (
+              <path d={graticulePath} fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="0.5" />
+            )}
             {geoms.map((g) => {
               const cColor = colorByTopo[g.properties.name];
               const isActive = g.properties.name === activeTopo;
+              const d = pathGen(g);
+              if (!d) return null;
               return (
                 <path
                   key={g.properties.name}
-                  d={pathGen(g)}
+                  d={d}
                   fill={
                     isActive
                       ? `${cColor}66`
                       : cColor
                         ? `${cColor}2E`
-                        : "#17171B"
+                        : "#1B1B21"
                   }
                   stroke={cColor ? `${cColor}80` : "rgba(255,255,255,0.08)"}
                   strokeWidth={cColor ? 0.8 : 0.5}
@@ -270,7 +301,7 @@ export const GlobalFootprint = () => {
           </svg>
         )}
 
-        {pins.map((p, i) => {
+        {pins.filter((p) => p.visible).map((p, i) => {
           const dimmed = active && p.country !== active.name;
           const shown = inView || reduced;
           return (

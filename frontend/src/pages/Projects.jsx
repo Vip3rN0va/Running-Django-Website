@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { PageHero } from "../components/PageHero";
-import { PROJECTS } from "../data/content";
+import { PROJECTS, INTERNATIONAL_PROJECTS } from "../data/content";
 
 const ProjectRow = ({ p, i }) => {
   const flip = i % 2 === 1;
@@ -52,6 +52,20 @@ const ProjectRow = ({ p, i }) => {
   );
 };
 
+const SectionHeader = ({ overline, lineA, lineB, desc, testId }) => (
+  <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-14 lg:flex-row lg:items-end" data-testid={testId}>
+    <div>
+      <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
+        <span className="h-px w-10 bg-[#E50914]" /> {overline}
+      </div>
+      <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+        {lineA} <span className="text-outline">{lineB}</span>
+      </h2>
+    </div>
+    {desc && <p className="max-w-sm text-sm leading-relaxed text-white/45">{desc}</p>}
+  </div>
+);
+
 export default function Projects() {
   return (
     <>
@@ -61,10 +75,26 @@ export default function Projects() {
         lines={[{ text: "THE" }, { text: "PROJECTS", cls: "text-[#E50914]" }]}
         desc="A selection of worlds we designed, visualized, engineered and shipped — real stages, real clients, real nights."
       />
-      <section className="flex flex-col gap-6 px-5 py-16 sm:px-10 sm:py-20 lg:px-16" data-testid="projects-list">
+
+      <section className="flex flex-col gap-6 px-5 pb-16 pt-4 sm:px-10 sm:pb-20 lg:px-16" data-testid="projects-india">
         {PROJECTS.map((p, i) => (
           <ProjectRow key={p.id} p={p} i={i} />
         ))}
+      </section>
+
+      <section className="px-5 pb-24 pt-8 sm:px-10 sm:pb-32 lg:px-16" data-testid="projects-international">
+        <SectionHeader
+          testId="international-header"
+          overline="Beyond Borders"
+          lineA="OUR INTERNATIONAL"
+          lineB="FEATS"
+          desc="Concept showcases from stages we've designed around the world — illustrative visions, rendered to feel real."
+        />
+        <div className="flex flex-col gap-6">
+          {INTERNATIONAL_PROJECTS.map((p, i) => (
+            <ProjectRow key={p.id} p={p} i={i} />
+          ))}
+        </div>
       </section>
     </>
   );

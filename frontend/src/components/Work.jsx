@@ -58,7 +58,7 @@ export const Work = () => (
         </h2>
       </div>
       <div className="font-mono-x text-[10px] uppercase tracking-[0.3em] text-white/40">
-        {PROJECTS.length} Projects — Designed & Shipped
+        {PROJECTS.length} Signature Projects — Designed & Shipped
       </div>
     </div>
 
