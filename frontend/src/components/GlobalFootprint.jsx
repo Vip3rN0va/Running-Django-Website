@@ -1,4 +1,4 @@
-import { geoDistance, geoGraticule, geoOrthographic, geoPath } from "d3-geo";
+import { geoNaturalEarth1, geoPath } from "d3-geo";
 import { useInView } from "framer-motion";
 import { MapPin, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
@@ -137,23 +137,11 @@ export const GlobalFootprint = () => {
 
   const projection = useMemo(() => {
     if (!geoms || !size.w || !size.h) return null;
-    // Orthographic = realistic curved globe view, centered on our footprint.
-    return geoOrthographic()
-      .rotate([-38, -24])          // spin globe so our cities face front
-      .fitExtent(
-        [
-          [size.w * 0.02, size.h * 0.02],
-          [size.w * 0.98, size.h * 0.98],
-        ],
-        { type: "Sphere" }
-      )
-      .clipAngle(90);
+    // Flat rectangular world map (Natural Earth projection).
+    return geoNaturalEarth1().fitSize([size.w, size.h], { type: "FeatureCollection", features: geoms });
   }, [geoms, size]);
 
   const pathGen = useMemo(() => (projection ? geoPath(projection) : null), [projection]);
-
-  const spherePath = useMemo(() => (pathGen ? pathGen({ type: "Sphere" }) : null), [pathGen]);
-  const graticulePath = useMemo(() => (pathGen ? pathGen(geoGraticule()()) : null), [pathGen]);
 
   const pins = useMemo(() => {
     if (!projection) return [];
@@ -161,11 +149,9 @@ export const GlobalFootprint = () => {
     GEO_COUNTRIES.forEach((c) => {
       c.cities.forEach((city, ci) => {
         const pt = projection([city.lng, city.lat]);
-        if (!pt) return; // behind the globe
+        if (!pt) return;
         const [x, y] = pt;
-        // hide pins on the far side of the globe
-        const visible = geoDistance([city.lng, city.lat], projection.invert([size.w / 2, size.h / 2])) <= Math.PI / 2;
-        raw.push({ ...city, country: c.name, isAnchor: ci === 0, x, y, px: x, py: y, visible });
+        raw.push({ ...city, country: c.name, isAnchor: ci === 0, x, y, px: x, py: y });
       });
     });
     for (let pass = 0; pass < 5; pass++) {
@@ -264,18 +250,6 @@ export const GlobalFootprint = () => {
 
         {geoms && pathGen && (
           <svg width={size.w} height={size.h} className="block" aria-hidden="true">
-            <defs>
-              <radialGradient id="globe-ocean" cx="50%" cy="42%" r="72%">
-                <stop offset="0%" stopColor="#17171C" />
-                <stop offset="60%" stopColor="#101014" />
-                <stop offset="100%" stopColor="#08080A" />
-              </radialGradient>
-            </defs>
-            {/* globe body + subtle latitude/longitude graticule for the curved-earth feel */}
-            <path d={spherePath} fill="url(#globe-ocean)" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
-            {graticulePath && (
-              <path d={graticulePath} fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="0.5" />
-            )}
             {geoms.map((g) => {
               const cColor = colorByTopo[g.properties.name];
               const isActive = g.properties.name === activeTopo;
@@ -290,7 +264,7 @@ export const GlobalFootprint = () => {
                       ? `${cColor}66`
                       : cColor
                         ? `${cColor}2E`
-                        : "#1B1B21"
+                        : "#17171B"
                   }
                   stroke={cColor ? `${cColor}80` : "rgba(255,255,255,0.08)"}
                   strokeWidth={cColor ? 0.8 : 0.5}

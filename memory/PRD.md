@@ -155,3 +155,7 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - GLOBAL FOOTPRINT: switched map from flat NaturalEarth1 to realistic curved geoOrthographic globe (rotated to footprint, sphere ocean gradient + graticule, far-side pins hidden). All pins/panels/chips/count-ups preserved.
 - NEW "OUR INTERNATIONAL FEATS" section on Projects page: 4 AI-generated sample concepts (Dubai Summit, NYC Launch, Milan Gala, Mexico City Fest) using Gemini image gen (universal key), structured in INTERNATIONAL_PROJECTS in content.js.
 - Tested: 100% frontend pass, no console errors, no regressions.
+
+## Update v11 (2026-11-12)
+- Global Footprint map REVERTED from orthographic globe back to flat rectangular world map (geoNaturalEarth1) with proper continent/country outlines, per user request. Removed sphere/graticule/clipAngle and far-side pin-hiding logic.
+- All 11 country anchor pins render at correct geographic positions.
