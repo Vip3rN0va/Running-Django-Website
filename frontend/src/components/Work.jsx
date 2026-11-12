@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { PROJECTS } from "../data/content";
+import { PROJECTS, INTERNATIONAL_PROJECTS } from "../data/content";
 
 const LAYOUT = [
   "md:col-span-7 aspect-[16/11]",
@@ -10,13 +10,13 @@ const LAYOUT = [
   "md:col-span-6 aspect-[16/10] md:mt-20",
 ];
 
-const ProjectCard = ({ p, i }) => (
+const ProjectCard = ({ p, i, layout }) => (
   <motion.div
     initial={{ opacity: 0, y: 70 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, margin: "-60px" }}
     transition={{ duration: 0.9, delay: (i % 2) * 0.12, ease: [0.22, 1, 0.36, 1] }}
-    className={`group relative overflow-hidden ${LAYOUT[i]}`}
+    className={`group relative overflow-hidden ${layout}`}
     data-testid={`work-card-${p.id}`}
   >
     <img
@@ -62,10 +62,32 @@ export const Work = () => (
       </div>
     </div>
 
-    <div className="grid grid-cols-1 gap-4 md:grid-cols-12">
+    <div className="grid grid-cols-1 gap-4 md:grid-cols-12" data-testid="work-grid">
       {PROJECTS.map((p, i) => (
-        <ProjectCard key={p.id} p={p} i={i} />
+        <ProjectCard key={p.id} p={p} i={i} layout={LAYOUT[i]} />
       ))}
+    </div>
+
+    <div className="mt-24 sm:mt-32" data-testid="international-feats">
+      <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-16 lg:flex-row lg:items-end">
+        <div>
+          <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
+            <span className="h-px w-10 bg-[#E50914]" /> Beyond Borders
+          </div>
+          <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+            OUR INTERNATIONAL<br />
+            <span className="text-outline">FEATS</span>
+          </h2>
+        </div>
+        <p className="max-w-sm text-sm leading-relaxed text-white/45">
+          Concept showcases from stages we've designed around the world — illustrative visions, rendered to feel real.
+        </p>
+      </div>
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2" data-testid="international-grid">
+        {INTERNATIONAL_PROJECTS.map((p, i) => (
+          <ProjectCard key={p.id} p={p} i={i} layout="aspect-[16/10]" />
+        ))}
+      </div>
     </div>
   </section>
 );

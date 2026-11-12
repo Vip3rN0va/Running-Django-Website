@@ -1,4 +1,4 @@
-import { geoNaturalEarth1, geoPath } from "d3-geo";
+import { geoEquirectangular, geoPath } from "d3-geo";
 import { useInView } from "framer-motion";
 import { MapPin, X } from "lucide-react";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
@@ -137,8 +137,8 @@ export const GlobalFootprint = () => {
 
   const projection = useMemo(() => {
     if (!geoms || !size.w || !size.h) return null;
-    // Flat rectangular world map (Natural Earth projection).
-    return geoNaturalEarth1().fitSize([size.w, size.h], { type: "FeatureCollection", features: geoms });
+    // Flat rectangular world map (equirectangular) with proper country outlines.
+    return geoEquirectangular().fitSize([size.w, size.h], { type: "FeatureCollection", features: geoms });
   }, [geoms, size]);
 
   const pathGen = useMemo(() => (projection ? geoPath(projection) : null), [projection]);
@@ -261,13 +261,13 @@ export const GlobalFootprint = () => {
                   d={d}
                   fill={
                     isActive
-                      ? `${cColor}66`
+                      ? `${cColor}55`
                       : cColor
-                        ? `${cColor}2E`
-                        : "#17171B"
+                        ? `${cColor}30`
+                        : "#ECECEC"
                   }
-                  stroke={cColor ? `${cColor}80` : "rgba(255,255,255,0.08)"}
-                  strokeWidth={cColor ? 0.8 : 0.5}
+                  stroke={cColor ? `${cColor}90` : "#0A0A0B"}
+                  strokeWidth={cColor ? 0.9 : 0.6}
                   style={{ transition: "fill 0.5s ease, stroke 0.5s ease" }}
                 />
               );
