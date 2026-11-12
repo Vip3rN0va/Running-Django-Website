@@ -146,3 +146,12 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v10 (2026-11-10)
 - Clientele slider round 3: Zuari Cements scaled UP (64→82), Mudhal VC scaled DOWN (48→34). Verified via rendered DOM heights.
+
+## Update v11 (2026-11-12) — Major refinement
+- CLIENTELE SLIDER:
+  - Added 4 logos (GitLab, PowerHouse Ventures, IFC, Mac Admins India), replaced 2 (SingleStore w/o trailing bar, Oren Hydrocarbons shield w/ interior detail), all converted to white silhouettes matching existing style. Total 72 logos, strict A-Z.
+  - Size tweaks: Airwallex 24, Ai Boomi 36, Scaler 36, CTO Talk 34, EOX 62 (down), Zuari 82, Speciale Invest 70, Standard Chartered 56, Mudhal VC 34.
+  - Rebuilt Clientele.jsx: seamless infinite loop (GPU translate3d, wrap-around), hover-pause, click/touch drag with pointer capture + smooth resume, respects prefers-reduced-motion, prevents text/image selection.
+- GLOBAL FOOTPRINT: switched map from flat NaturalEarth1 to realistic curved geoOrthographic globe (rotated to footprint, sphere ocean gradient + graticule, far-side pins hidden). All pins/panels/chips/count-ups preserved.
+- NEW "OUR INTERNATIONAL FEATS" section on Projects page: 4 AI-generated sample concepts (Dubai Summit, NYC Launch, Milan Gala, Mexico City Fest) using Gemini image gen (universal key), structured in INTERNATIONAL_PROJECTS in content.js.
+- Tested: 100% frontend pass, no console errors, no regressions.
