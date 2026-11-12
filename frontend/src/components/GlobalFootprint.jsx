@@ -261,13 +261,13 @@ export const GlobalFootprint = () => {
                   d={d}
                   fill={
                     isActive
-                      ? `${cColor}55`
+                      ? `${cColor}66`
                       : cColor
-                        ? `${cColor}30`
-                        : "#ECECEC"
+                        ? `${cColor}2E`
+                        : "#17171B"
                   }
-                  stroke={cColor ? `${cColor}90` : "#0A0A0B"}
-                  strokeWidth={cColor ? 0.9 : 0.6}
+                  stroke={cColor ? `${cColor}80` : "rgba(255,255,255,0.08)"}
+                  strokeWidth={cColor ? 0.8 : 0.5}
                   style={{ transition: "fill 0.5s ease, stroke 0.5s ease" }}
                 />
               );

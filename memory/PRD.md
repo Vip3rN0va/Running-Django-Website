@@ -165,3 +165,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - International Feats section MOVED from Projects page to HOME page, rendered under "Worlds We Shipped" (Work.jsx) as a sub-section with 4 cards in a 2-col grid.
 - Fixed minor mobile overlap on card labels (flex-wrap).
 - Tested: flat map, pins, country panel, 4 international cards — 100% pass.
+
+## Update v13 (2026-11-12)
+- Global Footprint map REVERTED from white-outline style back to original dark style: dark country shapes (#17171B) with subtle white strokes, red pins. All pins/panels/chips preserved.
