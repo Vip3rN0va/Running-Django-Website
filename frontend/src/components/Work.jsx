@@ -29,7 +29,7 @@ const ProjectCard = ({ p, i, layout }) => (
     <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0B]/95 via-[#0A0A0B]/20 to-transparent transition-opacity duration-500 group-hover:opacity-80" />
     <div className="absolute inset-0 border border-white/[0.08] transition-colors duration-500 group-hover:border-[#E50914]/50" />
 
-    <div className="absolute inset-x-0 top-0 flex items-center justify-between p-5 font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/60 sm:p-6">
+    <div className="absolute inset-x-0 top-0 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-5 font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/60 sm:p-6">
       <span>{p.type}</span>
       <span className="text-[#E50914]">{p.client}</span>
     </div>

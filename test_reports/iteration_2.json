@@ -1,0 +1,23 @@
+{
+  "summary": "Regression test of changed areas (Global Footprint flat map + International Feats section). All three asks verified on desktop (1920px) and mobile (375px). No console errors.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "International Feats cards (mobile)", "issues": ["Location label (e.g. 'DUBAI, UAE', 'NEW YORK, USA', 'MILAN, ITALY') in red at top-right of each card sits very close to / overlaps the category label on narrow 375px viewport, causing minor visual overlap and poor readability. Consider stacking category and location on small screens."]}
+    ]
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Optional: On mobile, give International Feats cards more top-padding or stack CATEGORY and LOCATION labels vertically — they overlap at 375px width."
+  ],
+  "critical_code_review_comments": [],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (not retested)", "frontend": "100% (map + international feats)"},
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Iteration 2 covered only the regression of the flat world map and new International Feats section. Verified: 11 country rings + 11 country chips, hover opens panel with count-up + city list (tested US on hover, India on click showing Bombay/Mumbai, Chennai, Goa), map renders as flat rectangle (SVG 1790x894, 187 country paths, white fills on black bg — matches brief), 4 international project cards (Global Innovation Summit/Dubai, Revelation NYC/New York, Milan Gala Awards/Milan, Capital Fest/Mexico City) with cinematic imagery present. Mobile 375px: map + section render without layout break. 0 console errors across desktop and mobile loads.",
+  "rca of the issue": "N/A — no functional defects found."
+}

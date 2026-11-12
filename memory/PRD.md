@@ -159,3 +159,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v11 (2026-11-12)
 - Global Footprint map REVERTED from orthographic globe back to flat rectangular world map (geoNaturalEarth1) with proper continent/country outlines, per user request. Removed sphere/graticule/clipAngle and far-side pin-hiding logic.
 - All 11 country anchor pins render at correct geographic positions.
+
+## Update v12 (2026-11-12)
+- Global Footprint map RESTYLED to match user reference: flat rectangular world map with WHITE country outlines (fill #ECECEC, dark stroke) on black background, red pins. geoNaturalEarth1 projection preserved.
+- International Feats section MOVED from Projects page to HOME page, rendered under "Worlds We Shipped" (Work.jsx) as a sub-section with 4 cards in a 2-col grid.
+- Fixed minor mobile overlap on card labels (flex-wrap).
+- Tested: flat map, pins, country panel, 4 international cards — 100% pass.
