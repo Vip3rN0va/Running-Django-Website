@@ -186,3 +186,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v14 (2026-11-13)
 - International Feats layout REDESIGNED to be distinct from the uniform Indian grid: asymmetric editorial grid — one tall feature card (Orange Retail Finance, Sri Lanka) on the left, two stacked cards (Zuari Offsite, Bangkok + IMocha, Dubai) on the right, each with an oversized ghost index number (01/02/03) that glows red on hover. Mobile stacks to single column. New FeatCard component in Work.jsx.
+
+## Update v14 (2026-11-13)
+- Team photos UPDATED with user-supplied portraits: Swaroop Krishna (man, blue suit) and Kiran Sarin (woman, beige top) — saved as webp, resized to 1000w.
+- Team entrance ANIMATED: red wipe sweep + clip-path reveal + image scale-settle + name slide-up, staggered per member.
+- Fixed backend/.env corruption (EMERGENT_LLM_KEY was glued onto OWNER_EMAIL line) — both now parse correctly.
+- Project Brief form confirmed working: submits to /api/enquiries, saves to MongoDB, and sends notification email to OWNER_EMAIL=contact@runningdjango.in. NOTE: the managed email proxy currently returns 422 "undeliverable_recipient" for contact@runningdjango.in because the mailbox doesn't exist yet — the enquiry is still saved to DB. Once the mailbox is created at the domain host, emails will deliver. User chose to keep contact@runningdjango.in.

@@ -25,12 +25,22 @@ const Portrait = ({ member, i, large = false }) => {
           transition={{ duration: 1.1, delay: 0.2 + i * 0.15, ease: [0.76, 0, 0.24, 1] }}
           className={`relative ${large ? "aspect-[4/5]" : "aspect-[4/5] sm:aspect-[3/3.4]"}`}
         >
+        {/* red wipe that sweeps across as the portrait reveals */}
+        <motion.div
+          initial={{ x: "-101%" }}
+          animate={inView ? { x: "101%" } : {}}
+          transition={{ duration: 1.0, delay: 0.2 + i * 0.15, ease: [0.76, 0, 0.24, 1] }}
+          className="pointer-events-none absolute inset-0 z-10 bg-[#E50914]"
+        />
         {member.image ? (
-          <img
+          <motion.img
             src={member.image}
             alt={member.name}
             loading="lazy"
             decoding="async"
+            initial={{ scale: 1.28 }}
+            animate={inView ? { scale: 1 } : {}}
+            transition={{ duration: 1.6, delay: 0.25 + i * 0.15, ease: [0.22, 1, 0.36, 1] }}
             className="h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-105"
           />
         ) : (
@@ -46,15 +56,22 @@ const Portrait = ({ member, i, large = false }) => {
         <div className="absolute left-0 top-0 h-[3px] w-0 bg-[#E50914] transition-all duration-700 group-hover:w-full" />
       </motion.div>
     </div>
-    <div className="mt-5 flex items-baseline justify-between">
-      <div>
-        <h3 className="font-display text-xl font-semibold uppercase tracking-tight text-white sm:text-2xl">
-          {member.name}
-        </h3>
-        <div className="mt-1 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">
-          {member.role}
+    <div className="mt-5 overflow-hidden">
+      <motion.div
+        initial={{ y: "110%" }}
+        animate={inView ? { y: "0%" } : {}}
+        transition={{ duration: 0.8, delay: 0.7 + i * 0.15, ease: [0.22, 1, 0.36, 1] }}
+        className="flex items-baseline justify-between"
+      >
+        <div>
+          <h3 className="font-display text-xl font-semibold uppercase tracking-tight text-white sm:text-2xl">
+            {member.name}
+          </h3>
+          <div className="mt-1 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">
+            {member.role}
+          </div>
         </div>
-      </div>
+      </motion.div>
     </div>
     {large && <p className="mt-3 max-w-md text-sm leading-relaxed text-white/50">{member.bio}</p>}
     </motion.div>
