@@ -183,3 +183,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
   3. IMOCHA — Corporate Conference, Dubai (int-imocha-dubai.jpg)
   All three images are real event photos supplied by the user, resized ≤1600w.
 - Clientele slider: GitLab scaled down 40→30.
+
+## Update v14 (2026-11-13)
+- International Feats layout REDESIGNED to be distinct from the uniform Indian grid: asymmetric editorial grid — one tall feature card (Orange Retail Finance, Sri Lanka) on the left, two stacked cards (Zuari Offsite, Bangkok + IMocha, Dubai) on the right, each with an oversized ghost index number (01/02/03) that glows red on hover. Mobile stacks to single column. New FeatCard component in Work.jsx.

@@ -45,6 +45,49 @@ const ProjectCard = ({ p, i, layout }) => (
   </motion.div>
 );
 
+// Distinct editorial card for the International Feats showcase.
+const FeatCard = ({ p, i, feature }) => (
+  <motion.article
+    initial={{ opacity: 0, y: 60 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, margin: "-60px" }}
+    transition={{ duration: 0.9, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
+    data-testid={`feat-card-${p.id}`}
+    className={`group relative overflow-hidden border border-white/[0.08] transition-colors duration-500 hover:border-[#E50914]/50 ${
+      feature ? "aspect-[16/11] lg:aspect-auto lg:h-full lg:min-h-[560px]" : "aspect-[16/10] lg:aspect-auto lg:flex-1 lg:min-h-[270px]"
+    }`}
+  >
+    <img
+      src={p.image}
+      alt={p.name}
+      loading="lazy"
+      decoding="async"
+      className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1.4s] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-110"
+    />
+    <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0B]/95 via-[#0A0A0B]/30 to-[#0A0A0B]/10 transition-opacity duration-500 group-hover:opacity-75" />
+
+    {/* oversized index number */}
+    <div className="pointer-events-none absolute right-4 top-3 font-display text-[64px] font-semibold leading-none text-white/[0.12] transition-colors duration-500 group-hover:text-[#E50914]/40 sm:right-6 sm:top-4 sm:text-[88px]">
+      {String(i + 1).padStart(2, "0")}
+    </div>
+
+    <div className="absolute inset-x-0 top-0 flex flex-wrap items-center gap-x-3 gap-y-1 p-5 font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/60 sm:p-6">
+      <span className="h-px w-6 bg-[#E50914]" />
+      <span>{p.type}</span>
+    </div>
+
+    <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+      <div className="mb-2 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">{p.client}</div>
+      <h3 className="font-display font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-1.5 sm:text-3xl text-2xl">
+        {p.name}
+      </h3>
+      <p className="mt-2 max-w-sm text-sm leading-relaxed text-white/0 transition-all duration-500 group-hover:text-white/65">
+        {p.tagline}
+      </p>
+    </div>
+  </motion.article>
+);
+
 export const Work = () => (
   <section id="work" className="px-5 py-24 sm:px-10 sm:py-32 lg:px-16" data-testid="work-section">
     <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-16 lg:flex-row lg:items-end">
@@ -80,13 +123,16 @@ export const Work = () => (
           </h2>
         </div>
         <p className="max-w-sm text-sm leading-relaxed text-white/45">
-          Concept showcases from stages we've designed around the world — illustrative visions, rendered to feel real.
+          Real stages delivered beyond India — three countries, three distinct worlds.
         </p>
       </div>
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2" data-testid="international-grid">
-        {INTERNATIONAL_PROJECTS.map((p, i) => (
-          <ProjectCard key={p.id} p={p} i={i} layout="aspect-[16/10]" />
-        ))}
+      {/* Asymmetric editorial grid: one tall feature card + two stacked */}
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2" data-testid="international-grid">
+        <FeatCard p={INTERNATIONAL_PROJECTS[0]} i={0} feature />
+        <div className="flex flex-col gap-5">
+          <FeatCard p={INTERNATIONAL_PROJECTS[1]} i={1} />
+          <FeatCard p={INTERNATIONAL_PROJECTS[2]} i={2} />
+        </div>
       </div>
     </div>
   </section>
