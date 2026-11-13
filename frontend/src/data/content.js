@@ -117,39 +117,31 @@ export const PROJECTS = [
   },
 ];
 
-// International showcase — AI-generated sample concepts (illustrative, not completed client work).
+// International showcase — real delivered events.
 export const INTERNATIONAL_PROJECTS = [
   {
-    id: "dubai-summit",
-    name: "GLOBAL INNOVATION SUMMIT",
-    type: "Corporate Summit",
+    id: "orange-srilanka",
+    name: "ORANGE RETAIL FINANCE",
+    type: "Annual Meet",
+    client: "Sri Lanka",
+    tagline: "A beach-themed annual meet under a canopy of crystal light and island colour.",
+    image: "/projects/int-orange-srilanka.jpg",
+  },
+  {
+    id: "zuari-bangkok",
+    name: "ZUARI OFFSITE",
+    type: "Corporate Offsite",
+    client: "Bangkok, Thailand",
+    tagline: "A grand ballroom summit in deep green — Heidelberg Cement's leadership offsite.",
+    image: "/projects/int-zuari-bangkok.jpg",
+  },
+  {
+    id: "imocha-dubai",
+    name: "IMOCHA",
+    type: "Corporate Conference",
     client: "Dubai, UAE",
-    tagline: "A sweeping curved-LED mainstage and a skyline that becomes part of the set.",
-    image: "/projects/int-dubai-summit.jpg",
-  },
-  {
-    id: "newyork-launch",
-    name: "REVELATION NYC",
-    type: "Product Launch",
-    client: "New York, USA",
-    tagline: "A single hero product under one spotlight, wrapped in a ribbon of red light.",
-    image: "/projects/int-newyork-launch.jpg",
-  },
-  {
-    id: "milan-gala",
-    name: "MILAN GALA AWARDS",
-    type: "Gala Experience",
-    client: "Milan, Italy",
-    tagline: "Gold, candlelight and a crystal stage built for an evening of celebration.",
-    image: "/projects/int-milan-gala.jpg",
-  },
-  {
-    id: "mexico-fest",
-    name: "CAPITAL FEST",
-    type: "Outdoor Festival",
-    client: "Mexico City, Mexico",
-    tagline: "A monumental open-air stage and a crowd that stretches to the horizon.",
-    image: "/projects/int-mexico-outdoor.jpg",
+    tagline: "A violet-lit conference stage built to launch a smarter, sharper future.",
+    image: "/projects/int-imocha-dubai.jpg",
   },
 ];
 
@@ -223,7 +215,7 @@ export const CLIENTS = [
   { id: "eox", name: "EOX", image: "/clients/slider/eox.png", h: 62 },
   { id: "firstcry-com", name: "Firstcry.com", image: "/clients/slider/firstcry-com.png", h: 48 },
   { id: "genesys", name: "Genesys", image: "/clients/slider/genesys.png", h: 36 },
-  { id: "gitlab", name: "GitLab", image: "/clients/slider/gitlab.png", h: 40 },
+  { id: "gitlab", name: "GitLab", image: "/clients/slider/gitlab.png", h: 30 },
   { id: "goldman-sachs", name: "Goldman Sachs", image: "/clients/slider/goldman-sachs.png", h: 49 },
   { id: "google", name: "Google", image: "/clients/slider/google.png", h: 48 },
   { id: "greaves-cotton", name: "Greaves Cotton", image: "/clients/slider/greaves-cotton.png", h: 74 },

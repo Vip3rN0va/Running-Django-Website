@@ -175,3 +175,11 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v12 (2026-11-12)
 - Oren Hydrocarbons logo: removed the bottom chevron/shield shape under the text (dropped last content row-band from source image6.png, re-cropped). Logo now shows shield mark + "Oren Hydrocarbons" text only.
+
+## Update v13 (2026-11-13)
+- International Feats: replaced the 4 AI-generated placeholder concepts with 3 REAL delivered projects from user-supplied Projects.docx:
+  1. ORANGE RETAIL FINANCE — Annual Meet, Sri Lanka (int-orange-srilanka.jpg)
+  2. ZUARI OFFSITE — Corporate Offsite, Bangkok (int-zuari-bangkok.jpg)
+  3. IMOCHA — Corporate Conference, Dubai (int-imocha-dubai.jpg)
+  All three images are real event photos supplied by the user, resized ≤1600w.
+- Clientele slider: GitLab scaled down 40→30.
