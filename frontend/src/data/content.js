@@ -310,6 +310,30 @@ export const TESTIMONIALS = [
     designation: "Partner",
     company: "Speciale Invest",
   },
+  {
+    logo: "/clients/slider/genesys.png",
+    quote:
+      "It was a great experience. Seamless execution of the event by your team in spite of so many last minute adjustments.",
+    name: "MS. SUBHASHINI V G",
+    designation: "",
+    company: "Genesys",
+  },
+  {
+    logo: "/clients/slider/l-t.png",
+    quote:
+      "We at L&T IDPL had a great experience associating ourselves with Running Django for our Family Day 2019. A completely professional team with excellent staff. The high points of our association are excellent creativity, utmost cooperation with the client and on-time delivery.",
+    name: "SURESH KUMAR",
+    designation: "",
+    company: "L&T IDPL",
+  },
+  {
+    logo: "/clients/slider/world-bank.png",
+    quote:
+      "When it comes to event management, Running Django Events stands out as the perfect partner. My experience with them has been truly extraordinary.",
+    name: "MR. UMANANDA MUKHERJEE",
+    designation: "",
+    company: "The World Bank",
+  },
 ];
 
 // Social profiles — only platforms with a valid URL are rendered.
@@ -332,7 +356,7 @@ export const EVENT_TYPES = [
 
 export const CONTACT = {
   email: "contact@runningdjango.in",
-  phone: "+91 9543566777",
+  phone: "+91 98842 02700",
   locations: [
     { name: "Chennai, India", url: "https://maps.app.goo.gl/XNEcPzVXgdUg1MGEA" },
     { name: "Bangalore, India", url: "https://share.google/29G6hTKgJ5hbHiPCg" },
@@ -346,6 +370,6 @@ export const COMPANY = {
   address:
     "ASV Chandilya Towers, Evolve Business Spaces, Nehru Nagar, Chennai, Thoraipakkam, Tamil Nadu 600097",
   email: "info@runningdjango.in",
-  phone: "+91 9543566777",
+  phone: "+91 98842 02700",
   website: "www.runningdjango.in",
 };

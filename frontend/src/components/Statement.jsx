@@ -23,7 +23,10 @@ export const Statement = () => {
       </div>
 
       <div className="font-display font-semibold uppercase leading-[0.95] tracking-tight">
-        <motion.div style={{ y, x: x1 }} className="text-[11vw] text-[#F4F4F6] sm:text-[9vw]">
+        <motion.div
+          style={{ y, x: x1, wordSpacing: "0.28em" }}
+          className="text-[13vw] tracking-[0.04em] text-[#F4F4F6] sm:text-[11vw]"
+        >
           FROM AN IDEA
         </motion.div>
         <motion.div style={{ y, x: x2 }} className="text-outline text-[11vw] sm:text-[9vw]">

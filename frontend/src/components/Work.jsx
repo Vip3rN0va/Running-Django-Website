@@ -35,7 +35,10 @@ const ProjectCard = ({ p, i, layout }) => (
     </div>
 
     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-      <h3 className="font-display text-3xl font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-2 sm:text-4xl">
+      <h3
+        style={{ wordSpacing: "0.22em" }}
+        className="font-display text-3xl font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-2 sm:text-4xl"
+      >
         {p.name}
       </h3>
       <p className="mt-2 max-w-md text-sm text-white/0 transition-all duration-500 group-hover:text-white/60">

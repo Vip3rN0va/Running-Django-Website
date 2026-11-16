@@ -192,3 +192,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Team entrance ANIMATED: red wipe sweep + clip-path reveal + image scale-settle + name slide-up, staggered per member.
 - Fixed backend/.env corruption (EMERGENT_LLM_KEY was glued onto OWNER_EMAIL line) — both now parse correctly.
 - Project Brief form confirmed working: submits to /api/enquiries, saves to MongoDB, and sends notification email to OWNER_EMAIL=contact@runningdjango.in. NOTE: the managed email proxy currently returns 422 "undeliverable_recipient" for contact@runningdjango.in because the mailbox doesn't exist yet — the enquiry is still saved to DB. Once the mailbox is created at the domain host, emails will deliver. User chose to keep contact@runningdjango.in.
+
+## Update v15 (2026-11-16)
+- Added 3 real client testimonials: Ms. Subhashini V G (Genesys), Suresh Kumar (L&T IDPL), Mr. Umananda Mukherjee (The World Bank) — using existing white slider logos.
+- Phone number replaced everywhere: +91 9543566777 → +91 98842 02700 (CONTACT + COMPANY).
+- Global readability: word-spacing 0.14em added to body in index.css.
+- PENDING: Swaroop photo replacement — the new attached image did NOT come through this turn (asset list unchanged). Current Swaroop photo = man in blue suit portrait from previous upload. Awaiting re-upload.
