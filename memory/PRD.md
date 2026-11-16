@@ -201,3 +201,13 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v16 (2026-11-16)
 - Swaroop Krishna portrait REPLACED with the re-uploaded photo (WhatsApp Image 2026-11-16 at 1.32.32 PM — navy suit, grey backdrop), resized to 1000x1333 webp at /team/swaroop-krishna.webp. Reveal animation (red wipe + clip reveal) applies as before.
+
+## Update v17 (2026-11-16) — Agentic visual edits
+- Hero: removed top label strip and SCROLL indicator button.
+- Statement: removed "The Studio — Manifesto" overline.
+- Capabilities: removed overline + description; cards now stay evenly aligned on hover (removed translate-y content shift, opacity-only reveal).
+- GlobalFootprint: removed "Global Presence" overline.
+- Work: removed "Selected Work" overline + project count label; removed "Beyond Borders" overline + description from International Feats; Orange project location now "Weligama, Sri Lanka".
+- Testimonials: removed overline + "hover to pause" note.
+- TeamPreview: portraits + name/role text reduced ~50%, centered in narrower container.
+- Contact + Footer: phone number display removed everywhere.

@@ -194,14 +194,9 @@ export const GlobalFootprint = () => {
       aria-label="Our global footprint — events by country"
     >
       <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-14 lg:flex-row lg:items-end">
-        <div>
-          <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-            <span className="h-px w-10 bg-[#E50914]" /> Global Presence
-          </div>
-          <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
-            OUR GLOBAL <span className="text-[#E50914]">FOOTPRINT</span>
-          </h2>
-        </div>
+        <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+          OUR GLOBAL <span className="text-[#E50914]">FOOTPRINT</span>
+        </h2>
         <p className="max-w-sm text-sm leading-relaxed text-white/45">
           {GEO_TOTAL_EVENTS}+ events delivered across {GEO_COUNTRIES.length} countries — hover a pin
           for a city, select a country for the full picture.

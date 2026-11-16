@@ -123,7 +123,7 @@ export const INTERNATIONAL_PROJECTS = [
     id: "orange-srilanka",
     name: "ORANGE RETAIL FINANCE",
     type: "Annual Meet",
-    client: "Sri Lanka",
+    client: "Weligama, Sri Lanka",
     tagline: "A beach-themed annual meet under a canopy of crystal light and island colour.",
     image: "/projects/int-orange-srilanka.jpg",
   },

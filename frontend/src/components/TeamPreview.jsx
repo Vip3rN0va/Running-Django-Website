@@ -64,10 +64,10 @@ const Portrait = ({ member, i, large = false }) => {
         className="flex items-baseline justify-between"
       >
         <div>
-          <h3 className="font-display text-xl font-semibold uppercase tracking-tight text-white sm:text-2xl">
+          <h3 className="font-display text-sm font-semibold uppercase tracking-tight text-white sm:text-base">
             {member.name}
           </h3>
-          <div className="mt-1 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">
+          <div className="mt-1 font-mono-x text-[9px] uppercase tracking-[0.3em] text-[#E50914]">
             {member.role}
           </div>
         </div>
@@ -111,7 +111,9 @@ export const TeamPreview = () => {
         </button>
       </div>
 
-      <TeamGrid />
+      <div className="mx-auto max-w-[620px]">
+        <TeamGrid />
+      </div>
     </section>
   );
 };

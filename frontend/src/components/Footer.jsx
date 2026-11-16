@@ -84,7 +84,6 @@ export const Footer = () => {
             <a data-testid="footer-email" data-hover href={`mailto:${CONTACT.email}`} className="block transition-colors hover:text-white">
               {CONTACT.email}
             </a>
-            <div>{CONTACT.phone}</div>
             <div className="space-y-1.5 pt-1">
               {CONTACT.locations.map((loc) =>
                 loc.url ? (

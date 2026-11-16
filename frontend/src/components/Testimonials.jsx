@@ -37,18 +37,10 @@ const TestimonialCard = ({ t, i }) => (
 
 export const Testimonials = () => (
   <section className="overflow-hidden py-24 sm:py-32" data-testid="testimonials-section">
-    <div className="mb-14 flex flex-col justify-between gap-6 px-5 sm:flex-row sm:items-end sm:px-10 lg:px-16">
-      <div>
-        <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-          <span className="h-px w-10 bg-[#E50914]" /> Testimonials
-        </div>
-        <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
-          WHAT OUR CLIENTS <span className="text-[#E50914]">SAY</span>
-        </h2>
-      </div>
-      <p className="max-w-xs font-mono-x text-[9px] uppercase leading-relaxed tracking-[0.25em] text-white/25">
-        Hover to pause — real words from real partners
-      </p>
+    <div className="mb-14 px-5 sm:px-10 lg:px-16">
+      <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+        WHAT OUR CLIENTS <span className="text-[#E50914]">SAY</span>
+      </h2>
     </div>
 
     <motion.div

@@ -18,10 +18,6 @@ export const Statement = () => {
     >
       <div className="pointer-events-none absolute right-[-10%] top-[10%] h-96 w-96 rounded-full bg-[#E50914]/10 blur-[140px]" />
 
-      <div className="mb-14 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-        <span className="h-px w-10 bg-[#E50914]" /> The Studio — Manifesto
-      </div>
-
       <div className="font-display font-semibold uppercase leading-[0.95] tracking-tight">
         <motion.div
           style={{ y, x: x1, wordSpacing: "0.28em" }}

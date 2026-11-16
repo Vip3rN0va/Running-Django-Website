@@ -38,7 +38,7 @@ const Card = ({ cap, i }) => (
         <p className="mt-3 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">
           {cap.tagline}
         </p>
-        <div className="mt-5 transition-all duration-500 lg:translate-y-6 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+        <div className="mt-5 transition-opacity duration-500 lg:opacity-0 lg:group-hover:opacity-100">
           <p className="max-w-sm text-sm leading-relaxed text-white/60">{cap.desc}</p>
           <ul className="mt-4 flex flex-wrap gap-2">
             {cap.items.map((it) => (
@@ -58,19 +58,11 @@ const Card = ({ cap, i }) => (
 
 export const Capabilities = () => (
   <section id="capabilities" className="px-5 py-24 sm:px-10 sm:py-32 lg:px-16" data-testid="capabilities-section">
-    <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-16 lg:flex-row lg:items-end">
-      <div>
-        <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-          <span className="h-px w-10 bg-[#E50914]" /> Capabilities
-        </div>
-        <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
-          WHAT WE<br />
-          <span className="text-outline">BUILD</span>
-        </h2>
-      </div>
-      <p className="max-w-sm text-sm leading-relaxed text-white/45">
-        Four disciplines, one crew. Hover a discipline — or tap it — to see what lives inside.
-      </p>
+    <div className="mb-12 sm:mb-16">
+      <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+        WHAT WE<br />
+        <span className="text-outline">BUILD</span>
+      </h2>
     </div>
 
     <div className="flex flex-col gap-3 lg:flex-row">

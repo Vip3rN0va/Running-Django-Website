@@ -93,19 +93,11 @@ const FeatCard = ({ p, i, feature }) => (
 
 export const Work = () => (
   <section id="work" className="px-5 py-24 sm:px-10 sm:py-32 lg:px-16" data-testid="work-section">
-    <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-16 lg:flex-row lg:items-end">
-      <div>
-        <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-          <span className="h-px w-10 bg-[#E50914]" /> Selected Work
-        </div>
-        <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
-          WORLDS WE<br />
-          <span className="text-outline">SHIPPED</span>
-        </h2>
-      </div>
-      <div className="font-mono-x text-[10px] uppercase tracking-[0.3em] text-white/40">
-        {PROJECTS.length} Signature Projects — Designed & Shipped
-      </div>
+    <div className="mb-12 sm:mb-16">
+      <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+        WORLDS WE<br />
+        <span className="text-outline">SHIPPED</span>
+      </h2>
     </div>
 
     <div className="grid grid-cols-1 gap-4 md:grid-cols-12" data-testid="work-grid">
@@ -115,19 +107,11 @@ export const Work = () => (
     </div>
 
     <div className="mt-24 sm:mt-32" data-testid="international-feats">
-      <div className="mb-12 flex flex-col justify-between gap-6 sm:mb-16 lg:flex-row lg:items-end">
-        <div>
-          <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-            <span className="h-px w-10 bg-[#E50914]" /> Beyond Borders
-          </div>
-          <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
-            OUR INTERNATIONAL<br />
-            <span className="text-outline">FEATS</span>
-          </h2>
-        </div>
-        <p className="max-w-sm text-sm leading-relaxed text-white/45">
-          Real stages delivered beyond India — three countries, three distinct worlds.
-        </p>
+      <div className="mb-12 sm:mb-16">
+        <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+          OUR INTERNATIONAL<br />
+          <span className="text-outline">FEATS</span>
+        </h2>
       </div>
       {/* Asymmetric editorial grid: one tall feature card + two stacked */}
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2" data-testid="international-grid">

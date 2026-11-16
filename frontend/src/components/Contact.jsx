@@ -81,7 +81,6 @@ export const Contact = () => {
               {CONTACT.email}
               <ArrowUpRight size={20} className="text-[#E50914] transition-transform duration-300 group-hover:rotate-45" />
             </a>
-            <div className="font-mono-x text-xs uppercase tracking-[0.25em] text-white/45">{CONTACT.phone}</div>
 
             <div className="grid max-w-md grid-cols-2 gap-3 pt-2" data-testid="contact-locations">
               {CONTACT.locations.map((loc) => {

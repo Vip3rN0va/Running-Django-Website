@@ -67,17 +67,6 @@ export const Hero = ({ started }) => {
         style={{ y: contentY, opacity: fade }}
         className="relative z-10 px-5 pb-28 sm:px-10 lg:px-16"
       >
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={started ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-8 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/50 sm:text-xs"
-          data-testid="hero-label"
-        >
-          <span className="h-px w-10 bg-[#E50914]" />
-          Running Django Events / Creative Event Experiences
-        </motion.div>
-
         <h1
           data-testid="hero-headline"
           className="font-display text-[clamp(2.6rem,8vw,6.6rem)] font-semibold leading-[0.92] tracking-tight"
@@ -125,21 +114,6 @@ export const Hero = ({ started }) => {
           </Magnetic>
         </motion.div>
       </motion.div>
-
-      <motion.button
-        data-testid="hero-scroll-indicator"
-        data-hover
-        onClick={() => scrollToId("statement")}
-        initial={{ opacity: 0 }}
-        animate={started ? { opacity: 1 } : {}}
-        transition={{ delay: 1.8, duration: 0.8 }}
-        className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3"
-      >
-        <span className="font-mono-x text-[9px] uppercase tracking-[0.4em] text-white/40">Scroll</span>
-        <span className="h-12 w-px overflow-hidden bg-white/10">
-          <span className="animate-scroll-line block h-full w-px bg-[#E50914]" />
-        </span>
-      </motion.button>
     </section>
   );
 };
