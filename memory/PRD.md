@@ -198,3 +198,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Phone number replaced everywhere: +91 9543566777 → +91 98842 02700 (CONTACT + COMPANY).
 - Global readability: word-spacing 0.14em added to body in index.css.
 - PENDING: Swaroop photo replacement — the new attached image did NOT come through this turn (asset list unchanged). Current Swaroop photo = man in blue suit portrait from previous upload. Awaiting re-upload.
+
+## Update v16 (2026-11-16)
+- Swaroop Krishna portrait REPLACED with the re-uploaded photo (WhatsApp Image 2026-11-16 at 1.32.32 PM — navy suit, grey backdrop), resized to 1000x1333 webp at /team/swaroop-krishna.webp. Reveal animation (red wipe + clip reveal) applies as before.
