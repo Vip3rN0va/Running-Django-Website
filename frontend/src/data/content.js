@@ -262,7 +262,7 @@ export const CLIENTS = [
   { id: "whatfix", name: "Whatfix", image: "/clients/slider/whatfix.png", h: 48 },
   { id: "world-bank", name: "World Bank", image: "/clients/slider/world-bank.png", h: 56 },
   { id: "ypo", name: "YPO", image: "/clients/slider/ypo.png", h: 49 },
-  { id: "zuari-cements", name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 82 },
+  { id: "zuari-cements", name: "Zuari Cements", image: "/clients/slider/zuari-cements.png", h: 46 },
   { id: "zuci-systems", name: "Zuci Systems", image: "/clients/slider/zuci-systems.png", h: 50 },
 ];
 
