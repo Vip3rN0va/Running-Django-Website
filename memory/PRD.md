@@ -244,3 +244,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Contact: removed "Project Brief — 60 Seconds" label.
 - Capabilities: removed card taglines (red micro-text under titles).
 - Section spacing reduced moderately site-wide (Statement py-28/40→16/24, Capabilities/Work/GlobalFootprint/Testimonials/TeamPreview py-24/32→16/20, Clientele py-20/24→12/16, Contact py-24/36→16/24, World py-32→20).
+
+## Update v25 (2026-11-17)
+- Capabilities: removed the description paragraph from card hover state — hover now shows only the item tag chips.
