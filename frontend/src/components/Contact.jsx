@@ -39,7 +39,7 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden px-5 py-24 sm:px-10 sm:py-36 lg:px-16" data-testid="contact-section">
+    <section id="contact" className="relative overflow-hidden px-5 py-16 sm:px-10 sm:py-24 lg:px-16" data-testid="contact-section">
       <div className="pointer-events-none absolute bottom-[-20%] left-[-10%] h-[480px] w-[480px] rounded-full bg-[#E50914]/10 blur-[160px]" />
 
       <div className="grid gap-16 lg:grid-cols-2 lg:gap-24">
@@ -126,10 +126,7 @@ export const Contact = () => {
           className="border border-white/[0.08] bg-[#121215]/80 p-6 backdrop-blur-xl sm:p-10"
           data-testid="contact-form"
         >
-          <div className="mb-8 flex items-center justify-between">
-            <span className="font-mono-x text-xs uppercase tracking-[0.3em] text-white">
-              Project Brief — 60 Seconds
-            </span>
+          <div className="mb-8 flex items-center justify-end">
             <span className="h-2 w-2 animate-pulse rounded-full bg-[#E50914]" />
           </div>
 

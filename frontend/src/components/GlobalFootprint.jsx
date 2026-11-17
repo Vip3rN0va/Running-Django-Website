@@ -189,7 +189,7 @@ export const GlobalFootprint = () => {
   return (
     <section
       ref={sectionRef}
-      className="border-b border-white/[0.06] px-5 py-24 sm:px-10 sm:py-32 lg:px-16"
+      className="border-b border-white/[0.06] px-5 py-16 sm:px-10 sm:py-20 lg:px-16"
       data-testid="map-section"
       aria-label="Our global footprint — events by country"
     >
@@ -197,8 +197,8 @@ export const GlobalFootprint = () => {
         <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
           OUR GLOBAL <span className="text-[#E50914]">FOOTPRINT</span>
         </h2>
-        <p className="max-w-sm text-sm leading-relaxed text-white/45">
-          {GEO_TOTAL_EVENTS}+ events delivered across {GEO_COUNTRIES.length} countries — hover a pin
+        <p className="max-w-sm text-sm font-semibold leading-relaxed text-white">
+          <span className="font-bold text-[#E50914]">{GEO_TOTAL_EVENTS}+</span> events delivered across {GEO_COUNTRIES.length} countries — hover a pin
           for a city, select a country for the full picture.
         </p>
       </div>

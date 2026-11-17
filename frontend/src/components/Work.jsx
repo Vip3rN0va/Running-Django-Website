@@ -92,7 +92,7 @@ const FeatCard = ({ p, i, feature }) => (
 );
 
 export const Work = () => (
-  <section id="work" className="px-5 py-24 sm:px-10 sm:py-32 lg:px-16" data-testid="work-section">
+  <section id="work" className="px-5 py-16 sm:px-10 sm:py-20 lg:px-16" data-testid="work-section">
     <div className="mb-12 sm:mb-16">
       <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
         WORLDS WE<br />

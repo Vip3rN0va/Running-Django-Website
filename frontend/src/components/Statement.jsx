@@ -13,7 +13,7 @@ export const Statement = () => {
     <section
       id="statement"
       ref={ref}
-      className="relative overflow-hidden px-5 py-28 sm:px-10 sm:py-40 lg:px-16"
+      className="relative overflow-hidden px-5 py-16 sm:px-10 sm:py-24 lg:px-16"
       data-testid="statement-section"
     >
       <div className="pointer-events-none absolute right-[-10%] top-[10%] h-96 w-96 rounded-full bg-[#E50914]/10 blur-[140px]" />
@@ -21,7 +21,7 @@ export const Statement = () => {
       <div className="font-display font-semibold uppercase leading-[0.95] tracking-tight">
         <motion.div
           style={{ y, x: x1, wordSpacing: "0.28em" }}
-          className="text-[13vw] tracking-[0.04em] text-[#F4F4F6] sm:text-[11vw]"
+          className="text-[11vw] tracking-[0.04em] text-[#F4F4F6] sm:text-[9vw]"
         >
           FROM AN IDEA
         </motion.div>

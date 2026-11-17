@@ -59,7 +59,7 @@ export const World = () => {
     <section
       ref={ref}
       onMouseMove={onMouseMove}
-      className="relative flex min-h-[90svh] items-center justify-center overflow-hidden py-32"
+      className="relative flex min-h-[90svh] items-center justify-center overflow-hidden py-20"
       data-testid="world-section"
     >
       <motion.div className="absolute inset-[-5%]" style={{ x: bgX, y: bgY }}>

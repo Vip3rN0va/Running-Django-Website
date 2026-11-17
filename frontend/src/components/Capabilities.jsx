@@ -35,9 +35,6 @@ const Card = ({ cap, i }) => (
         <h3 className="font-display text-2xl font-semibold uppercase leading-none tracking-tight text-white transition-all duration-500 sm:text-3xl lg:group-hover:text-4xl">
           {cap.title}
         </h3>
-        <p className="mt-3 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">
-          {cap.tagline}
-        </p>
         <div className="order-last mt-4 transition-opacity duration-500 lg:absolute lg:bottom-full lg:left-1/2 lg:order-none lg:mb-5 lg:mt-0 lg:w-full lg:-translate-x-1/2 lg:opacity-0 lg:group-hover:opacity-100">
           <p className="mx-auto max-w-sm text-sm leading-relaxed text-white/60">{cap.desc}</p>
           <ul className="mt-4 flex flex-wrap justify-center gap-2">
@@ -57,7 +54,7 @@ const Card = ({ cap, i }) => (
 );
 
 export const Capabilities = () => (
-  <section id="capabilities" className="px-5 py-24 sm:px-10 sm:py-32 lg:px-16" data-testid="capabilities-section">
+  <section id="capabilities" className="px-5 py-16 sm:px-10 sm:py-20 lg:px-16" data-testid="capabilities-section">
     <div className="mb-12 sm:mb-16">
       <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
         WHAT WE<br />

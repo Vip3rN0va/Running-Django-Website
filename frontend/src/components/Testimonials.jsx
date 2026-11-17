@@ -36,7 +36,7 @@ const TestimonialCard = ({ t, i }) => (
 );
 
 export const Testimonials = () => (
-  <section className="overflow-hidden py-24 sm:py-32" data-testid="testimonials-section">
+  <section className="overflow-hidden py-16 sm:py-20" data-testid="testimonials-section">
     <div className="mb-14 px-5 sm:px-10 lg:px-16">
       <h2 className="font-display text-4xl font-semibold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
         WHAT OUR CLIENTS <span className="text-[#E50914]">SAY</span>

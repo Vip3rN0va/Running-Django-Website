@@ -89,7 +89,7 @@ export const TeamGrid = ({ large = false }) => (
 export const TeamPreview = () => {
   const navigate = useNavigate();
   return (
-    <section className="border-t border-white/[0.06] px-5 py-24 sm:px-10 sm:py-32 lg:px-16" data-testid="team-section">
+    <section className="border-t border-white/[0.06] px-5 py-16 sm:px-10 sm:py-20 lg:px-16" data-testid="team-section">
       <div className="mb-14 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
         <div>
           <div className="mb-4 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">

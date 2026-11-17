@@ -237,3 +237,10 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Footer: nav links, email link and location links all white + bigger.
 - TeamPreview (home): portraits now grayscale too (matches About page).
 - Navbar: nav links white + bigger.
+
+## Update v24 (2026-11-17) — Agentic visual edits
+- Statement: "FROM AN IDEA" reduced to match other lines (11vw/9vw).
+- GlobalFootprint: header description now white + semibold, with the events count in bold red.
+- Contact: removed "Project Brief — 60 Seconds" label.
+- Capabilities: removed card taglines (red micro-text under titles).
+- Section spacing reduced moderately site-wide (Statement py-28/40→16/24, Capabilities/Work/GlobalFootprint/Testimonials/TeamPreview py-24/32→16/20, Clientele py-20/24→12/16, Contact py-24/36→16/24, World py-32→20).

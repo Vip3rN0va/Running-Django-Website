@@ -92,7 +92,7 @@ export const Clientele = () => {
   };
 
   return (
-    <section className="border-y border-white/[0.06] bg-[#0D0D0F] py-20 sm:py-24" data-testid="clientele-section">
+    <section className="border-y border-white/[0.06] bg-[#0D0D0F] py-12 sm:py-16" data-testid="clientele-section">
       <div className="mb-12 flex items-center justify-center gap-4 px-5">
         <span className="h-px w-12 bg-[#E50914]" />
         <h2 className="font-mono-x text-[11px] font-bold uppercase tracking-[0.45em] text-white/60 sm:text-xs">
