@@ -221,3 +221,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v20 (2026-11-17)
 - Capabilities cards: titles now vertically aligned in a straight line across all 4 cards — title+tagline pinned to a fixed-height block anchored at card bottom; hover details (desc+tags) absolutely positioned above the title so they never shift it. Mobile order unchanged.
+
+## Update v21 (2026-11-17)
+- Clientele slider speed increased 20% (40→48 px/s). Movement remains smooth via rAF + translate3d GPU compositing. Verified live speed = 47.6 px/s.
