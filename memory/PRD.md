@@ -215,3 +215,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v18 (2026-11-17)
 - Replaced 5 clientele logos with user-supplied files (replacement logos.docx), all traced to clean white silhouettes (median-filter denoise + edge smoothing, no grains): Apollo Hospitals, Audi, CPAAI (member mgi worldwide), Greaves Cotton (since 1859), Zuari Cement (HeidelbergCement Group wide lockup).
 - Sizes kept consistent with the strip: Apollo 82, Audi 62, CPAAI 45, Greaves 74; Zuari adjusted 82→46 (new logo is a wide lockup).
+
+## Update v19 (2026-11-17)
+- Capabilities cards: title, tagline, description and tags now center-aligned in every card (per agentic edit).

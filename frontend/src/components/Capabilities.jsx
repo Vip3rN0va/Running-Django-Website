@@ -31,7 +31,7 @@ const Card = ({ cap, i }) => (
         />
       </div>
 
-      <div>
+      <div className="text-center">
         <h3 className="font-display text-2xl font-semibold uppercase leading-none tracking-tight text-white transition-all duration-500 sm:text-3xl lg:group-hover:text-4xl">
           {cap.title}
         </h3>
@@ -39,8 +39,8 @@ const Card = ({ cap, i }) => (
           {cap.tagline}
         </p>
         <div className="mt-5 transition-opacity duration-500 lg:opacity-0 lg:group-hover:opacity-100">
-          <p className="max-w-sm text-sm leading-relaxed text-white/60">{cap.desc}</p>
-          <ul className="mt-4 flex flex-wrap gap-2">
+          <p className="mx-auto max-w-sm text-sm leading-relaxed text-white/60">{cap.desc}</p>
+          <ul className="mt-4 flex flex-wrap justify-center gap-2">
             {cap.items.map((it) => (
               <li
                 key={it}
