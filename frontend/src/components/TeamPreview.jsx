@@ -41,7 +41,7 @@ const Portrait = ({ member, i, large = false }) => {
             initial={{ scale: 1.28 }}
             animate={inView ? { scale: 1 } : {}}
             transition={{ duration: 1.6, delay: 0.25 + i * 0.15, ease: [0.22, 1, 0.36, 1] }}
-            className="h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-105"
+            className={`h-full w-full object-cover transition-transform duration-[1.2s] group-hover:scale-105 ${large ? "grayscale" : ""}`}
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-[#121215] bg-[radial-gradient(circle_at_50%_30%,rgba(229,9,20,0.08),transparent_65%)]">

@@ -207,7 +207,7 @@ body {
 }
 
 .field {
-    @apply w-full bg-white/[0.04] border border-white/10 px-4 py-3.5 text-sm text-white placeholder:text-white/25 outline-none transition-colors duration-300;
+    @apply w-full bg-white/[0.04] border border-white/10 px-4 py-3.5 text-base text-white placeholder:text-white/60 outline-none transition-colors duration-300;
 }
 
 .field:focus {

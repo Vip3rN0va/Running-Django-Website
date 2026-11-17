@@ -6,7 +6,6 @@ import { Contact } from "../components/Contact";
 import { GlobalFootprint } from "../components/GlobalFootprint";
 import { Hero } from "../components/Hero";
 import { Marquee } from "../components/Marquee";
-import { Process } from "../components/Process";
 import { Statement } from "../components/Statement";
 import { TeamPreview } from "../components/TeamPreview";
 import { Testimonials } from "../components/Testimonials";
@@ -34,7 +33,6 @@ export default function Home({ started }) {
       <GlobalFootprint />
       <Work />
       <World />
-      <Process />
       <Testimonials />
       <TeamPreview />
       <Contact />

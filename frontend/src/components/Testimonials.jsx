@@ -25,10 +25,10 @@ const TestimonialCard = ({ t, i }) => (
       </blockquote>
     </div>
     <figcaption className="mt-8 border-t border-white/[0.08] pt-5">
-      <div className="font-display text-sm font-semibold uppercase tracking-wide text-white">
+      <div className="font-display text-lg font-semibold uppercase tracking-wide text-white">
         {t.name}
       </div>
-      <div className="mt-1 font-mono-x text-[10px] uppercase tracking-[0.2em] text-white/40">
+      <div className="mt-1.5 font-mono-x text-xs uppercase tracking-[0.2em] text-white">
         {t.designation ? `${t.designation} — ${t.company}` : t.company}
       </div>
     </figcaption>

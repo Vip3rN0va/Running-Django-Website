@@ -147,7 +147,7 @@ export const Contact = () => {
               required
               value={form.event_type}
               onChange={set("event_type")}
-              className={`field pr-10 ${form.event_type ? "text-white" : "text-white/25"}`}
+              className={`field pr-10 ${form.event_type ? "text-white" : "text-white/60"}`}
             >
               <option value="" disabled>Event Type *</option>
               {EVENT_TYPES.map((t) => (

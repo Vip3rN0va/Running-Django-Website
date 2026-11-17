@@ -224,3 +224,10 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v21 (2026-11-17)
 - Clientele slider speed increased 20% (40→48 px/s). Movement remains smooth via rAF + translate3d GPU compositing. Verified live speed = 47.6 px/s.
+
+## Update v22 (2026-11-17)
+- Testimonials: name font text-sm→text-lg, company line 10px→12px, both now white (was grey/40).
+- Contact form: field text sm→base, placeholders white/25→white/60, select placeholder brighter.
+- About page: Swaroop & Kiran portraits now grayscale (grayscale filter on TeamGrid large images only; home preview stays in colour).
+- Process section fully removed (import + usage from Home.jsx, Process.jsx deleted, no dangling refs).
+- Clientele slider speed +40% (48→67 px/s, verified live 67.0).

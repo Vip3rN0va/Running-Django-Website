@@ -45,7 +45,7 @@ export const Clientele = () => {
     const ro = new ResizeObserver(measure);
     ro.observe(track);
 
-    const SPEED = 48; // px per second
+    const SPEED = 67; // px per second
     const step = (t) => {
       raf.current = requestAnimationFrame(step);
       const dt = Math.min(50, t - last.current);
