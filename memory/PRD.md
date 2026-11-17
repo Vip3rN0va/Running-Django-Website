@@ -218,3 +218,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v19 (2026-11-17)
 - Capabilities cards: title, tagline, description and tags now center-aligned in every card (per agentic edit).
+
+## Update v20 (2026-11-17)
+- Capabilities cards: titles now vertically aligned in a straight line across all 4 cards — title+tagline pinned to a fixed-height block anchored at card bottom; hover details (desc+tags) absolutely positioned above the title so they never shift it. Mobile order unchanged.
