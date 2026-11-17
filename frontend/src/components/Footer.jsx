@@ -61,7 +61,7 @@ export const Footer = () => {
                     data-testid={`footer-link-${l.label.toLowerCase().replace(/[\s&]/g, "-")}`}
                     data-hover
                     onClick={() => col.action(l)}
-                    className="font-mono-x text-[11px] uppercase tracking-[0.2em] text-white/50 transition-colors duration-300 hover:text-white"
+                    className="font-mono-x text-xs uppercase tracking-[0.2em] text-white transition-colors duration-300 hover:text-white"
                   >
                     {l.label}
                   </button>
@@ -81,7 +81,7 @@ export const Footer = () => {
             Contact
           </div>
           <div className="space-y-2.5 font-mono-x text-[11px] uppercase tracking-[0.2em] text-white/50">
-            <a data-testid="footer-email" data-hover href={`mailto:${CONTACT.email}`} className="block transition-colors hover:text-white">
+            <a data-testid="footer-email" data-hover href={`mailto:${CONTACT.email}`} className="block text-sm text-white transition-colors hover:text-white">
               {CONTACT.email}
             </a>
             <div className="space-y-1.5 pt-1">
@@ -93,7 +93,7 @@ export const Footer = () => {
                     href={loc.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-white/45 transition-colors hover:text-white"
+                    className="flex items-center gap-2 text-xs text-white transition-colors hover:text-white"
                   >
                     <span className="h-1 w-1 rounded-full bg-[#E50914]" />
                     {loc.name}

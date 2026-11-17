@@ -231,3 +231,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - About page: Swaroop & Kiran portraits now grayscale (grayscale filter on TeamGrid large images only; home preview stays in colour).
 - Process section fully removed (import + usage from Home.jsx, Process.jsx deleted, no dangling refs).
 - Clientele slider speed +40% (48→67 px/s, verified live 67.0).
+
+## Update v23 (2026-11-17) — Agentic visual edits
+- Contact: location chips text white + bigger; "Project Brief — 60 Seconds" label white + bigger (was red).
+- Footer: nav links, email link and location links all white + bigger.
+- TeamPreview (home): portraits now grayscale too (matches About page).
+- Navbar: nav links white + bigger.

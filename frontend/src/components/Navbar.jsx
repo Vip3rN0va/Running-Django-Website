@@ -69,9 +69,7 @@ export const Navbar = () => {
                 data-testid={`nav-link-${l.label.toLowerCase().replace(/\s/g, "-")}`}
                 data-hover
                 onClick={() => go(l)}
-                className={`group relative font-mono-x text-[10px] uppercase tracking-[0.22em] transition-colors duration-300 hover:text-white ${
-                  isActive(l) ? "text-white" : "text-white/55"
-                }`}
+                className="group relative font-mono-x text-xs uppercase tracking-[0.22em] text-white transition-colors duration-300 hover:text-white"
               >
                 {l.label}
                 <span

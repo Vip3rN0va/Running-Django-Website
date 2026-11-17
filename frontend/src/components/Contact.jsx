@@ -87,7 +87,7 @@ export const Contact = () => {
                 const inner = (
                   <>
                     <MapPin size={12} className="shrink-0 text-[#E50914]" />
-                    <span className="font-mono-x text-[10px] uppercase tracking-[0.2em] text-white/60">{loc.name}</span>
+                    <span className="font-mono-x text-xs uppercase tracking-[0.2em] text-white">{loc.name}</span>
                   </>
                 );
                 return loc.url ? (
@@ -127,7 +127,7 @@ export const Contact = () => {
           data-testid="contact-form"
         >
           <div className="mb-8 flex items-center justify-between">
-            <span className="font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">
+            <span className="font-mono-x text-xs uppercase tracking-[0.3em] text-white">
               Project Brief — 60 Seconds
             </span>
             <span className="h-2 w-2 animate-pulse rounded-full bg-[#E50914]" />
