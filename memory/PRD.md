@@ -247,3 +247,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v25 (2026-11-17)
 - Capabilities: removed the description paragraph from card hover state — hover now shows only the item tag chips.
+
+## Update v26 (2026-11-18)
+- About page: Swaroop & Kiran portraits halved (TeamGrid large mode constrained to lg:max-w-[620px], portrait display width ~288px).

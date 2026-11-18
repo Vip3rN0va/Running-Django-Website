@@ -79,7 +79,7 @@ const Portrait = ({ member, i, large = false }) => {
 };
 
 export const TeamGrid = ({ large = false }) => (
-  <div className={`grid gap-8 ${large ? "md:grid-cols-2 md:gap-14" : "sm:grid-cols-2"}`}>
+  <div className={`grid gap-8 ${large ? "md:grid-cols-2 md:gap-10 lg:max-w-[620px]" : "sm:grid-cols-2"}`}>
     {TEAM.map((m, i) => (
       <Portrait key={m.key} member={m} i={i} large={large} />
     ))}
