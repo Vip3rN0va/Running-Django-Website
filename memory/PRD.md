@@ -250,3 +250,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v26 (2026-11-18)
 - About page: Swaroop & Kiran portraits halved (TeamGrid large mode constrained to lg:max-w-[620px], portrait display width ~288px).
+
+## Update v27 (2026-11-18)
+- About page: Leadership portraits now center-aligned (lg:mx-auto on TeamGrid large container).
