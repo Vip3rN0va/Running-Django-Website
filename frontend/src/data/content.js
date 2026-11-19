@@ -42,19 +42,19 @@ export const CAPABILITIES = [
   },
   {
     num: "02",
-    title: "VISUALIZATION & ENGINEERING",
-    tagline: "See it before it exists.",
-    desc: "Photoreal 3D renders, AutoCAD layouts, stage design, lighting simulation and cinematic walkthroughs — precision before production.",
-    items: ["3D Renders", "AutoCAD Layouts", "Stage Design", "Lighting Simulation", "Walkthroughs"],
-    image: img("photo-1618005182384-a83a8bd57fbe"),
-  },
-  {
-    num: "03",
     title: "EVENT MANAGEMENT",
     tagline: "Chaos, conducted.",
     desc: "Space planning, production coordination, execution and project management. Every cue, vendor and cable — orchestrated.",
     items: ["Space Planning", "Production Coordination", "Execution", "Project Management"],
     image: img("photo-1540575467063-178a50c2df87"),
+  },
+  {
+    num: "03",
+    title: "TEAM BUILDING & OFFSITES",
+    tagline: "Teams, brought to life.",
+    desc: "Corporate offsites, team-building experiences, leadership retreats and destination planning — designed to bond, recharge and inspire.",
+    items: ["Offsite Planning", "Team Activities", "Leadership Retreats", "Destination Experiences"],
+    image: "/capabilities/team-building.jpg",
   },
   {
     num: "04",

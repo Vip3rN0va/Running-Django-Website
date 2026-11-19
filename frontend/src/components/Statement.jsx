@@ -39,7 +39,7 @@ export const Statement = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-          className="max-w-xl border-l-2 border-[#E50914] pl-6 text-base leading-relaxed text-white/55 sm:text-lg"
+          className="max-w-xl border-l-2 border-[#E50914] pl-6 text-base font-semibold leading-relaxed text-white sm:text-lg"
           data-testid="statement-copy"
         >
           Running Django Events transforms raw concepts into physical experiences — through

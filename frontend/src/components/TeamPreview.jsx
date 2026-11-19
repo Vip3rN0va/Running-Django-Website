@@ -1,5 +1,5 @@
 import { motion, useInView } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Handshake } from "lucide-react";
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { TEAM } from "../data/content";
@@ -86,6 +86,40 @@ export const TeamGrid = ({ large = false }) => (
   </div>
 );
 
+// Looping "partnership" emblem shown between the two founders on the home page.
+const PartnerLoop = () => (
+  <div className="flex flex-col items-center justify-center gap-5 self-center" data-testid="team-partner-loop">
+    <div className="relative flex h-24 w-24 items-center justify-center">
+      {/* expanding pulse ring */}
+      <motion.span
+        className="absolute inset-0 rounded-full border border-[#E50914]/50"
+        animate={{ scale: [1, 1.55], opacity: [0.7, 0] }}
+        transition={{ duration: 2.2, repeat: Infinity, ease: "easeOut" }}
+      />
+      <motion.span
+        className="absolute inset-0 rounded-full border border-[#E50914]/30"
+        animate={{ scale: [1, 1.55], opacity: [0.5, 0] }}
+        transition={{ duration: 2.2, repeat: Infinity, ease: "easeOut", delay: 1.1 }}
+      />
+      {/* orbiting dot */}
+      <motion.span
+        className="absolute inset-0"
+        animate={{ rotate: 360 }}
+        transition={{ duration: 6, repeat: Infinity, ease: "linear" }}
+      >
+        <span className="absolute left-1/2 top-0 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-[#E50914] shadow-[0_0_8px_rgba(229,9,20,0.9)]" />
+      </motion.span>
+      {/* handshake core */}
+      <span className="relative flex h-14 w-14 items-center justify-center rounded-full border border-[#E50914]/60 bg-[#121215]">
+        <Handshake size={22} className="text-[#E50914]" />
+      </span>
+    </div>
+    <div className="text-center font-mono-x text-[8px] uppercase leading-relaxed tracking-[0.35em] text-white/40">
+      Partners In<br />Every Experience
+    </div>
+  </div>
+);
+
 export const TeamPreview = () => {
   const navigate = useNavigate();
   return (
@@ -111,8 +145,16 @@ export const TeamPreview = () => {
         </button>
       </div>
 
-      <div className="mx-auto max-w-[620px]">
-        <TeamGrid />
+      <div className="mx-auto max-w-[900px]">
+        <div className="grid items-start gap-10 sm:grid-cols-[1fr_auto_1fr] sm:gap-6 lg:gap-10">
+          <div className="sm:justify-self-start sm:w-full sm:max-w-[280px]">
+            <Portrait member={TEAM[0]} i={0} />
+          </div>
+          <PartnerLoop />
+          <div className="sm:justify-self-end sm:w-full sm:max-w-[280px]">
+            <Portrait member={TEAM[1]} i={1} />
+          </div>
+        </div>
       </div>
     </section>
   );

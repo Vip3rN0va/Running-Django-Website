@@ -253,3 +253,8 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v27 (2026-11-18)
 - About page: Leadership portraits now center-aligned (lg:mx-auto on TeamGrid large container).
+
+## Update v28 (2026-11-19) — Agentic visual edits
+- Statement: bottom copy now white + bold.
+- Capabilities: replaced "Visualization & Engineering" with "Team Building & Offsites" (new AI image /capabilities/team-building.jpg, tags: Offsite Planning, Team Activities, Leadership Retreats, Destination Experiences); swapped positions 02↔03 so order is Creative Solutions, Event Management, Team Building & Offsites, Branding & Identity.
+- TeamPreview (home): Swaroop pushed left, Kiran pushed right, looping partnership emblem between them (pulsing red rings + orbiting dot + Handshake icon + "Partners In Every Experience" label).
