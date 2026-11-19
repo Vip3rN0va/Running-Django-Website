@@ -264,3 +264,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - TeamPreview: new layout — Swaroop's name/role/bio to the LEFT of his image (right-aligned text), Kiran's to the RIGHT of her image (left-aligned text), bios shown under names. FounderSide component added; "Meet the Team" button removed.
 - Contact: removed "Contact — No Brief Too Wild" overline.
 - Verified desktop + mobile.
+
+## Update v30 (2026-11-19)
+- TeamPreview partner loop: removed duplicated "RUNNING DJANGO" in the rotating ring text; ring text and the label below now render in full white (was white/45 & white/40).

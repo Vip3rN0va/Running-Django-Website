@@ -87,7 +87,7 @@ export const TeamGrid = ({ large = false }) => (
 
 // Big unique looping emblem: rotating circular text ring + orbiting dots around a handshake core.
 const PartnerLoop = () => {
-  const ringText = "RUNNING DJANGO • PARTNERS IN EVERY EXPERIENCE • RUNNING DJANGO • ";
+  const ringText = "RUNNING DJANGO • PARTNERS IN EVERY EXPERIENCE • ";
   return (
     <div className="flex flex-col items-center justify-center gap-6 self-center" data-testid="team-partner-loop">
       <div className="relative flex h-44 w-44 items-center justify-center sm:h-52 sm:w-52">
@@ -101,7 +101,7 @@ const PartnerLoop = () => {
           <defs>
             <path id="duo-ring" d="M 100,100 m -84,0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0" fill="none" />
           </defs>
-          <text className="fill-white/45 font-mono-x" style={{ fontSize: 10.5, letterSpacing: 3 }}>
+          <text className="fill-white font-mono-x" style={{ fontSize: 10.5, letterSpacing: 3 }}>
             <textPath href="#duo-ring">{ringText}</textPath>
           </text>
         </motion.svg>
@@ -134,7 +134,7 @@ const PartnerLoop = () => {
           <Handshake size={30} className="text-[#E50914]" />
         </motion.span>
       </div>
-      <div className="text-center font-mono-x text-[9px] uppercase leading-relaxed tracking-[0.35em] text-white/40">
+      <div className="text-center font-mono-x text-[9px] uppercase leading-relaxed tracking-[0.35em] text-white">
         Partners In<br />Every Experience
       </div>
     </div>
