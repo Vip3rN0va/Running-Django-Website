@@ -44,9 +44,6 @@ export const Contact = () => {
 
       <div className="grid gap-16 lg:grid-cols-2 lg:gap-24">
         <div>
-          <div className="mb-6 flex items-center gap-3 font-mono-x text-[10px] uppercase tracking-[0.35em] text-white/40">
-            <span className="h-px w-10 bg-[#E50914]" /> Contact — No Brief Too Wild
-          </div>
           <motion.h2
             initial="hidden"
             whileInView="show"

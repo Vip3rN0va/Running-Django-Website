@@ -258,3 +258,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Statement: bottom copy now white + bold.
 - Capabilities: replaced "Visualization & Engineering" with "Team Building & Offsites" (new AI image /capabilities/team-building.jpg, tags: Offsite Planning, Team Activities, Leadership Retreats, Destination Experiences); swapped positions 02↔03 so order is Creative Solutions, Event Management, Team Building & Offsites, Branding & Identity.
 - TeamPreview (home): Swaroop pushed left, Kiran pushed right, looping partnership emblem between them (pulsing red rings + orbiting dot + Handshake icon + "Partners In Every Experience" label).
+
+## Update v29 (2026-11-19) — Agentic visual edits
+- TeamPreview: replaced small emblem with a big unique looping animation — rotating circular SVG text ring "RUNNING DJANGO • PARTNERS IN EVERY EXPERIENCE", counter-rotating dashed ring, two orbiting dots, pulsing handshake core.
+- TeamPreview: new layout — Swaroop's name/role/bio to the LEFT of his image (right-aligned text), Kiran's to the RIGHT of her image (left-aligned text), bios shown under names. FounderSide component added; "Meet the Team" button removed.
+- Contact: removed "Contact — No Brief Too Wild" overline.
+- Verified desktop + mobile.
