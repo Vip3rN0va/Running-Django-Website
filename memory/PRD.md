@@ -271,3 +271,6 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v31 (2026-11-23)
 - TEAM bios swapped: Swaroop (Founder) = "driving production, planning and flawless execution"; Kiran (Co-Founder) = "leading creative direction and experience design from Chennai".
 - PartnerLoop ring text now fills the full circle evenly via textLength=527 + lengthAdjust="spacingAndGlyphs" — no gap, clear and balanced.
+
+## Update v32 (2026-11-23)
+- Swaroop portrait REPLACED with new uploaded photo (blue suit, grey backdrop), baked to grayscale, 1000x1333 webp at /team/swaroop-krishna.webp. Applies on home team section + About page.
