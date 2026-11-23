@@ -267,3 +267,7 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v30 (2026-11-19)
 - TeamPreview partner loop: removed duplicated "RUNNING DJANGO" in the rotating ring text; ring text and the label below now render in full white (was white/45 & white/40).
+
+## Update v31 (2026-11-23)
+- TEAM bios swapped: Swaroop (Founder) = "driving production, planning and flawless execution"; Kiran (Co-Founder) = "leading creative direction and experience design from Chennai".
+- PartnerLoop ring text now fills the full circle evenly via textLength=527 + lengthAdjust="spacingAndGlyphs" — no gap, clear and balanced.

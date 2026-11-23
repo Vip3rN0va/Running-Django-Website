@@ -272,14 +272,14 @@ export const TEAM = [
     key: "founder",
     name: "SWAROOP KRISHNA",
     role: "Founder",
-    bio: "Founder of Running Django Events — leading creative direction and experience design from Chennai.",
+    bio: "Founder of Running Django Events — driving production, planning and flawless execution.",
     image: "/team/swaroop-krishna.webp",
   },
   {
     key: "cofounder",
     name: "KIRAN SARIN",
     role: "Co-Founder",
-    bio: "Co-Founder of Running Django Events — driving production, planning and flawless execution.",
+    bio: "Co-Founder of Running Django Events — leading creative direction and experience design from Chennai.",
     image: "/team/kiran-sarin.webp",
   },
 ];

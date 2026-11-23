@@ -102,7 +102,7 @@ const PartnerLoop = () => {
             <path id="duo-ring" d="M 100,100 m -84,0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0" fill="none" />
           </defs>
           <text className="fill-white font-mono-x" style={{ fontSize: 10.5, letterSpacing: 3 }}>
-            <textPath href="#duo-ring">{ringText}</textPath>
+            <textPath href="#duo-ring" textLength="527" lengthAdjust="spacingAndGlyphs">{ringText}</textPath>
           </text>
         </motion.svg>
         {/* counter-rotating dashed ring */}
