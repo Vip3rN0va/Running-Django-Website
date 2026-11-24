@@ -12,7 +12,7 @@ export const CTA = {
   primary: "LET'S CREATE A NEW EVENT",
   explore: "EXPLORE OUR WORK",
   consult: "GET A FREE CONSULTATION",
-  plan: "PLAN YOUR EVENT",
+  plan: "START A CONVERSATION",
 };
 
 export const NAV_LINKS = [
@@ -37,7 +37,7 @@ export const CAPABILITIES = [
     title: "CREATIVE SOLUTIONS",
     tagline: "Ideas engineered to be felt.",
     desc: "Concept development, creative direction, event ideation and experience design. We find the one idea worth building a world around.",
-    items: ["Concept Development", "Creative Direction", "Event Ideation", "Experience Design"],
+    items: ["Ideation", "Strategy", "Storytelling", "Innovation", "Execution"],
     image: img("photo-1511578314322-379afb476865"),
   },
   {
@@ -45,7 +45,7 @@ export const CAPABILITIES = [
     title: "EVENT MANAGEMENT",
     tagline: "Chaos, conducted.",
     desc: "Space planning, production coordination, execution and project management. Every cue, vendor and cable — orchestrated.",
-    items: ["Space Planning", "Production Coordination", "Execution", "Project Management"],
+    items: ["Production", "Logistics", "Curation", "Coordination", "Staging"],
     image: img("photo-1540575467063-178a50c2df87"),
   },
   {
@@ -53,7 +53,7 @@ export const CAPABILITIES = [
     title: "TEAM BUILDING & OFFSITES",
     tagline: "Teams, brought to life.",
     desc: "Corporate offsites, team-building experiences, leadership retreats and destination planning — designed to bond, recharge and inspire.",
-    items: ["Offsite Planning", "Team Activities", "Leadership Retreats", "Destination Experiences"],
+    items: ["Retreats", "Workshops", "Engagement", "Alignment", "Facilitation"],
     image: "/capabilities/team-building.jpg",
   },
   {
@@ -61,7 +61,7 @@ export const CAPABILITIES = [
     title: "BRANDING & IDENTITY",
     tagline: "Worlds with a signature.",
     desc: "Brand creation, rebranding, merchandise, brochures, business cards and event collateral that carry the experience beyond the venue.",
-    items: ["Brand Creation", "Rebranding", "Merchandise", "Brochures & Collateral"],
+    items: ["Positioning", "Visuals", "Messaging", "Guidelines", "Architecture"],
     image: img("photo-1561070791-2526d30994b5"),
   },
 ];
@@ -272,14 +272,14 @@ export const TEAM = [
     key: "founder",
     name: "SWAROOP KRISHNA",
     role: "Founder",
-    bio: "Founder of Running Django Events — driving production, planning and flawless execution.",
+    bio: "Driving end-to-end production, strategic planning, and flawless execution — turning ambitious concepts into seamless, unforgettable live experiences.",
     image: "/team/swaroop-krishna.webp",
   },
   {
     key: "cofounder",
     name: "KIRAN SARIN",
     role: "Co-Founder",
-    bio: "Co-Founder of Running Django Events — leading creative direction and experience design from Chennai.",
+    bio: "Leading creative direction, spatial experience, and client partnerships — translating bold client visions into immersive worlds that leave a lasting mark.",
     image: "/team/kiran-sarin.webp",
   },
 ];

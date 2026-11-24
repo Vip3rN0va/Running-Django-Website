@@ -42,10 +42,9 @@ export const Statement = () => {
           className="max-w-xl border-l-2 border-[#E50914] pl-6 text-base font-semibold leading-relaxed text-white sm:text-lg"
           data-testid="statement-copy"
         >
-          Running Django Events transforms raw concepts into physical experiences — through
-          creative design, photoreal visualization, precision engineering and relentless
-          execution. We don't decorate venues. We build the worlds people walk into and
-          never quite walk out of.
+          Running Django Events transforms raw concepts into physical experiences through
+          creative design, precision engineering, and relentless execution. We don't decorate
+          venues; we build the worlds people walk into and never quite walk out of.
         </motion.p>
       </div>
     </section>

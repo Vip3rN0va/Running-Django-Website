@@ -274,3 +274,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 
 ## Update v32 (2026-11-23)
 - Swaroop portrait REPLACED with new uploaded photo (blue suit, grey backdrop), baked to grayscale, 1000x1333 webp at /team/swaroop-krishna.webp. Applies on home team section + About page.
+
+## Update v33 (2026-11-24) — Agentic edits
+- Statement copy updated to user's exact wording (creative design, precision engineering, relentless execution / "we build the worlds people walk into and never quite walk out of").
+- Capabilities tags replaced with user's keyword sets: Creative Solutions (Ideation/Strategy/Storytelling/Innovation/Execution), Event Management (Production/Logistics/Curation/Coordination/Staging), Team Building & Offsites (Retreats/Workshops/Engagement/Alignment/Facilitation), Branding & Identity (Positioning/Visuals/Messaging/Guidelines/Architecture). Order confirmed: Creative Solutions first.
+- TEAM bios updated to user's full versions (Swaroop: end-to-end production/strategic planning/flawless execution; Kiran: creative direction/spatial experience/client partnerships) — reflected on home + About via shared TEAM data.
+- About creed: added "Ready to build a world your audience won't forget?" line; CTA button changed "PLAN YOUR EVENT" → "START A CONVERSATION".

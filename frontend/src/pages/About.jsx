@@ -91,7 +91,10 @@ export default function About() {
           ))}
         </div>
 
-        <Magnetic className="mt-16">
+        <p className="mt-16 max-w-2xl text-lg font-semibold leading-relaxed text-white sm:text-xl" data-testid="about-creed-line">
+          Ready to build a world your audience won't forget?
+        </p>
+        <Magnetic className="mt-8">
           <button
             data-testid="about-cta"
             data-hover
