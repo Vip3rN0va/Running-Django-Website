@@ -280,3 +280,7 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Capabilities tags replaced with user's keyword sets: Creative Solutions (Ideation/Strategy/Storytelling/Innovation/Execution), Event Management (Production/Logistics/Curation/Coordination/Staging), Team Building & Offsites (Retreats/Workshops/Engagement/Alignment/Facilitation), Branding & Identity (Positioning/Visuals/Messaging/Guidelines/Architecture). Order confirmed: Creative Solutions first.
 - TEAM bios updated to user's full versions (Swaroop: end-to-end production/strategic planning/flawless execution; Kiran: creative direction/spatial experience/client partnerships) — reflected on home + About via shared TEAM data.
 - About creed: added "Ready to build a world your audience won't forget?" line; CTA button changed "PLAN YOUR EVENT" → "START A CONVERSATION".
+
+## Update v34 (2026-11-25) — Agentic edits
+- Capabilities order swapped: Event Management now 01 (first), Creative Solutions 02 (second); Team Building 03, Branding 04.
+- Project renames (shared data, reflected on home Work + /projects): Zuari Offsite→HEIDELBERG LEADERSHIP OFFSITE, Altius→ALTIUS AWARDS, #10k Women→10000 WOMEN, Mangaldeep→ITC MANGALDEEP SIGMA AWARDS, Orange Retail Finance→ORANGE RETAIL CORPORATE OFFSITE, iMocha→IMOCHA GCC CUSTOMER MEET.

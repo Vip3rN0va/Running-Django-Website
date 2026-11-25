@@ -34,19 +34,19 @@ export const MARQUEE_ITEMS = [
 export const CAPABILITIES = [
   {
     num: "01",
-    title: "CREATIVE SOLUTIONS",
-    tagline: "Ideas engineered to be felt.",
-    desc: "Concept development, creative direction, event ideation and experience design. We find the one idea worth building a world around.",
-    items: ["Ideation", "Strategy", "Storytelling", "Innovation", "Execution"],
-    image: img("photo-1511578314322-379afb476865"),
-  },
-  {
-    num: "02",
     title: "EVENT MANAGEMENT",
     tagline: "Chaos, conducted.",
     desc: "Space planning, production coordination, execution and project management. Every cue, vendor and cable — orchestrated.",
     items: ["Production", "Logistics", "Curation", "Coordination", "Staging"],
     image: img("photo-1540575467063-178a50c2df87"),
+  },
+  {
+    num: "02",
+    title: "CREATIVE SOLUTIONS",
+    tagline: "Ideas engineered to be felt.",
+    desc: "Concept development, creative direction, event ideation and experience design. We find the one idea worth building a world around.",
+    items: ["Ideation", "Strategy", "Storytelling", "Innovation", "Execution"],
+    image: img("photo-1511578314322-379afb476865"),
   },
   {
     num: "03",
@@ -69,7 +69,7 @@ export const CAPABILITIES = [
 export const PROJECTS = [
   {
     id: "altius",
-    name: "ALTIUS",
+    name: "ALTIUS AWARDS",
     type: "Annual Awards Night",
     client: "Kissflow",
     tagline: "An awards night staged like a headline act — crystal, chrome and a full live band.",
@@ -77,7 +77,7 @@ export const PROJECTS = [
   },
   {
     id: "mangaldeep",
-    name: "MANGALDEEP",
+    name: "ITC MANGALDEEP SIGMA AWARDS",
     type: "Brand Experience",
     client: "ITC Mangaldeep",
     tagline: "A stage grown from green — gold light, deep foliage and the glow of a diya.",
@@ -85,7 +85,7 @@ export const PROJECTS = [
   },
   {
     id: "10k-women",
-    name: "#10K WOMEN",
+    name: "10000 WOMEN",
     type: "Leadership Summit",
     client: "IIMB — NSR CEL",
     tagline: "A warm wood-and-gold stage built for ten thousand ambitions.",
@@ -121,7 +121,7 @@ export const PROJECTS = [
 export const INTERNATIONAL_PROJECTS = [
   {
     id: "orange-srilanka",
-    name: "ORANGE RETAIL FINANCE",
+    name: "ORANGE RETAIL CORPORATE OFFSITE",
     type: "Annual Meet",
     client: "Weligama, Sri Lanka",
     tagline: "A beach-themed annual meet under a canopy of crystal light and island colour.",
@@ -129,7 +129,7 @@ export const INTERNATIONAL_PROJECTS = [
   },
   {
     id: "zuari-bangkok",
-    name: "ZUARI OFFSITE",
+    name: "HEIDELBERG LEADERSHIP OFFSITE",
     type: "Corporate Offsite",
     client: "Bangkok, Thailand",
     tagline: "A grand ballroom summit in deep green — Heidelberg Cement's leadership offsite.",
@@ -137,7 +137,7 @@ export const INTERNATIONAL_PROJECTS = [
   },
   {
     id: "imocha-dubai",
-    name: "IMOCHA",
+    name: "IMOCHA GCC CUSTOMER MEET",
     type: "Corporate Conference",
     client: "Dubai, UAE",
     tagline: "A violet-lit conference stage built to launch a smarter, sharper future.",
