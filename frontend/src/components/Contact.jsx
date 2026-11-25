@@ -174,7 +174,7 @@ export const Contact = () => {
                 </>
               ) : (
                 <>
-                  {CTA.consult}
+                  {CTA.plan}
                   <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:rotate-45" />
                 </>
               )}

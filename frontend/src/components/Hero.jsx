@@ -98,7 +98,7 @@ export const Hero = ({ started }) => {
               onClick={() => scrollToId("contact")}
               className="group flex items-center gap-3 bg-[#E50914] px-8 py-4 font-mono-x text-xs font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 hover:bg-[#ff1f2b]"
             >
-              Let's Create a New Event
+              Start a Conversation
               <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:rotate-45" />
             </button>
           </Magnetic>

@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { PageHero } from "../components/PageHero";
 import { TeamGrid } from "../components/TeamPreview";
-import { CAPABILITIES, CTA, WHY } from "../data/content";
+import { CAPABILITIES, CTA } from "../data/content";
 import { goHomeSection } from "../lib/scroll";
 import { Magnetic } from "../components/Magnetic";
 
@@ -79,19 +79,8 @@ export default function About() {
         <TeamGrid large />
       </section>
 
-      <section className="border-t border-white/[0.06] px-5 py-20 sm:px-10 lg:px-16" data-testid="about-creed">
-        <div className="space-y-10">
-          {WHY.map((w) => (
-            <div key={w.num} className="flex flex-wrap items-baseline gap-x-6 gap-y-1">
-              <span className="font-mono-x text-xs text-[#E50914]">{w.num}</span>
-              <span className="font-display text-2xl font-semibold uppercase tracking-tight text-white sm:text-4xl">
-                {w.pre} <span className="text-[#E50914]">{w.hi}</span>
-              </span>
-            </div>
-          ))}
-        </div>
-
-        <p className="mt-16 max-w-2xl text-lg font-semibold leading-relaxed text-white sm:text-xl" data-testid="about-creed-line">
+      <section className="border-t border-white/[0.06] px-5 py-14 sm:px-10 lg:px-16" data-testid="about-creed">
+        <p className="max-w-2xl text-lg font-semibold leading-relaxed text-white sm:text-xl" data-testid="about-creed-line">
           Ready to build a world your audience won't forget?
         </p>
         <Magnetic className="mt-8">

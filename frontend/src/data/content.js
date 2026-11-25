@@ -9,7 +9,7 @@ export const IMAGES = {
 };
 
 export const CTA = {
-  primary: "LET'S CREATE A NEW EVENT",
+  primary: "START A CONVERSATION",
   explore: "EXPLORE OUR WORK",
   consult: "GET A FREE CONSULTATION",
   plan: "START A CONVERSATION",

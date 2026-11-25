@@ -284,3 +284,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 ## Update v34 (2026-11-25) — Agentic edits
 - Capabilities order swapped: Event Management now 01 (first), Creative Solutions 02 (second); Team Building 03, Branding 04.
 - Project renames (shared data, reflected on home Work + /projects): Zuari Offsite→HEIDELBERG LEADERSHIP OFFSITE, Altius→ALTIUS AWARDS, #10k Women→10000 WOMEN, Mangaldeep→ITC MANGALDEEP SIGMA AWARDS, Orange Retail Finance→ORANGE RETAIL CORPORATE OFFSITE, iMocha→IMOCHA GCC CUSTOMER MEET.
+
+## Update v35 (2026-11-25) — Agentic edits
+- About: removed the 3 creed sentences (Ideas/Design/Experiences) and reduced the section's vertical space; kept "Ready to build a world..." + CTA.
+- Hero primary button: "Let's Create a New Event" → "Start a Conversation".
+- Contact submit button: "GET A FREE CONSULTATION" → "START A CONVERSATION" (now uses CTA.plan).
+- Navbar button already "START A CONVERSATION" (CTA.primary). All three CTAs now unified.
