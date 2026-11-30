@@ -351,7 +351,7 @@ export const EVENT_TYPES = [
   "Brand Experience",
   "Exhibition / Installation",
   "Private Event",
-  "Something Else Entirely",
+  "Custom Experience",
 ];
 
 export const CONTACT = {
@@ -359,8 +359,8 @@ export const CONTACT = {
   phone: "+91 98842 02700",
   locations: [
     { name: "Chennai, India", url: "https://maps.app.goo.gl/XNEcPzVXgdUg1MGEA" },
-    { name: "Bangalore, India", url: "https://share.google/29G6hTKgJ5hbHiPCg" },
-    { name: "Dubai, UAE", url: "https://www.google.com/search?q=masdar+city+free+zone" },
+    { name: "Bangalore, India", url: "https://maps.app.goo.gl/D1JTh7pMGS5q9geb6" },
+    { name: "Dubai, UAE", url: "https://maps.app.goo.gl/AUaAvbgu5ANjDf3W8" },
   ],
 };
 

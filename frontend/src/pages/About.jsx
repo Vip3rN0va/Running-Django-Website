@@ -7,6 +7,11 @@ import { CAPABILITIES, CTA } from "../data/content";
 import { goHomeSection } from "../lib/scroll";
 import { Magnetic } from "../components/Magnetic";
 
+const lineVar = (delay) => ({
+  hidden: { y: "110%" },
+  show: { y: "0%", transition: { duration: 1, delay, ease: [0.22, 1, 0.36, 1] } },
+});
+
 export default function About() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
@@ -77,6 +82,25 @@ export default function About() {
           </h2>
         </div>
         <TeamGrid large />
+
+        <motion.h2
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, margin: "-100px" }}
+          data-testid="about-build-heading"
+          className="mt-20 font-display text-[11vw] font-semibold uppercase leading-[0.95] tracking-tight sm:text-[5.5vw]"
+        >
+          {["LET'S BUILD", "SOMETHING PEOPLE", "WILL REMEMBER."].map((line, i) => (
+            <span key={line} className="block overflow-hidden pb-[0.06em]">
+              <motion.span
+                variants={lineVar(i * 0.13)}
+                className={`block ${i === 2 ? "text-[#E50914]" : i === 1 ? "text-outline" : "text-[#F4F4F6]"}`}
+              >
+                {line}
+              </motion.span>
+            </span>
+          ))}
+        </motion.h2>
       </section>
 
       <section className="border-t border-white/[0.06] px-5 py-14 sm:px-10 lg:px-16" data-testid="about-creed">

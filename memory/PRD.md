@@ -290,3 +290,9 @@ Premium, highly interactive cinematic single-page website for event design & exp
 - Hero primary button: "Let's Create a New Event" → "Start a Conversation".
 - Contact submit button: "GET A FREE CONSULTATION" → "START A CONVERSATION" (now uses CTA.plan).
 - Navbar button already "START A CONVERSATION" (CTA.primary). All three CTAs now unified.
+
+## Update v36 (2026-11-30)
+- Projects: removed the 2-line tagline descriptions from all project cards (home Work ProjectCard, International FeatCard, and /projects ProjectRow); names now sit cleanly at card bottom.
+- Contact form: last event-type option "Something Else Entirely" → "Custom Experience".
+- About: added "LET'S BUILD / SOMETHING PEOPLE / WILL REMEMBER." heading under Kiran & Swaroop photos, matching the Contact form area typography (same font, size, line reveal).
+- Location links: Bangalore → https://maps.app.goo.gl/D1JTh7pMGS5q9geb6, Dubai → https://maps.app.goo.gl/AUaAvbgu5ANjDf3W8.

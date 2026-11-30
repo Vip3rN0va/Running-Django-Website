@@ -34,10 +34,9 @@ const ProjectRow = ({ p, i }) => {
           <span className="text-[#E50914]">{p.client}</span>
         </div>
         <div>
-          <h2 className="font-display text-4xl font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-1 sm:text-5xl">
+          <h2 className="font-display text-4xl font-semibold uppercase tracking-tight text-white sm:text-5xl">
             {p.name}
           </h2>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-white/55 sm:text-base">{p.tagline}</p>
         </div>
         <div className="flex items-center justify-between border-t border-white/[0.08] pt-5">
           <span className="font-mono-x text-[10px] uppercase tracking-[0.25em] text-white/50">

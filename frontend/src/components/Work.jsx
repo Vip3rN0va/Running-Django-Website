@@ -37,13 +37,10 @@ const ProjectCard = ({ p, i, layout }) => (
     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
       <h3
         style={{ wordSpacing: "0.22em" }}
-        className="font-display text-3xl font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-2 sm:text-4xl"
+        className="font-display text-3xl font-semibold uppercase tracking-tight text-white sm:text-4xl"
       >
         {p.name}
       </h3>
-      <p className="mt-2 max-w-md text-sm text-white/0 transition-all duration-500 group-hover:text-white/60">
-        {p.tagline}
-      </p>
     </div>
   </motion.div>
 );
@@ -81,12 +78,9 @@ const FeatCard = ({ p, i, feature }) => (
 
     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
       <div className="mb-2 font-mono-x text-[10px] uppercase tracking-[0.3em] text-[#E50914]">{p.client}</div>
-      <h3 className="font-display font-semibold uppercase tracking-tight text-white transition-transform duration-500 group-hover:-translate-y-1.5 sm:text-3xl text-2xl">
+      <h3 className="font-display font-semibold uppercase tracking-tight text-white sm:text-3xl text-2xl">
         {p.name}
       </h3>
-      <p className="mt-2 max-w-sm text-sm leading-relaxed text-white/0 transition-all duration-500 group-hover:text-white/65">
-        {p.tagline}
-      </p>
     </div>
   </motion.article>
 );
